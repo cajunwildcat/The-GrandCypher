@@ -39826,6 +39826,30 @@
     "jpname": "シルバー・ヴァイン",
     "bullets": null
   },
+  "1040221800": {
+    "pageName": "Azoth Spire",
+    "maxUncap": 3,
+    "rarity": "SSR",
+    "series": null,
+    "element": "light",
+    "character": "Veight (Holiday)",
+    "skill1": {
+      "name": "Thunder's Healing",
+      "icon": "ws_skill_heal_limit_5_2.png"
+    },
+    "skill2": {
+      "name": "Thunder's Stamina",
+      "icon": "ws_skill_whole_5_2.png"
+    },
+    "skill3": {
+      "name": null,
+      "icon": null
+    },
+    "type": "spear",
+    "awakening": null,
+    "jpname": null,
+    "bullets": null
+  },
   "1040300000": {
     "pageName": "Ukonvasara",
     "maxUncap": 4,
@@ -61339,6 +61363,30 @@
     "type": "melee",
     "awakening": null,
     "jpname": "魔に穢された手甲",
+    "bullets": null
+  },
+  "1040622800": {
+    "pageName": "Ra en Peret",
+    "maxUncap": 4,
+    "rarity": "SSR",
+    "series": null,
+    "element": "wind",
+    "character": "Ra (Holiday)",
+    "skill1": {
+      "name": "Whirlwind's Precocity",
+      "icon": "ws_skill_tec_heal_limit_4_2.png"
+    },
+    "skill2": {
+      "name": "Whirlwind's Stamina",
+      "icon": "ws_skill_whole_4_2.png"
+    },
+    "skill3": {
+      "name": "Wind's Aegis",
+      "icon": "ws_skill_hp_4_1.png"
+    },
+    "type": "melee",
+    "awakening": null,
+    "jpname": null,
     "bullets": null
   },
   "1040700000": {

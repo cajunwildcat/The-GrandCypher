@@ -30270,5 +30270,65 @@
     "artbouns": false,
     "artex": false,
     "charid": 1006
+  },
+  "3040687000": {
+    "pageName": "Ra (Holiday)",
+    "name": "Ra",
+    "maxUncap": 4,
+    "rarity": "SSR",
+    "element": "Wind",
+    "series": "holiday",
+    "styleName": "Default",
+    "styleId": 1,
+    "jpname": "ラー",
+    "releaseDate": "2026-11-30",
+    "gender": "f",
+    "obtain": [
+      "premium,holiday"
+    ],
+    "flbDate": null,
+    "expeditionType": "???",
+    "type": "Attack",
+    "race": [
+      "Primal"
+    ],
+    "recruitWeapon": "Ra en Peret",
+    "weapon": [
+      "Melee",
+      "Bow"
+    ],
+    "artbouns": false,
+    "artex": false,
+    "charid": null
+  },
+  "3040688000": {
+    "pageName": "Veight (Holiday)",
+    "name": "Veight",
+    "maxUncap": 4,
+    "rarity": "SSR",
+    "element": "Light",
+    "series": "holiday",
+    "styleName": "Default",
+    "styleId": 1,
+    "jpname": "ヴァイト",
+    "releaseDate": "2026-11-30",
+    "gender": "m",
+    "obtain": [
+      "premium,holiday"
+    ],
+    "flbDate": null,
+    "expeditionType": "???",
+    "type": "Special",
+    "race": [
+      "Other"
+    ],
+    "recruitWeapon": "Azoth Spire",
+    "weapon": [
+      "Dagger",
+      "Staff"
+    ],
+    "artbouns": false,
+    "artex": false,
+    "charid": 3065
   }
 }
