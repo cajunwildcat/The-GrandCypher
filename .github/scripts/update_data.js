@@ -105,7 +105,7 @@ const jqQueries = {
         return {
             [correctedId]: {
                 pageName: item.pageName.replace(/&#039;/g, "'"),
-                name: item.name.replace(/&#039;/g, "'"),
+                name: item.name.replace(/&#039;/g, "'").replace("&amp;", "&"),
                 maxUncap: item.maxUncap,
                 rarity: item.rarity,
                 element: item.element.trim(),
