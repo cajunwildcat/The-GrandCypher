@@ -356,6 +356,7 @@ const STATUSES = {
         source: "Echidna",
         img: "status_7495_1",
         mods: {
+            [MODS.elem_atk]: 50,
             [MODS.skill_dmg]: 50,
             [MODS.skill_dmg_cap]: 20,
         }
