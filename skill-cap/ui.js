@@ -780,7 +780,7 @@ window.onload = () => {
         }
         $(select).on("change", handler);
     });
-    document.querySelector("#char-emp-import-button").onclick = importCharEMPS;
+    document.querySelector("#char-emp-import-button").onclick = () => importCharEMPS();
     setupResultTable();
     setupDMGCapSelect();
     setupModsTableRows();
