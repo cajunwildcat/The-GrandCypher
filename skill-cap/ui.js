@@ -250,6 +250,11 @@ async function importCharEMPS(importText = null) {
         }
     }
     [...document.querySelectorAll("#mods-input-table td:nth-child(3) .mod-value-input")].forEach(inp => inp.value = "");
+    [...document.querySelectorAll("#mods-input-table td:nth-child(2) .mod-value-input")].filter(v => v.value == "").forEach(v => {
+        let row = v.closest("tr");
+        row.remove();
+        allowedMods.add(row.id);
+    })
     importText.forEach(s => {
         let skill = s[0];
         let val = parseFloat(s[1]);
@@ -442,7 +447,7 @@ function calcDamageUI() {
                 for (let i = 0; i < boostedCap.thresholds.length - 1; i++) {
                     ct = boostedCap.thresholds[i];
                     nt = boostedCap.thresholds[i + 1];
-                    percent += Math.min(newRaw > ct ? Math.min(newRaw,nt) - ct : 0, nt) / (nt-ct);
+                    percent += Math.min(newRaw > ct ? Math.min(newRaw, nt) - ct : 0, nt) / (nt - ct);
                 }
                 percent += Math.max(0, (newRaw / boostedCap.thresholds[boostedCap.thresholds.length - 1]) - 1)
                 return `${Math.trunc(percent * 100)}%`;
@@ -477,7 +482,7 @@ function findDMGCap(input) {
         fillResultTable(new Array(101).fill(0));
         clearCapSel();
         let totalSkips = skipTypes.shortRaw + skipTypes.smallCap;
-        document.querySelector("#result-match-count").innerHTML = `${(results.length > 1)? `${results.length} possible caps` : "0 possible caps"}. Double check your inputs, increase Raw, or increase observed inputs.<br>${totalSkips} skipped Caps: ${skipTypes.shortRaw} short on Raw, ${skipTypes.smallCap} below smallest observed input`;
+        document.querySelector("#result-match-count").innerHTML = `${(results.length > 1) ? `${results.length} possible caps` : "0 possible caps"}. Double check your inputs, increase Raw, or increase observed inputs.<br>${totalSkips} skipped Caps: ${skipTypes.shortRaw} short on Raw, ${skipTypes.smallCap} below smallest observed input`;
     }
 }
 
