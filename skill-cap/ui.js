@@ -51,7 +51,12 @@ function setupSaveTeamControls() {
     function saveTeam(teamName) {
         let newTeam = {};
         [...document.querySelectorAll(".mod-row")].forEach(r => {
-            newTeam[r.id] = [...r.querySelectorAll(".mod-value-input")].map(v => v.value);
+            if (r.id == MODS.grid_critical) {
+                newTeam[r.id] = r.querySelector("input[type='checkbox']").checked;
+            }
+            else {
+                newTeam[r.id] = [...r.querySelectorAll(".mod-value-input")].map(v => v.value);
+            }
         });
         newTeam.elem = getInputVal("ally-elem-select");
         savedTeams[teamName] = newTeam;
@@ -73,7 +78,8 @@ function setupSaveTeamControls() {
         }
         else {
             Object.keys(savedTeams[team]).forEach(m => {
-                if (m != "elem") addModsTableRow(m, savedTeams[team][m]);
+                if (m == "elem") return;
+                addModsTableRow(m, savedTeams[team][m]);
             });
             document.querySelector("#ally-elem-select").value = savedTeams[team].elem ?? "Fire";
             delButton.disabled = false;
@@ -526,6 +532,7 @@ function addModsTableRow(modID, gridValue = []) {
         cell.style.textAlign = "center";
         let input = document.createElement("input");
         input.type = "checkbox";
+        input.checked = gridValue;
         input.oninput = modListInput;
         let label = document.createElement("span");
         label.textContent = "100%?";
