@@ -255,6 +255,7 @@ async function importCharEMPS(importText = null) {
             return;
         }
     }
+    document.querySelector("#perp-ring-check").checked = false;
     [...document.querySelectorAll("#mods-input-table td:nth-child(3) .mod-value-input")].forEach(inp => inp.value = "");
     [...document.querySelectorAll("#mods-input-table td:nth-child(2) .mod-value-input")].filter(v => v.value == "").forEach(v => {
         let row = v.closest("tr");
