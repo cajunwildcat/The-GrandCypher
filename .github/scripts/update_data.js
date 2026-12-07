@@ -100,11 +100,11 @@ const jqQueries = {
         if (item.styleId > 1) addImageDownload(item.id + `_01_st${item.styleId}`, "character", { id: `${correctedId}_01` });
         if (item.maxUncap >= 5) addImageDownload(item.id + "_03", "character");
         if (item.maxUncap >= 6) addImageDownload(item.id + "_04", "character");
-        bookmarkMins["characters"][correctedId] = item.pageName.replace(/&#039;/g, "'");
+        bookmarkMins["characters"][correctedId] = item.pageName.replace(/&#039;/g, "'").replace("&amp;", "&");
 
         return {
             [correctedId]: {
-                pageName: item.pageName.replace(/&#039;/g, "'"),
+                pageName: item.pageName.replace(/&#039;/g, "'").replace("&amp;", "&"),
                 name: item.name.replace(/&#039;/g, "'").replace("&amp;", "&"),
                 maxUncap: item.maxUncap,
                 rarity: item.rarity,
@@ -113,6 +113,34 @@ const jqQueries = {
                 styleName: item.styleName,
                 styleId: item.styleId,
                 jpname: item.jpname.replace("&amp;", "&"),
+                jpPageName: (() => {
+                    let name = item.pageName.replace(/&#039;/g, "'").replace("&amp;", "&");
+                    let series = item.series?.toLowerCase();
+                    let suffix = [];
+                    if (series) {
+                        if (series.includes("grand")) suffix.push("リミテッド");
+                        if (series.includes("summer")) suffix.push("水着");
+                        if (series.includes("halloween")) suffix.push("ハロウィン");
+                        if (series.includes("holiday")) suffix.push("クリスマス");
+                        if (series.includes("yukata")) suffix.push("浴衣");
+                        if (series.includes("valentine")) suffix.push("バレンタイン");
+                        if (series.includes("formal")) suffix.push("ドレスアップ");
+                        if (series.includes("fantasy")) suffix.push("アナザー");
+                    }
+                    if (name.includes("(Collab)")) suffix.push("コラボ");
+                    if (name.includes("(Event)")) suffix.push("イベント");
+                    if (name.includes("(Fire)")) suffix.push("火");
+                    if (name.includes("(Water)")) suffix.push("水");
+                    if (name.includes("(Earth)")) suffix.push("土");
+                    if (name.includes("(Wind)")) suffix.push("風");
+                    if (name.includes("(Light)")) suffix.push("光");
+                    if (name.includes("(Dark)")) suffix.push("闇");
+                    if (name.includes("(Promo)")) suffix.push("特典");
+                    if (name.includes("(SSR)")) suffix.push("SSR");
+                    if (name.includes("(SR)")) suffix.push("SR");
+                    if (name.includes("(R)")) suffix.push("R");
+                    return `${item.jpname.replace("&amp;", "&")} ${suffix.length > 0? `(${suffix.join(" / ")})` : ""}`;
+                })(),
                 releaseDate: item.releaseDate,
                 gender: item.gender,
                 obtain: item.obtain,
