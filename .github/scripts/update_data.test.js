@@ -1,0 +1,168 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readdirSync } from 'node:fs';
+import { bookmarkMins, decodeHtmlFields, fetchData, fetchWeaponSkills, indexWeaponSkills, transformData, weaponSkillFields } from './update_data.js';
+
+test('decodes every occurrence in nested fields without changing other values', () => {
+    const input = {
+        text: "A&#039;B &amp; C&#039;D &amp; E",
+        nested: [null, 0, false, { text: "&#039;&amp;" }],
+        encodedEntity: "&#39; &amp;#39; &amp;#039; &amp;amp;",
+    };
+
+    assert.deepEqual(decodeHtmlFields(input), {
+        text: "A'B & C'D & E",
+        nested: [null, 0, false, { text: "'&" }],
+        encodedEntity: "' ' ' &amp;",
+    });
+    assert.equal(input.text, "A&#039;B &amp; C&#039;D &amp; E");
+});
+
+test('decodes double-encoded apostrophes in summon names and bookmarks', () => {
+    const id = 'test-jack';
+    const summon = transformData('summons', [{
+        id, pageName: "Jack-o&amp;#39;-Lantern", name: "Jack-o&amp;#39;-Lantern",
+        jpname: "Jack&amp;#039;s", maxUncap: 0,
+    }])[id];
+
+    assert.equal(summon.pageName, "Jack-o'-Lantern");
+    assert.equal(summon.name, "Jack-o'-Lantern");
+    assert.equal(bookmarkMins.summons[id].name, summon.name);
+    assert.equal(bookmarkMins.summons[id].pageName, summon.pageName);
+    assert.equal(bookmarkMins.summons[id].jpname, "Jack's");
+});
+
+test('normalizes character fields before deriving output and bookmark data', () => {
+    const [item] = [{
+        id: 9876543210, styleId: 2, pageName: "A&#039;s &amp; B&amp;C (Summer)",
+        name: "A&#039;s &amp; B", jpname: "名&amp;前&amp;後", series: "Summer",
+        element: " Fire ", type: " Attack ", race: [" Human &amp; Other "],
+        weapon: [" Sword&#039;s "], recruitWeapon: "X&amp;Y&#039;s", maxUncap: 0,
+        styleName: "A&amp;B", customType: "C&#039;D",
+    }];
+    const id = '9876543212';
+    const character = transformData('characters', [item])[id];
+
+    assert.equal(character.pageName, "A's & B&C (Summer)");
+    assert.equal(character.jpPageName, "名&前&後 (水着)");
+    assert.equal(character.styleName, 'A&B');
+    assert.equal(character.customType, "C'D");
+    assert.deepEqual(character.race, ['Human & Other']);
+    assert.deepEqual(character.weapon, ["Sword's"]);
+    assert.equal(character.recruitWeapon, "X&Y's");
+    assert.equal(bookmarkMins.characters[id], character.pageName);
+});
+
+test('normalizes previously untouched fields and bookmark values', () => {
+    const summon = transformData('summons', [{
+        id: 'test-summon', pageName: "A&amp;B&#039;s", name: "C&amp;D",
+        jpname: "名&#039;&amp;前", series: 'X&amp;Y', maxUncap: 0,
+    }])['test-summon'];
+    assert.equal(summon.series, 'X&Y');
+    assert.deepEqual(bookmarkMins.summons['test-summon'], {
+        pageName: "A&B's", name: 'C&D', maxUncap: 0, jpname: "名'&前",
+    });
+
+    const weaponSkills = indexWeaponSkills([{
+        weaponId: 'test-weapon', ix: 1, type: 'base', upgrade: 0,
+        name: 'X&amp;Y', icon: 'A&amp;B.png', lvl: 0,
+    }]);
+    const weapon = transformData('weapons', [{
+        id: 'test-weapon', pageName: 'A&amp;B', maxUncap: 0, type: 'Gun',
+        character: "C&#039;D &amp; E",
+        bullet1: 'A&amp;B',
+    }], weaponSkills)['test-weapon'];
+    assert.equal(weapon.character, "C'D & E");
+    assert.deepEqual(weapon.skill1, { name: 'X&Y', icon: 'A&B.png', lvl: 0, upgrades: [] });
+    assert.equal(weapon.bullets[0], 'a&b');
+});
+
+test('embeds ordered base-skill upgrades and a fourth skill without selectable variants', () => {
+    const weaponId = 1040017000;
+    const rows = [
+        { weaponId, ix: 1, type: 'base', upgrade: 2, name: 'Apotheosis', icon: 'apotheosis.png', lvl: 230 },
+        { weaponId, ix: 1, type: 'a1', upgrade: 0, name: 'Selectable', icon: 'option.png', lvl: 0 },
+        { weaponId, ix: 4, type: 'base', upgrade: 0, name: 'Fourth', icon: 'fourth.png', lvl: 230 },
+        { weaponId, ix: 1, type: 'base', upgrade: 0, name: 'Zion&#039;s Majesty', icon: 'majesty.png', lvl: 0 },
+        { weaponId, ix: 1, type: 'base', upgrade: 1, name: 'Majesty II', icon: 'majesty2.png', lvl: 220 },
+        { weaponId, ix: 2, type: 'base', upgrade: 0, name: 'Guiding Revelation', icon: 'ws_skill_blank.png', lvl: 120 },
+    ];
+    const skills = indexWeaponSkills(rows);
+    const weapon = transformData('weapons', [{
+        id: weaponId, pageName: 'Sword of Repudiation', maxUncap: 6, type: 'sabre', series: 'dark opus',
+    }], skills)[weaponId];
+    assert.deepEqual(weapon.skill1, {
+        name: "Zion's Majesty", icon: 'majesty.png', lvl: 0,
+        upgrades: [
+            { name: 'Majesty II', icon: 'majesty2.png', lvl: 220 },
+            { name: 'Apotheosis', icon: 'apotheosis.png', lvl: 230 },
+        ],
+    });
+    assert.equal(weapon.skill2.name, 'Guiding Revelation');
+    assert.deepEqual(weapon.skill3, { name: null, icon: null, lvl: null, upgrades: [] });
+    assert.deepEqual(weapon.skill4, { name: 'Fourth', icon: 'fourth.png', lvl: 230, upgrades: [] });
+    assert.throws(() => indexWeaponSkills([rows[0], rows[0]]), /Duplicate weapon skill/);
+});
+
+test('fetches all pages of weapon skills before indexing them', async () => {
+    const originalFetch = globalThis.fetch;
+    const offsets = [];
+    try {
+        globalThis.fetch = async url => {
+            const params = new URL(url).searchParams;
+            const offset = Number(params.get('offset'));
+            offsets.push(offset);
+            assert.equal(params.get('limit'), '500');
+            const count = offset === 0 ? 500 : 1;
+            return { ok: true, json: async () => Array.from({ length: count }, (_, i) => ({
+                weaponId: offset + i, ix: 1, type: 'base', upgrade: 0, name: 'Skill', icon: 'icon.png', lvl: 0,
+            })) };
+        };
+        const skills = await fetchWeaponSkills();
+        assert.deepEqual(offsets, [0, 500]);
+        assert.equal(Object.keys(skills).length, 501);
+        assert.equal(skills[500][1].name, 'Skill');
+    } finally {
+        globalThis.fetch = originalFetch;
+    }
+});
+
+test('uses the existing asset filename casing for base and upgraded icons', () => {
+    const existing = readdirSync('./assets/weapons/skills').find(file => file.toLowerCase() === 'ws_skill_job_weapon.webp');
+    assert.ok(existing);
+    const stem = existing.slice(0, -5);
+    const skills = indexWeaponSkills([
+        { weaponId: 1, ix: 1, type: 'base', upgrade: 0, name: 'Base', icon: `${stem.toUpperCase()}.png`, lvl: 0 },
+        { weaponId: 1, ix: 1, type: 'base', upgrade: 1, name: 'Upgrade', icon: `${stem.toLowerCase()}.png`, lvl: 200 },
+    ]);
+    const { skill1 } = weaponSkillFields(1, skills);
+    assert.equal(skill1.icon, `${stem}.png`);
+    assert.equal(skill1.upgrades[0].icon, `${stem}.png`);
+});
+
+test('normalizes names and Japanese names for the remaining data types', () => {
+    for (const type of ['abilities', 'classes', 'minos', 'shields', 'bullets']) {
+        const id = `test-${type}`;
+        const result = transformData(type, [{
+            id, name: "A&amp;B&#039;s", jpname: "名&amp;前&#039;s",
+            icon: 'Test&amp;Icon.png', imgid: 'test-class',
+        }])[id];
+        assert.equal(result.name, "A&B's");
+        assert.equal(result.jpname, "名&前's");
+        if (type === 'abilities' || type === 'minos' || type === 'shields') {
+            assert.equal(bookmarkMins[type][id].name, result.name);
+        }
+    }
+});
+
+test('rejects unsuccessful fetches instead of returning empty data', async () => {
+    const originalFetch = globalThis.fetch;
+    try {
+        globalThis.fetch = async () => ({ ok: false, status: 503 });
+        await assert.rejects(fetchData('https://example.test/data'), /HTTP 503/);
+        globalThis.fetch = async () => { throw new Error('network failure'); };
+        await assert.rejects(fetchData('https://example.test/data'), /network failure/);
+    } finally {
+        globalThis.fetch = originalFetch;
+    }
+});
