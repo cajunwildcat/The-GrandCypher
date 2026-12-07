@@ -1,0 +1,116 @@
+#open-mod-calculator svg {
+    display: block;
+    width: 22px;
+    height: 22px;
+}
+
+#mod-calculator {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+body.mod-calculator-page {
+    display: block;
+    margin: 1em;
+}
+
+.mod-calculator-heading,
+.mod-calculator-shared {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.8em;
+}
+
+.mod-calculator-heading h1 {
+    margin: 0 0 0.5em;
+}
+
+.mod-calculator-presets,
+.mod-calculator-presets > div {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4em;
+}
+
+.mod-calculator-presets {
+    margin-top: 0.5em;
+    gap: 1em;
+}
+
+.mod-calculator-columns {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(200px, 1fr));
+    gap: 1em;
+    margin-top: 1em;
+}
+
+.mod-calculator-columns section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+    min-width: 0;
+}
+
+.mod-calculator-columns section + section {
+    border-left: 1px solid #888;
+    padding-left: 1em;
+}
+
+.mod-calculator-columns h2 {
+    margin: 0;
+}
+
+.mod-calculator-columns label,
+.mod-calculator-shared label {
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+}
+
+#mod-calculator input:not([type="checkbox"]) {
+    width: 6em;
+}
+
+#mod-calculator output {
+    display: inline-block;
+    min-width: 6em;
+    padding: 0.2em;
+    border: 1px solid #888;
+    background: #eee;
+    overflow-wrap: anywhere;
+}
+
+.calc-set-row {
+    display: flex;
+    align-items: center;
+    gap: 0.3em;
+}
+
+#calc_mod_select_chosen .chosen-drop {
+    top: auto;
+    bottom: 100%;
+    border: 1px solid #aaa;
+    border-bottom: 0;
+    border-radius: 4px 4px 0 0;
+}
+
+.calc-error {
+    color: #a00000;
+    margin: 0;
+    min-height: 1em;
+}
+
+@media only screen and (max-width: 750px) {
+    .mod-calculator-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .mod-calculator-columns section + section {
+        border-left: 0;
+        border-top: 1px solid #888;
+        padding: 1em 0 0;
+    }
+}

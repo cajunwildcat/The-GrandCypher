@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mod Calculator</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="mod-calculator.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chosen/1.8.7/chosen.jquery.min.js" integrity="sha512-rMGGF4wg1R73ehtnxXBt5mbUfN9JUJwbk21KMlnLZDJh7BkPmeovBuddZCENJddHYYMkCh9hPFnPmS9sspki8g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/chosen/1.8.7/chosen.min.css" integrity="sha512-yVvxUQV0QESBt1SyZbNJMAwyKvFTLMyXSyBHDO4BG5t7k/Lw34tyqlSDlKIrIENIzCl+RVUNjmCPG+V/GMesRw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <script src="mod-calculator.js" defer></script>
+</head>
+<body class="mod-calculator-page">
+    <main id="mod-calculator" aria-labelledby="mod-calculator-title">
+        <div class="mod-calculator-heading">
+            <h1 id="mod-calculator-title">Mod Calculator</h1>
+        </div>
+        <p id="calc-window-error" class="calc-error" role="status"></p>
+        <div class="mod-calculator-shared">
+            <label>Boost % <input id="calc-boost" type="number" step="10" value="0"></label>
+            <label>Current HP <input id="calc-current-hp" type="number" min="0" step="any" value="100"></label>
+            <label>Max HP <input id="calc-max-hp" type="number" min="0" step="any" value="100"></label>
+            <label>HP % <output id="calc-hp-percent"></output></label>
+        </div>
+        <div class="mod-calculator-presets">
+            <div role="group" aria-label="Boost presets">
+                <span>Boost:</span>
+                <button type="button" data-calc-boost="170">170%</button>
+                <button type="button" data-calc-boost="200">200%</button>
+                <button type="button" data-calc-boost="280">280%</button>
+            </div>
+            <div role="group" aria-label="HP presets">
+                <span>HP:</span>
+                <button type="button" data-calc-hp="1">1 HP</button>
+                <button type="button" data-calc-hp="2500">25%</button>
+                <button type="button" data-calc-hp="5000">50%</button>
+                <button type="button" data-calc-hp="7500">75%</button>
+                <button type="button" data-calc-hp="10000">100%</button>
+            </div>
+        </div>
+        <div class="mod-calculator-columns">
+            <section aria-labelledby="calc-generic-heading">
+                <h2 id="calc-generic-heading">Generic mod</h2>
+                <label>Flat <input id="calc-flat" type="number" step="any" value="0"></label>
+                <label for="calc-values">Values (separated by whitespace)</label>
+                <textarea id="calc-values" rows="10"></textarea>
+                <label>Total <output id="calc-generic-total"></output></label>
+                <div class="calc-set-row">
+                    <button id="calc-generic-set" type="button" disabled>Set as</button>
+                    <select id="calc-mod-select" class="chosen-select" data-placeholder="Select a mod"></select>
+                </div>
+                <p id="calc-generic-error" class="calc-error" role="status"></p>
+            </section>
+            <section aria-labelledby="calc-stamina-heading">
+                <h2 id="calc-stamina-heading">Stamina</h2>
+                <label>Type <select id="calc-stamina-type">
+                    <option>Small Normal</option>
+                    <option>Normal Medium</option>
+                    <option>Normal Big</option>
+                    <option>Normal Big II</option>
+                    <option>Normal Ancestral</option>
+                    <option>Omega Medium</option>
+                    <option>Omega Big</option>
+                    <option>Odious Small</option>
+                    <option>Odious Big</option>
+                </select></label>
+                <label>Skill level <input id="calc-stamina-level" type="number" min="1" max="25" step="1" value="15"></label>
+                <label>Copies <input id="calc-stamina-copies" type="number" min="0" step="1" value="1"></label>
+                <label>Total <output id="calc-stamina-total"></output></label>
+                <button type="button" data-calc-set="stamina" data-mod="normal stamina">Set as Normal Stamina</button>
+                <button type="button" data-calc-set="stamina" data-mod="omega stamina">Set as Omega Stamina</button>
+                <button type="button" data-calc-set="stamina" data-mod="od stamina">Set as Od Stamina</button>
+                <p id="calc-stamina-error" class="calc-error" role="status"></p>
+            </section>
+            <section aria-labelledby="calc-enmity-heading">
+                <h2 id="calc-enmity-heading">Enmity</h2>
+                <label>Modifier <input id="calc-enmity-modifier" type="number" step="any" value="0"></label>
+                <label>Copies <input id="calc-enmity-copies" type="number" min="0" step="1" value="1"></label>
+                <label>Total <output id="calc-enmity-total"></output></label>
+                <button type="button" data-calc-set="enmity" data-mod="normal enmity">Set as Normal Enmity</button>
+                <button type="button" data-calc-set="enmity" data-mod="omega enmity">Set as Omega Enmity</button>
+                <button type="button" data-calc-set="enmity" data-mod="od enmity">Set as Od Enmity</button>
+                <button type="button" data-calc-set="enmity" data-mod="passive enmity">Set as Passive Enmity</button>
+                <p id="calc-enmity-error" class="calc-error" role="status"></p>
+            </section>
+        </div>
+    </main>
+</body>
+</html>

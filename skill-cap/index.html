@@ -14,6 +14,7 @@
     <script src="calculator.js"></script>
     <script src="ui.js"></script>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mod-calculator/mod-calculator.css">
     <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
     <!-- External libraries -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
@@ -25,6 +26,25 @@
 </head>
 
 <body>
+    <dialog id="app-dialog" aria-labelledby="app-dialog-title" aria-describedby="app-dialog-message">
+        <form id="app-dialog-form">
+            <h2 id="app-dialog-title"></h2>
+            <p id="app-dialog-message"></p>
+            <label id="app-dialog-input-label" hidden>
+                <span id="app-dialog-input-text"></span>
+                <input id="app-dialog-input" type="text" aria-describedby="app-dialog-error">
+            </label>
+            <p id="app-dialog-error" role="alert" hidden></p>
+            <label id="app-dialog-checkbox-label" hidden>
+                <input id="app-dialog-checkbox" type="checkbox">
+                <span id="app-dialog-checkbox-text"></span>
+            </label>
+            <div class="app-dialog-actions">
+                <button id="app-dialog-confirm" type="submit"></button>
+                <button id="app-dialog-cancel" type="button">Cancel</button>
+            </div>
+        </form>
+    </dialog>
     <div id="mods-area">
         <div>
             <button disabled id="delete-saved-team-button">Delete</button>
@@ -43,7 +63,7 @@
             <div id="status-list"></div>
             <table id="mods-input-table">
                 <tr class="header-row">
-                    <th>Mod</th>
+                    <th>Mod<br><button id="open-mod-calculator" type="button" aria-label="Open mod calculator" title="Open mod calculator"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="2" width="16" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 5h10v4H7zM7 12h2v2H7zm4 0h2v2h-2zm4 0h2v2h-2zm-8 4h2v2H7zm4 0h2v2h-2zm4 0h2v2h-2z" fill="currentColor"/></svg></button></th>
                     <th>Grid<br><button disabled id="jedmund-grid-import-button">Import<br>Jedmund</button></th>
                     <th>Passive<br><button id="char-emp-import-button">Import<br>EMPs</button></th>
                     <th>Buff</th>
@@ -62,11 +82,11 @@
                     <span><img src="./assets/light yupei.jpg" class="wonder-image" /><input id="light-yupei-check" class="wonder-input" type="checkbox" checked /></span>
                     <span><img src="./assets/dark yupei.jpg" class="wonder-image" /><input id="dark-yupei-check" class="wonder-input" type="checkbox" checked /></span>
 
-                    <span><img src="./assets/fire arcarum ring.jpg" class="wonder-image" /><input disabled id="fire-arcarum-ring-check" class="wonder-input" type="checkbox" /></span>
-                    <span><img src="./assets/water arcarum ring.jpg" class="wonder-image" /><input disabled id="water-arcarum-ring-check" class="wonder-input" type="checkbox" /></span>
+                    <span><img src="./assets/Secret_square.jpg" class="wonder-image" /><input disabled id="fire-arcarum-ring-check" class="wonder-input" type="checkbox" /></span>
+                    <span><img src="./assets/Secret_square.jpg" class="wonder-image" /><input disabled id="water-arcarum-ring-check" class="wonder-input" type="checkbox" /></span>
                     <span><img src="./assets/earth arcarum ring.jpg" class="wonder-image" /><input id="earth-arcarum-ring-check" class="wonder-input" type="checkbox" /></span>
-                    <span><img src="./assets/wind arcarum ring.jpg" class="wonder-image" /><input disabled id="wind-arcarum-ring-check" class="wonder-input" type="checkbox" /></span>
-                    <span><img src="./assets/light arcarum ring.jpg" class="wonder-image" /><input disabled id="light-arcarum-ring-check" class="wonder-input" type="checkbox" /></span>
+                    <span><img src="./assets/Secret_square.jpg" class="wonder-image" /><input disabled id="wind-arcarum-ring-check" class="wonder-input" type="checkbox" /></span>
+                    <span><img src="./assets/Secret_square.jpg" class="wonder-image" /><input disabled id="light-arcarum-ring-check" class="wonder-input" type="checkbox" /></span>
                     <span><img src="./assets/dark arcarum ring.jpg" class="wonder-image" /><input id="dark-arcarum-ring-check" class="wonder-input" type="checkbox" /></span>
                 </div>
                 <span><img src="./assets/signum heredis.jpg" class="wonder-image" /><input id="ele-atk-wonder-check" class="wonder-input" type="checkbox" checked /></span>
@@ -110,7 +130,9 @@
                 <span><img src="./assets/DEF Down.png" /><input id="enemy-def-down-input" value="0" />
                     <p>%</p>
                 </span>
-                <span><img src="./assets/Unique DEF Down.png" /><input id="def-down-sp-check" type="checkbox" /></span>
+                <span><img src="./assets/Unique DEF Down.png" /><input id="def-down-sp-input" value="0" aria-label="Unique DEF Down" />
+                    <p>%</p>
+                </span>
             </div>
             <div>
                 <span>DMG Elem <select id="ally-dmg-elem-select">
@@ -164,7 +186,7 @@
 </select></span>
                 <span hidden>Bullet PWR <input id="bullet-pwr-input" value="100" /></span>
                 <span><img src="./assets/Perpetuity Ring.png" /><input id="perp-ring-check" type="checkbox" /></span>
-                <span><img src="./assets/eternal wonder.jpg" /><img src="./assets/zodiac wonder.jpg" /><input id="perp-wonder-check" type="checkbox" /></span>
+                <span><img src="./assets/eternal wonder.jpg" /><img src="./assets/zodiac wonder.jpg" /><img src="./assets/letters wonder.jpg" /><input id="perp-wonder-check" type="checkbox" /></span>
             </div>
             <div>
                 <span>Mode <select id="mode-select">
@@ -218,7 +240,7 @@
                         <p class="custom-cap-info">%</p>
                         <span class="cap-info"></span><span class="cap-info"></span><span class="cap-info"></span><span class="cap-info"></span>
                     </div>
-                    <div id="rng-result-table"></div>
+                    <div id="rng-result-table" class="hide-sub-numbers"></div>
                 </div>
             </div>
         </div>

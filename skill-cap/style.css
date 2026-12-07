@@ -6,6 +6,42 @@ body {
     font-family: sans-serif;
 }
 
+#app-dialog {
+    max-width: min(28em, 90vw);
+}
+
+#app-dialog::backdrop {
+    background: rgba(0, 0, 0, 0.4);
+}
+
+#app-dialog h2 {
+    margin-top: 0;
+}
+
+#app-dialog-input-label:not([hidden]),
+#app-dialog-checkbox-label:not([hidden]) {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    margin: 0.8em 0;
+}
+
+#app-dialog input[type="text"] {
+    width: 18em;
+    max-width: 100%;
+    text-align: left;
+}
+
+#app-dialog-error {
+    color: #a00000;
+}
+
+.app-dialog-actions {
+    display: flex;
+    gap: 0.5em;
+    margin-top: 1em;
+}
+
 .context-menu {
     display: none;
     position: fixed;
@@ -78,6 +114,7 @@ input.empty {
 }
 
 #enemy-def-down-input,
+#def-down-sp-input,
 #enemy-def-up-input,
 #enemy-def-input,
 #amp-wonder-input,
@@ -297,7 +334,7 @@ span:has(>.sub-table-input:not(.active)) {
     }
 }
 
-@media only screen and (max-width: 1200px) {
+@media only screen and (max-width: 1300px) {
     #validate-area {
         flex-direction: column-reverse;
         gap: 0;

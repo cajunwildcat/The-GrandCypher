@@ -1,6 +1,7 @@
 let MODE = "find";
 let allowedMods = new Set([MODS.normal_might, MODS.omega_might, MODS.od_might, MODS.ex_might, MODS.ex_might_sp, MODS.normal_stamina, MODS.omega_stamina, MODS.od_stamina, MODS.normal_enmity, MODS.omega_enmity, MODS.od_enmity, MODS.elem_atk, MODS.elem_atk_prog, MODS.counter_dmg, MODS.grid_critical, MODS.perpetuity, MODS.strength, MODS.jammed, MODS.od_atk, MODS.break_atk, MODS.hype, MODS.sleep, MODS.stone, MODS.assassin, MODS.weapon_ca_dmg, MODS.passive_ca_dmg, MODS.na_dmg, MODS.stackable_atk_up, MODS.stackable_atk_up_sp, MODS.attack_down, MODS.stackable_atk_down, MODS.global_field, MODS.local_field, MODS.primarch_summon, MODS.passive_enmity, MODS.sex_atk, MODS.debuff_atk, MODS.moon_prog, MODS.bounty_atk, MODS.dmg_cap_pen, MODS.crit_dmg, MODS.bf_atk, MODS.bf_ca_dmg, MODS.bf_skill_dmg, MODS.skill_dmg, MODS.cb_dmg, MODS.def_ignore, MODS.dmg_cap, MODS.dmg_cap_sp, MODS.na_dmg_cap, MODS.skill_dmg_cap, MODS.skill_dmg_cap_sp, MODS.ca_dmg_cap, MODS.sp_ca_dmg_cap, MODS.cb_dmg_cap, MODS.fc_dmg_cap, MODS.dmg_amp, MODS.omega_dmg_amp, MODS.od_dmg_amp, MODS.elem_dmg_amp, MODS.null_amp, MODS.na_dmg_amp, MODS.na_dmg_amp_sp, MODS.skill_dmg_amp, MODS.skill_dmg_amp_sp, MODS.ca_dmg_amp, MODS.ca_dmg_amp_sp, MODS.cb_dmg_amp, MODS.fc_dmg_amp, MODS.dmg_supp, MODS.na_dmg_supp, MODS.na_dmg_supp_sp, MODS.skill_dmg_supp, MODS.skill_dmg_supp_sp, MODS.ca_dmg_supp, MODS.ca_dmg_supp_sp, MODS.wide_open_1, MODS.wide_open_2, MODS.wide_open_3, MODS.wide_open_4, MODS.wide_open_5, MODS.wide_open_6, MODS.unique_na_supp, MODS.buff_critical]);
 let activeStatuses = new Set();
+let calculatorWindow = null;
 const modOrder = Object.values(MODS);
 let customModList = {};
 let EMPwarning = JSON.parse(getLocalStor("emp-warning", true));
@@ -29,6 +30,57 @@ const EMPMap = {
     "Supp. Skill DMG": MODS.skill_dmg_supp,
     "N.A. DMG Amplify": MODS.na_dmg_amp,
     "C.A. DMG Amplify": MODS.ca_dmg_amp
+}
+
+function showAppDialog({ title, message, inputLabel = null, checkboxLabel = null, confirmLabel = "OK", cancel = true, validate = null }) {
+    let dialog = document.querySelector("#app-dialog");
+    let form = document.querySelector("#app-dialog-form");
+    let input = document.querySelector("#app-dialog-input");
+    let checkbox = document.querySelector("#app-dialog-checkbox");
+    let confirmButton = document.querySelector("#app-dialog-confirm");
+    let cancelButton = document.querySelector("#app-dialog-cancel");
+    let error = document.querySelector("#app-dialog-error");
+    document.querySelector("#app-dialog-title").textContent = title;
+    document.querySelector("#app-dialog-message").textContent = message;
+    document.querySelector("#app-dialog-input-label").hidden = inputLabel === null;
+    document.querySelector("#app-dialog-input-text").textContent = inputLabel ?? "";
+    document.querySelector("#app-dialog-checkbox-label").hidden = checkboxLabel === null;
+    document.querySelector("#app-dialog-checkbox-text").textContent = checkboxLabel ?? "";
+    input.value = "";
+    checkbox.checked = false;
+    error.textContent = "";
+    error.hidden = true;
+    confirmButton.textContent = confirmLabel;
+    cancelButton.hidden = !cancel;
+    dialog.returnValue = "";
+
+    return new Promise(resolve => {
+        form.onsubmit = event => {
+            event.preventDefault();
+            let validationError = validate ? validate(input.value) : "";
+            if (validationError) {
+                error.textContent = validationError;
+                error.hidden = false;
+                input.focus();
+                return;
+            }
+            dialog.close("confirm");
+        };
+        form.onkeydown = event => {
+            if (event.key === "Enter" && event.target === checkbox) {
+                event.preventDefault();
+                form.requestSubmit(confirmButton);
+            }
+        };
+        cancelButton.onclick = () => dialog.close("cancel");
+        dialog.onclose = () => resolve({
+            confirmed: dialog.returnValue === "confirm",
+            value: input.value,
+            checked: checkbox.checked
+        });
+        dialog.showModal();
+        (inputLabel === null ? confirmButton : input).focus();
+    });
 }
 
 function setupSaveTeamControls() {
@@ -87,24 +139,41 @@ function setupSaveTeamControls() {
         setupAddModRowSelect();
         inputUpdated();
     }
-    saveNewButton.onclick = () => {
-        let newTeamName = prompt("Enter a name for the team:");
+    saveNewButton.onclick = async () => {
+        let result = await showAppDialog({
+            title: "Save team",
+            message: "Enter a name for the team:",
+            inputLabel: "Team name",
+            confirmLabel: "Save",
+            validate: name => name === "Empty" ? "That is a reserved name. Enter another name."
+                : name === "" ? "Enter a team name." : ""
+        });
+        if (!result.confirmed) return;
+        let newTeamName = result.value;
         let savedTeamNames = Object.keys(savedTeams);
         let overwrite = false;
-        do {
-            if (newTeamName == "Empty") newTeamName = prompt("That is a reserved name. Enter another name:");
-            if (newTeamName == "") newTeamName = prompt("That is an invalid name. Enter another name:");
-            if (savedTeamNames.includes(newTeamName) && !(overwrite = confirm("There is already a team with that name. Do you want to overrite it?"))) return;
-        } while (newTeamName == "Empty" || newTeamName == "");
-        if (!newTeamName) return;
+        if (savedTeamNames.includes(newTeamName)) {
+            let confirmation = await showAppDialog({
+                title: "Overwrite team",
+                message: "There is already a team with that name. Do you want to overwrite it?",
+                confirmLabel: "Overwrite"
+            });
+            if (!confirmation.confirmed) return;
+            overwrite = true;
+        }
         saveTeam(newTeamName);
         if (!overwrite) addTeamToSel(newTeamName);
         teamSel.value = newTeamName;
         $(teamSel).trigger("chosen:updated");
     }
     saveButton.onclick = () => saveTeam(teamSel.value);
-    delButton.onclick = () => {
-        if (!confirm(`Are you sure you want to delete the saved team "${teamSel.value}"?`)) return;
+    delButton.onclick = async () => {
+        let result = await showAppDialog({
+            title: "Delete team",
+            message: `Are you sure you want to delete the saved team "${teamSel.value}"?`,
+            confirmLabel: "Delete"
+        });
+        if (!result.confirmed) return;
         delete savedTeams[teamSel.value];
         teamSel.selectedOptions[0].remove();
         setLocalStor("saved-teams", savedTeams);
@@ -114,6 +183,7 @@ function setupSaveTeamControls() {
 
 function setupResultTable() {
     let table = document.querySelector("#rng-result-table");
+    document.querySelector("#sub-table-select").value = "None";
     for (let i = 0; i < 101; i++) {
         let s = document.createElement("span");
         s.classList.add("rng-number");
@@ -159,6 +229,7 @@ function setupClassSelect() {
 
 function setupDMGCapContextMenu() {
     let capSelect = document.querySelector("#dmg-cap-select");
+    let dmgModInput = document.querySelector("#dmg-mod-input");
     let capControl = capSelect.nextElementSibling?.classList.contains("chosen-container")
         ? capSelect.nextElementSibling
         : capSelect;
@@ -169,6 +240,11 @@ function setupDMGCapContextMenu() {
     copyButton.type = "button";
     copyButton.textContent = "Copy value";
     copyButton.setAttribute("role", "menuitem");
+    let copyModCapButton = document.createElement("button");
+    copyModCapButton.type = "button";
+    copyModCapButton.textContent = "Copy mod and cap";
+    copyModCapButton.setAttribute("role", "menuitem");
+    menu.appendChild(copyModCapButton);
     menu.appendChild(copyButton);
     document.body.appendChild(menu);
 
@@ -176,23 +252,47 @@ function setupDMGCapContextMenu() {
         menu.classList.remove("visible");
     }
 
+    function getDamageModifier() {
+        let value = dmgModInput.value.trim();
+        return value !== "" && Number.isFinite(Number(value)) ? Number(value) : null;
+    }
+
+    ["mousedown", "mouseup"].forEach(type => {
+        capControl.addEventListener(type, event => {
+            if (event.button === 2) event.stopImmediatePropagation();
+        }, true);
+    });
+
     capControl.addEventListener("contextmenu", event => {
         event.preventDefault();
+        if (capControl.classList.contains("chosen-with-drop")) $(capSelect).trigger("chosen:close");
         copyButton.disabled = !capSelect.value;
+        copyModCapButton.disabled = !capSelect.value || getDamageModifier() === null;
         menu.classList.add("visible");
         menu.style.left = `${Math.max(0, Math.min(event.clientX, window.innerWidth - menu.offsetWidth))}px`;
         menu.style.top = `${Math.max(0, Math.min(event.clientY, window.innerHeight - menu.offsetHeight))}px`;
     });
 
-    copyButton.addEventListener("click", async () => {
+    async function copyToClipboard(text) {
         try {
-            await navigator.clipboard.writeText(capSelect.value);
+            await navigator.clipboard.writeText(text);
             hideMenu();
         } catch (error) {
             console.error("Could not copy the selected damage cap.", error);
             alert("Could not copy the selected damage cap. Clipboard access may be unavailable.");
             hideMenu();
         }
+    }
+
+    copyButton.addEventListener("click", () => copyToClipboard(capSelect.value));
+    copyModCapButton.addEventListener("click", () => {
+        let modifier = getDamageModifier();
+        if (!capSelect.value || modifier === null) {
+            alert("Select a damage cap and enter a valid damage modifier before copying.");
+            hideMenu();
+            return;
+        }
+        return copyToClipboard(`${modifier}% mod | ${capSelect.value} cap`);
     });
 
     document.addEventListener("pointerdown", event => {
@@ -245,17 +345,38 @@ function statusSelectChanged() {
 }
 
 async function importCharEMPS(importText = null) {
-    if (EMPwarning && !confirm(`This will clear the "Passive" column in the mod table. Do you want to continue?\nYou can toggle this warning by typing "toggleEMPWarning()" in the dev console.`)) return;
+    if (EMPwarning) {
+        let result = await showAppDialog({
+            title: "Import EMPs",
+            message: 'This will clear the "Passive" column in the mod table. Do you want to continue?',
+            checkboxLabel: "Don't show this warning again",
+            confirmLabel: "Import"
+        });
+        if (!result.confirmed) return;
+        if (result.checked) {
+            EMPwarning = false;
+            setLocalStor("emp-warning", EMPwarning);
+        }
+    }
     if (!importText) {
-        await navigator.clipboard.readText().then(r => importText = r);
+        try {
+            importText = await navigator.clipboard.readText();
+        } catch (error) {
+            console.error("Could not read EMPs from the clipboard.", error);
+            await showAppDialog({ title: "Import EMPs", message: "Could not read the clipboard. Check clipboard permissions and try again.", cancel: false });
+            return;
+        }
         try {
             importText = JSON.parse(importText);
-        } catch (e) {
-            alert("The contents on the clipboard weren't in the expected format.")
+        } catch (error) {
+            await showAppDialog({ title: "Import EMPs", message: "The contents on the clipboard weren't in the expected format.", cancel: false });
             return;
         }
     }
-    document.querySelector("#perp-ring-check").checked = false;
+    if (!Array.isArray(importText)) {
+        await showAppDialog({ title: "Import EMPs", message: "The contents on the clipboard weren't in the expected format.", cancel: false });
+        return;
+    }
     [...document.querySelectorAll("#mods-input-table td:nth-child(3) .mod-value-input")].forEach(inp => inp.value = "");
     [...document.querySelectorAll("#mods-input-table td:nth-child(2) .mod-value-input")].filter(v => v.value == "").forEach(v => {
         let row = v.closest("tr");
@@ -273,8 +394,8 @@ async function importCharEMPS(importText = null) {
             if (src == "emp") val = [3, 4, 6][val - 1];
             else val += 2;
         }
-        else if (src == "perp-ring" && s[1]) {
-            document.querySelector("#perp-ring-check").checked = true;
+        else if (src == "perp-ring") {
+            document.querySelector("#perp-ring-check").checked = s[1];
             return;
         }
         let inp = document.querySelector(`#mods-input-table tr[id="${skill}"] td:nth-child(3) .mod-value-input`);
@@ -475,7 +596,17 @@ function clearCapSel() {
 }
 
 function findDMGCap(input) {
-    let [results, checkCount, skipTypes] = calcCap(getInputVal("dmg-type-select"), makeModList(), DMGCAPS[getInputVal("hard-cap-select")], input);
+    let modList = makeModList();
+    if (!input.length || input.some(value => !Number.isFinite(value)) ||
+        !Number.isFinite(modList[MODS.base_atk]) || modList[MODS.base_atk] <= 0 ||
+        !Number.isFinite(modList[MODS.dmg_mod]) || modList[MODS.dmg_mod] <= 0) {
+        fillResultTable(new Array(101).fill(0));
+        clearCapSel();
+        document.querySelectorAll("#cap-info-row .cap-info").forEach(info => info.textContent = "");
+        document.querySelector("#result-match-count").textContent = "Enter a positive Base ATK and DMG Mod, and at least one valid observed damage value.";
+        return;
+    }
+    let [results, checkCount, skipTypes] = calcCap(getInputVal("dmg-type-select"), modList, DMGCAPS[getInputVal("hard-cap-select")], input);
     if (results.length == 1 || (results.length > 1 && results[0].match > (results[1].match * 2))) {
         let cap = results[0].id;
         let capSel = document.querySelector("#dmg-cap-select");
@@ -533,7 +664,7 @@ function addModsTableRow(modID, gridValue = []) {
         cell.style.textAlign = "center";
         let input = document.createElement("input");
         input.type = "checkbox";
-        input.checked = gridValue;
+        input.checked = typeof gridValue === "object" && !Array.isArray(gridValue) ? gridValue.checked === true : gridValue;
         input.oninput = modListInput;
         let label = document.createElement("span");
         label.textContent = "100%?";
@@ -639,6 +770,28 @@ function setupAddModRowSelect() {
     $(sel).trigger("chosen:updated");
 }
 
+function getCalculatorMods() {
+    let active = [...document.querySelectorAll("#mods-input-table .mod-row")].map(row => row.id);
+    let available = new Set([...allowedMods, ...active]);
+    return modOrder.filter(mod => mod !== MODS.grid_critical && available.has(mod));
+}
+
+function setCalculatorGridMod(mod, value) {
+    if (!getCalculatorMods().includes(mod) || !Number.isFinite(value)) {
+        throw new Error("Cannot set this mod or value.");
+    }
+    let row = [...document.querySelectorAll("#mods-input-table .mod-row")].find(candidate => candidate.id === mod);
+    if (!row) {
+        addModsTableRow(mod);
+        setupAddModRowSelect();
+        row = [...document.querySelectorAll("#mods-input-table .mod-row")].find(candidate => candidate.id === mod);
+    }
+    let input = row?.querySelector(".mod-value-input");
+    if (!input) throw new Error("The mod does not have a numeric Grid input.");
+    input.value = value;
+    modListInput();
+}
+
 function createModRow(e) {
     addModsTableRow(e.target.value);
     setupAddModRowSelect();
@@ -688,7 +841,7 @@ function makeModList() {
         if (row.id == skipAmp) return;
         if (row.id == MODS.elem_dmg_amp && superior != 1) return;
         if ((row.id == MODS.elem_atk || row.id == MODS.elem_atk_prog) && !getsElemATK) return;
-        if (row.id == MODS.grid_critical) addMod(row.id, row.querySelector("input").checked);
+        if (row.id == MODS.grid_critical) addMod(row.id, row.querySelector("input[type='checkbox']").checked);
         else addMod(row.id, [...row.querySelectorAll("input")].map(i => parseFloat(i.value || 0)).reduce(sumArr));
     });
     //wonders
@@ -708,7 +861,7 @@ function makeModList() {
     //misc
     addMod(MODS.def_down, getInputVal("enemy-def-down-input"));
     addMod(MODS.def_up, getInputVal("enemy-def-up-input"));
-    if (getCheckBox("def-down-sp-check")) addMod(MODS.sp_def_down, 10);
+    addMod(MODS.sp_def_down, getInputVal("def-down-sp-input"));
     if (getsElemATK) {
         addMod(MODS.crew_ship, getInputVal("crew-ship-input"));
         addMod(MODS.crew_reactor, getInputVal("crew-reactor-input"));
@@ -758,6 +911,7 @@ function makeModList() {
 
 window.onload = () => {
     document.querySelectorAll("input, textarea").forEach(input => {
+        if (input.closest("#app-dialog")) return;
         let handler = inputUpdated;
         switch (input.id) {
             case "base-atk-input":
@@ -794,6 +948,13 @@ window.onload = () => {
         $(select).on("change", handler);
     });
     document.querySelector("#char-emp-import-button").onclick = () => importCharEMPS();
+    document.querySelector("#open-mod-calculator").onclick = () => {
+        if (!calculatorWindow || calculatorWindow.closed) {
+            calculatorWindow = window.open("mod-calculator/mod-calculator.html", "_blank", "popup=yes,width=800,height=530");
+        }
+        if (calculatorWindow) calculatorWindow.focus();
+        else alert("The calculator popup was blocked. Allow popups for this page and try again.");
+    };
     setupResultTable();
     setupDMGCapSelect();
     setupModsTableRows();
