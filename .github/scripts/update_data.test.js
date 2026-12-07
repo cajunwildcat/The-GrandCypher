@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync } from 'node:fs';
-import { bookmarkMins, decodeHtmlFields, fetchData, fetchWeaponSkills, indexWeaponSkills, transformData, weaponSkillFields } from './update_data.js';
+import { bookmarkMins, decodeHtmlFields, fetchData, fetchWeaponSkills, gbfdleCharacters, indexWeaponSkills, transformData, weaponSkillFields } from './update_data.js';
 
 test('decodes every occurrence in nested fields without changing other values', () => {
     const input = {
@@ -51,6 +51,30 @@ test('normalizes character fields before deriving output and bookmark data', () 
     assert.deepEqual(character.weapon, ["Sword's"]);
     assert.equal(character.recruitWeapon, "X&Y's");
     assert.equal(bookmarkMins.characters[id], character.pageName);
+});
+
+test('builds GBFdle data from normalized characters without dropping non-SSR entries', () => {
+    const characters = transformData('characters', [{
+        id: 9876543210, styleId: 2, pageName: "A&#039;s &amp; B",
+        rarity: 'SSR', element: ' Fire ', race: [' Human '], type: ' Attack ',
+        weapon: [' Sword ', ' Dagger '], jpname: '名&amp;前', series: 'Summer',
+        maxUncap: 0,
+    }, {
+        id: 9876543200, styleId: 1, pageName: 'Other', rarity: 'SR',
+        element: 'Water', race: ['Erune'], type: 'Defense', weapon: ['Staff'],
+        jpname: null, series: null, maxUncap: 0,
+    }]);
+
+    assert.deepEqual(gbfdleCharacters(characters), {
+        '9876543212': {
+            pageName: "A's & B", rarity: 'SSR', element: 'Fire', race: ['Human'],
+            type: 'Attack', weapon: ['Sword', 'Dagger'], jpname: '名&前', series: 'Summer',
+        },
+        '9876543200': {
+            pageName: 'Other', rarity: 'SR', element: 'Water', race: ['Erune'],
+            type: 'Defense', weapon: ['Staff'], jpname: null, series: null,
+        },
+    });
 });
 
 test('normalizes previously untouched fields and bookmark values', () => {

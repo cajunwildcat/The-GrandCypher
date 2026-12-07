@@ -1,5 +1,11 @@
 # Data updater
 
+The updater writes `gbfdle-mins.json` as an ID-keyed character map for GBFdle.
+It includes all rarities and only the fields used by the game and its weekly
+scheduler: `pageName`, `rarity`, `element`, `race`, `type`, `weapon`, `jpname`,
+and `series`. It is derived from the same normalized data as
+`readable/characters.json`.
+
 The updater writes weapon data to `readable/weapons.json` and
 `grid-maker-mins.json`. Each weapon has `skill1` through `skill4`. A skill
 contains `name`, `icon`, `lvl`, and an `upgrades` array. Each upgrade contains

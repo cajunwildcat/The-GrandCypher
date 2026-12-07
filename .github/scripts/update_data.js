@@ -289,6 +289,13 @@ export function transformData(key, data, weaponSkills = {}) {
     return jqQueries[key](data, weaponSkills);
 }
 
+export function gbfdleCharacters(characters) {
+    return Object.fromEntries(Object.entries(characters).map(([id, character]) => {
+        const { pageName, rarity, element, race, type, weapon, jpname, series } = character;
+        return [id, { pageName, rarity, element, race, type, weapon, jpname, series }];
+    }));
+}
+
 const ERROR_LOG_FILE = './assets/error_log.json';
 
 function loadErrorLog() {
@@ -360,6 +367,7 @@ async function processData() {
     }
     writeFileSync("bookmarklet-mins.json", JSON.stringify(bookmarkMins, null, 0));
     writeFileSync("grid-maker-mins.json", JSON.stringify(gridMakerMins, null, 0));
+    writeFileSync("gbfdle-mins.json", JSON.stringify(gbfdleCharacters(gridMakerMins.characters)));
 }
 
 function addImageDownload(itemID, itemType, options = {}) {
