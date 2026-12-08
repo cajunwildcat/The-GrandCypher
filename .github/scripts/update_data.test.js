@@ -97,7 +97,7 @@ test('normalizes previously untouched fields and bookmark values', () => {
         bullet1: 'A&amp;B',
     }], weaponSkills)['test-weapon'];
     assert.equal(weapon.character, "C'D & E");
-    assert.deepEqual(weapon.skill1, { name: 'X&Y', icon: 'A&B.png', lvl: 0, upgrades: [] });
+    assert.deepEqual(weapon.skill1, { name: 'X&Y', icon: 'A&B', lvl: 0, upgrades: [] });
     assert.equal(weapon.bullets[0], 'a&b');
 });
 
@@ -116,15 +116,15 @@ test('embeds ordered base-skill upgrades and a fourth skill without selectable v
         id: weaponId, pageName: 'Sword of Repudiation', maxUncap: 6, type: 'sabre', series: 'dark opus',
     }], skills)[weaponId];
     assert.deepEqual(weapon.skill1, {
-        name: "Zion's Majesty", icon: 'majesty.png', lvl: 0,
+        name: "Zion's Majesty", icon: 'majesty', lvl: 0,
         upgrades: [
-            { name: 'Majesty II', icon: 'majesty2.png', lvl: 220 },
-            { name: 'Apotheosis', icon: 'apotheosis.png', lvl: 230 },
+            { name: 'Majesty II', icon: 'majesty2', lvl: 220 },
+            { name: 'Apotheosis', icon: 'apotheosis', lvl: 230 },
         ],
     });
     assert.equal(weapon.skill2.name, 'Guiding Revelation');
     assert.deepEqual(weapon.skill3, { name: null, icon: null, lvl: null, upgrades: [] });
-    assert.deepEqual(weapon.skill4, { name: 'Fourth', icon: 'fourth.png', lvl: 230, upgrades: [] });
+    assert.deepEqual(weapon.skill4, { name: 'Fourth', icon: 'fourth', lvl: 230, upgrades: [] });
     assert.throws(() => indexWeaponSkills([rows[0], rows[0]]), /Duplicate weapon skill/);
 });
 
@@ -160,8 +160,19 @@ test('uses the existing asset filename casing for base and upgraded icons', () =
         { weaponId: 1, ix: 1, type: 'base', upgrade: 1, name: 'Upgrade', icon: `${stem.toLowerCase()}.png`, lvl: 200 },
     ]);
     const { skill1 } = weaponSkillFields(1, skills);
-    assert.equal(skill1.icon, `${stem}.png`);
-    assert.equal(skill1.upgrades[0].icon, `${stem}.png`);
+    assert.equal(skill1.icon, stem);
+    assert.equal(skill1.upgrades[0].icon, stem);
+});
+
+test('removes extensions from every icon in weapon skill icon sets', () => {
+    const skills = indexWeaponSkills([
+        { weaponId: 2, ix: 1, type: 'base', upgrade: 0, name: 'Base', icon: 'first.png;second.PNG', lvl: 0 },
+        { weaponId: 2, ix: 1, type: 'base', upgrade: 1, name: 'Upgrade', icon: 'third.png;fourth.png', lvl: 200 },
+    ]);
+    const { skill1 } = weaponSkillFields(2, skills);
+
+    assert.equal(skill1.icon, 'first;second');
+    assert.equal(skill1.upgrades[0].icon, 'third;fourth');
 });
 
 test('normalizes names and Japanese names for the remaining data types', () => {

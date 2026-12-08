@@ -106,7 +106,7 @@ function prepareWeaponSkillVersion(version) {
         if (!weaponSkillIcons.has(key)) weaponSkillIcons.set(key, stem);
         const canonical = weaponSkillIcons.get(key);
         addImageDownload(`${canonical}.png`, "weapon skill");
-        return `${canonical}.png`;
+        return canonical;
     }).join(";");
     return { ...version, icon };
 }
