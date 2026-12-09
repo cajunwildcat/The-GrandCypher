@@ -39,6 +39,8 @@ test('normalizes character fields before deriving output and bookmark data', () 
         element: " Fire ", type: " Attack ", race: [" Human &amp; Other "],
         weapon: [" Sword&#039;s "], recruitWeapon: "X&amp;Y&#039;s", maxUncap: 0,
         styleName: "A&amp;B", customType: "C&#039;D",
+        maxAtk: 1234, flbAtk: 2345, bonusAtk: 3456,
+        maxHp: 111, flbHp: 222, bonusHp: 333,
     }];
     const id = '9876543212';
     const character = transformData('characters', [item])[id];
@@ -50,6 +52,13 @@ test('normalizes character fields before deriving output and bookmark data', () 
     assert.deepEqual(character.race, ['Human & Other']);
     assert.deepEqual(character.weapon, ["Sword's"]);
     assert.equal(character.recruitWeapon, "X&Y's");
+    assert.deepEqual(character.atk, [1234, 2345]);
+    assert.equal(character.crossFateAtk, 3456);
+    assert.deepEqual(character.hp, [111, 222]);
+    assert.equal(character.bonusHp, 333);
+    assert.equal(character.maxAtk, undefined);
+    assert.equal(character.flbAtk, undefined);
+    assert.equal(character.bonusAtk, undefined);
     assert.equal(bookmarkMins.characters[id], character.pageName);
 });
 
@@ -94,9 +103,13 @@ test('normalizes previously untouched fields and bookmark values', () => {
     const weapon = transformData('weapons', [{
         id: 'test-weapon', pageName: 'A&amp;B', maxUncap: 0, type: 'Gun',
         character: "C&#039;D &amp; E",
+        atk1: 1, atk100: 100, atk150: 150, atk200: 200, atk250: 250,
+        hp1: 2, hp100: 20, hp150: 30, hp200: 40, hp250: 50,
         bullet1: 'A&amp;B',
     }], weaponSkills)['test-weapon'];
     assert.equal(weapon.character, "C'D & E");
+    assert.deepEqual(weapon.atk, [1, 100, 150, 200, 250]);
+    assert.deepEqual(weapon.hp, [2, 20, 30, 40, 50]);
     assert.deepEqual(weapon.skill1, { name: 'X&Y', icon: 'A&B', lvl: 0, upgrades: [] });
     assert.equal(weapon.bullets[0], 'a&b');
 });
@@ -136,16 +149,16 @@ test('fetches all pages of weapon skills before indexing them', async () => {
             const params = new URL(url).searchParams;
             const offset = Number(params.get('offset'));
             offsets.push(offset);
-            assert.equal(params.get('limit'), '500');
-            const count = offset === 0 ? 500 : 1;
+            assert.equal(params.get('limit'), '5000');
+            const count = offset === 0 ? 5000 : 1;
             return { ok: true, json: async () => Array.from({ length: count }, (_, i) => ({
                 weaponId: offset + i, ix: 1, type: 'base', upgrade: 0, name: 'Skill', icon: 'icon.png', lvl: 0,
             })) };
         };
         const skills = await fetchWeaponSkills();
-        assert.deepEqual(offsets, [0, 500]);
-        assert.equal(Object.keys(skills).length, 501);
-        assert.equal(skills[500][1].name, 'Skill');
+        assert.deepEqual(offsets, [0, 5000]);
+        assert.equal(Object.keys(skills).length, 5001);
+        assert.equal(skills[5000][1].name, 'Skill');
     } finally {
         globalThis.fetch = originalFetch;
     }

@@ -14,8 +14,8 @@ const downloadlist = [];
 
 const urls = {
     summons: "https://gbf.wiki/index.php?title=Special:CargoExport&format=json&limit=MAX&tables=summons&fields=id%2C_pageName%3DpageName%2Cname%2Cevo_max%3DmaxUncap%2Crarity%2Celement%2Cseries%2Cjpname&formatversion=2",
-    characters: "https://gbf.wiki/index.php?title=Special:CargoExport&format=json&limit=MAX&tables=characters&fields=_pageName%3DpageName%2Cid%2Cseries%2Cstyle_name%3DstyleName%2Cstyle_id%3DstyleId%2Cjpname%2Cname%2Crelease_date%3DreleaseDate%2Cgender%2Cobtain%2C5star_date%3DflbDate%2Cmax_evo%3DmaxUncap%2Cexpedition_type%3DexpeditionType%2Crarity%2Celement%2Ctype%2Ccustomtype%2Crace%2Cjoin_weapon%3DrecruitWeapon%2Cweapon%2Cart_ex%3Dartex%2Cart_bonus%3Dartbonus%2Cgender%2Ccharid&formatversion=2",
-    weapons: "https://gbf.wiki/index.php?title=Special:CargoExport&format=json&limit=MAX&tables=weapons&fields=id%2C_pageName%3DpageName%2Cevo_max%3DmaxUncap%2Crarity%2Cseries%2Celement%2Ccharacter_unlock%3Dcharacter%2Ctype%2Cawakening%2Cawakening_type1%3DawakeningType1%2Cawakening_type2%3DawakeningType2%2Cjpname%2Cbullet1%2Cbullet2%2Cbullet3%2Cbullet4%2Cbullet5%2Cbullet6&formatversion=2",
+    characters: "https://gbf.wiki/index.php?title=Special:CargoExport&format=json&limit=MAX&tables=characters&fields=_pageName%3DpageName%2Cid%2Cseries%2Cstyle_name%3DstyleName%2Cstyle_id%3DstyleId%2Cjpname%2Cname%2Crelease_date%3DreleaseDate%2Cgender%2Cobtain%2C5star_date%3DflbDate%2Cmax_evo%3DmaxUncap%2Cmax_atk%3DmaxAtk%2Cflb_atk%3DflbAtk%2Cbonus_atk%3DbonusAtk%2Cmax_hp%3DmaxHp%2Cflb_hp%3DflbHp%2Cbonus_hp%3DbonusHp%2Cexpedition_type%3DexpeditionType%2Crarity%2Celement%2Ctype%2Ccustomtype%2Crace%2Cjoin_weapon%3DrecruitWeapon%2Cweapon%2Cart_ex%3Dartex%2Cart_bonus%3Dartbonus%2Cgender%2Ccharid&formatversion=2",
+    weapons: "https://gbf.wiki/index.php?title=Special:CargoExport&format=json&limit=MAX&tables=weapons&fields=id%2C_pageName%3DpageName%2Cevo_max%3DmaxUncap%2Crarity%2Cseries%2Celement%2Ccharacter_unlock%3Dcharacter%2Ctype%2Cawakening%2Cawakening_type1%3DawakeningType1%2Cawakening_type2%3DawakeningType2%2Cjpname%2Catk1%2Catk2%3Datk100%2Catk3%3Datk150%2Catk4%3Datk200%2Catk5%3Datk250%2Chp1%2Chp2%3Dhp100%2Chp3%3Dhp150%2Chp4%3Dhp200%2Chp5%3Dhp250%2Cbullet1%2Cbullet2%2Cbullet3%2Cbullet4%2Cbullet5%2Cbullet6&formatversion=2",
     abilities: "https://gbf.wiki/index.php?title=Special:CargoExport&format=json&limit=MAX&tables=class_skill&fields=ix%2Cname%2Cicon%2Cunique_key%3Did%2Cjpname&formatversion=2",
     classes: "https://gbf.wiki/index.php?title=Special:CargoExport&format=json&limit=MAX&tables=classes&fields=name%2Cjpname%2Cid_num%3Did%2Cid%3Dimgid&formatversion=2",
     minos: "https://gbf.wiki/index.php?title=Special:CargoExport&format=json&limit=MAX&tables=manatura&fields=name%2Cid%2Cjpname&formatversion=2",
@@ -24,7 +24,7 @@ const urls = {
 };
 
 const weaponSkillsUrl = "https://gbf.wiki/index.php?title=Special:CargoExport&format=json&tables=weapon_skills&fields=weapon_id%3DweaponId%2Cix%2Ctype%2Cupgrade%2Cicon%2Cname%2Clvl&where=type%3D%27base%27%20AND%20ix%3E%3D1%20AND%20ix%3C%3D4&order_by=unique_key&formatversion=2";
-const weaponSkillsPageSize = 500;
+const weaponSkillsPageSize = 5000;
 
 export const bookmarkMins = {
     characters: {},
@@ -195,6 +195,10 @@ const jqQueries = {
             gender: item.gender,
             obtain: item.obtain,
             flbDate: item.flbDate,
+            atk: [item.maxAtk, item.flbAtk],
+            crossFateAtk: item.bonusAtk,
+            hp: [item.maxHp, item.flbHp],
+            bonusHp: item.bonusHp,
             expeditionType: item.expeditionType,
             type: item.type.trim(),
             customType: item.customType,
@@ -219,6 +223,8 @@ const jqQueries = {
         return [item.id, {
             pageName: item.pageName,
             maxUncap: item.maxUncap,
+            atk: [item.atk1, item.atk100, item.atk150, item.atk200, item.atk250],
+            hp: [item.hp1, item.hp100, item.hp150, item.hp200, item.hp250],
             rarity: item.rarity,
             series: item.series,
             element: item.element,
