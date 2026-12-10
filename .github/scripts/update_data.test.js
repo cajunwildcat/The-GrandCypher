@@ -39,8 +39,9 @@ test('normalizes character fields before deriving output and bookmark data', () 
         element: " Fire ", type: " Attack ", race: [" Human &amp; Other "],
         weapon: [" Sword&#039;s "], recruitWeapon: "X&amp;Y&#039;s", maxUncap: 0,
         styleName: "A&amp;B", customType: "C&#039;D",
-        maxAtk: 1234, flbAtk: 2345, bonusAtk: 3456,
-        maxHp: 111, flbHp: 222, bonusHp: 333,
+        maxAtk: 1234, flbAtk: 2345, t5Atk: 3000, bonusAtk: 3456,
+        maxHp: 111, flbHp: 222, t5Hp: 300, bonusHp: 333,
+        baseDa: 7.5, baseTa: 0,
     }];
     const id = '9876543212';
     const character = transformData('characters', [item])[id];
@@ -52,10 +53,12 @@ test('normalizes character fields before deriving output and bookmark data', () 
     assert.deepEqual(character.race, ['Human & Other']);
     assert.deepEqual(character.weapon, ["Sword's"]);
     assert.equal(character.recruitWeapon, "X&Y's");
-    assert.deepEqual(character.atk, [1234, 2345]);
+    assert.deepEqual(character.atk, [1234, 2345, 3000]);
     assert.equal(character.crossFateAtk, 3456);
-    assert.deepEqual(character.hp, [111, 222]);
+    assert.deepEqual(character.hp, [111, 222, 300]);
     assert.equal(character.bonusHp, 333);
+    assert.equal(character.baseDa, 7.5);
+    assert.equal(character.baseTa, 0);
     assert.equal(character.maxAtk, undefined);
     assert.equal(character.flbAtk, undefined);
     assert.equal(character.bonusAtk, undefined);
