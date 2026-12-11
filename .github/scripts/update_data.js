@@ -12,19 +12,84 @@ const USER_AGENT = process.env.USER_AGENT;
 
 const downloadlist = [];
 
-const urls = {
-    summons: "https://gbf.wiki/index.php?title=Special:CargoExport&format=json&limit=MAX&tables=summons&fields=id%2C_pageName%3DpageName%2Cname%2Cevo_max%3DmaxUncap%2Crarity%2Celement%2Cseries%2Cjpname&formatversion=2",
-    characters: "https://gbf.wiki/index.php?title=Special:CargoExport&format=json&limit=MAX&tables=characters&fields=_pageName%3DpageName%2Cid%2Cseries%2Cstyle_name%3DstyleName%2Cstyle_id%3DstyleId%2Cjpname%2Cname%2Crelease_date%3DreleaseDate%2Cgender%2Cobtain%2C5star_date%3DflbDate%2Cmax_evo%3DmaxUncap%2Cmax_atk%3DmaxAtk%2Cflb_atk%3DflbAtk%2Ct5_atk%3Dt5Atk%2Cbonus_atk%3DbonusAtk%2Cmax_hp%3DmaxHp%2Cflb_hp%3DflbHp%2Ct5_hp%3Dt5Hp%2Cbonus_hp%3DbonusHp%2Cbase_da%3DbaseDa%2Cbase_ta%3DbaseTa%2Cexpedition_type%3DexpeditionType%2Crarity%2Celement%2Ctype%2Ccustomtype%2Crace%2Cjoin_weapon%3DrecruitWeapon%2Cweapon%2Cart_ex%3Dartex%2Cart_bonus%3Dartbonus%2Cgender%2Ccharid&formatversion=2",
-    weapons: "https://gbf.wiki/index.php?title=Special:CargoExport&format=json&limit=MAX&tables=weapons&fields=id%2C_pageName%3DpageName%2Cevo_max%3DmaxUncap%2Crarity%2Cseries%2Celement%2Ccharacter_unlock%3Dcharacter%2Ctype%2Cawakening%2Cawakening_type1%3DawakeningType1%2Cawakening_type2%3DawakeningType2%2Cjpname%2Catk1%2Catk2%3Datk100%2Catk3%3Datk150%2Catk4%3Datk200%2Catk5%3Datk250%2Chp1%2Chp2%3Dhp100%2Chp3%3Dhp150%2Chp4%3Dhp200%2Chp5%3Dhp250%2Cbullet1%2Cbullet2%2Cbullet3%2Cbullet4%2Cbullet5%2Cbullet6&formatversion=2",
-    abilities: "https://gbf.wiki/index.php?title=Special:CargoExport&format=json&limit=MAX&tables=class_skill&fields=ix%2Cname%2Cicon%2Cunique_key%3Did%2Cjpname&formatversion=2",
-    classes: "https://gbf.wiki/index.php?title=Special:CargoExport&format=json&limit=MAX&tables=classes&fields=name%2Cjpname%2Cid_num%3Did%2Cid%3Dimgid&formatversion=2",
-    minos: "https://gbf.wiki/index.php?title=Special:CargoExport&format=json&limit=MAX&tables=manatura&fields=name%2Cid%2Cjpname&formatversion=2",
-    shields: "https://gbf.wiki/index.php?title=Special:CargoExport&format=json&limit=MAX&tables=shields&fields=name%2Cid%2Cjpname&formatversion=2",
-    bullets: "https://gbf.wiki/index.php?title=Special:CargoExport&format=json&limit=MAX&tables=bullets&fields=name%2Cid%2Cjpname&formatversion=2",
+export const dataQueries = {
+    summons: {
+        table: "summons",
+        fields: {
+            id: null, _pageName: "pageName", name: null, evo_max: "maxUncap",
+            rarity: null, element: null, series: null, jpname: null,
+        },
+    },
+    characters: {
+        table: "characters",
+        fields: {
+            _pageName: "pageName", id: null, series: null, style_name: "styleName",
+            style_id: "styleId", jpname: null, name: null, release_date: "releaseDate",
+            gender: null, obtain: null, "5star_date": "flbDate", max_evo: "maxUncap",
+            max_atk: "maxAtk", flb_atk: "flbAtk", t5_atk: "t5Atk", bonus_atk: "bonusAtk",
+            max_hp: "maxHp", flb_hp: "flbHp", t5_hp: "t5Hp", bonus_hp: "bonusHp",
+            base_da: "baseDa", base_ta: "baseTa", expedition_type: "expeditionType",
+            rarity: null, element: null, type: null, customtype: null, race: null,
+            join_weapon: "recruitWeapon", weapon: null, art_ex: "artex",
+            art_bonus: "artbonus", charid: null,
+        },
+    },
+    weapons: {
+        table: "weapons",
+        fields: {
+            id: null, _pageName: "pageName", evo_min: "minUncap", evo_max: "maxUncap",
+            rarity: null, series: null, element: null, character_unlock: "character",
+            type: null, awakening: null, awakening_type1: "awakeningType1",
+            awakening_type2: "awakeningType2", jpname: null, atk1: null, atk2: "atk100",
+            atk3: "atk150", atk4: "atk200", atk5: "atk250", hp1: null, hp2: "hp100",
+            hp3: "hp150", hp4: "hp200", hp5: "hp250", bullet1: null, bullet2: null,
+            bullet3: null, bullet4: null, bullet5: null, bullet6: null,
+        },
+    },
+    abilities: {
+        table: "class_skill",
+        fields: { ix: null, name: null, icon: null, unique_key: "id", jpname: null },
+    },
+    classes: {
+        table: "classes",
+        fields: { name: null, jpname: null, id_num: "id", id: "imgid" },
+    },
+    minos: {
+        table: "manatura",
+        fields: { name: null, id: null, jpname: null },
+    },
+    shields: {
+        table: "shields",
+        fields: { name: null, id: null, jpname: null },
+    },
+    bullets: {
+        table: "bullets",
+        fields: { name: null, id: null, jpname: null },
+    },
 };
 
-const weaponSkillsUrl = "https://gbf.wiki/index.php?title=Special:CargoExport&format=json&tables=weapon_skills&fields=weapon_id%3DweaponId%2Cix%2Ctype%2Cupgrade%2Cicon%2Cname%2Clvl&where=type%3D%27base%27%20AND%20ix%3E%3D1%20AND%20ix%3C%3D4&order_by=unique_key&formatversion=2";
+const weaponSkillsQuery = {
+    table: "weapon_skills",
+    fields: { weapon_id: "weaponId", ix: null, type: null, upgrade: null, icon: null, name: null, lvl: null },
+    where: "type='base' AND ix>=1 AND ix<=4",
+    orderBy: "unique_key",
+};
 const weaponSkillsPageSize = 5000;
+
+export function createCargoUrl({ table, fields, limit = "MAX", offset, where, orderBy }) {
+    const url = new URL("https://gbf.wiki/index.php");
+    const params = url.searchParams;
+    params.set("title", "Special:CargoExport");
+    params.set("format", "json");
+    params.set("limit", limit);
+    params.set("tables", table);
+    params.set("fields", Object.entries(fields).map(([field, alias]) => alias ? `${field}=${alias}` : field).join(","));
+    if (offset !== undefined) params.set("offset", offset);
+    if (where !== undefined) params.set("where", where);
+    if (orderBy !== undefined) params.set("order_by", orderBy);
+    params.set("formatversion", "2");
+    return url.toString();
+}
 
 export const bookmarkMins = {
     characters: {},
@@ -224,6 +289,7 @@ const jqQueries = {
 
         return [item.id, {
             pageName: item.pageName,
+            minUncap: item.minUncap,
             maxUncap: item.maxUncap,
             atk: [item.atk1, item.atk100, item.atk150, item.atk200, item.atk250],
             hp: [item.hp1, item.hp100, item.hp150, item.hp200, item.hp250],
@@ -299,7 +365,7 @@ export function transformData(key, data, weaponSkills = {}) {
 
 export function gbfdleCharacters(characters) {
     return Object.fromEntries(Object.entries(characters).map(([id, character]) => {
-        const { pageName, rarity, element, race, type, weapon, jpname, series } = character;
+        const { pageName, rarity, element, race, type, weapon, jpPageName: jpname, series } = character;
         return [id, { pageName, rarity, element, race, type, weapon, jpname, series }];
     }));
 }
@@ -355,7 +421,7 @@ export async function fetchData(url) {
 export async function fetchWeaponSkills() {
     const rows = [];
     for (let offset = 0; ; offset += weaponSkillsPageSize) {
-        const page = await fetchData(`${weaponSkillsUrl}&limit=${weaponSkillsPageSize}&offset=${offset}`);
+        const page = await fetchData(createCargoUrl({ ...weaponSkillsQuery, limit: weaponSkillsPageSize, offset }));
         if (!Array.isArray(page)) throw new Error("Weapon skills Cargo response is not an array");
         rows.push(...page);
         if (page.length < weaponSkillsPageSize) return indexWeaponSkills(rows);
@@ -365,9 +431,9 @@ export async function fetchWeaponSkills() {
 async function processData() {
     console.log("Fetching weapon skills...");
     const weaponSkills = await fetchWeaponSkills();
-    for (const [key, url] of Object.entries(urls)) {
+    for (const [key, definition] of Object.entries(dataQueries)) {
         console.log(`Fetching ${key}...`);
-        const data = await fetchData(url);
+        const data = await fetchData(createCargoUrl(definition));
         const query = transformData(key, data, weaponSkills);
         gridMakerMins[key] = query;
         writeFileSync(`readable/${key}.json`, JSON.stringify(query, null, 2));

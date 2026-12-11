@@ -1,7 +1,28 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync } from 'node:fs';
-import { bookmarkMins, decodeHtmlFields, fetchData, fetchWeaponSkills, gbfdleCharacters, indexWeaponSkills, transformData, weaponSkillFields } from './update_data.js';
+import { bookmarkMins, createCargoUrl, dataQueries, decodeHtmlFields, fetchData, fetchWeaponSkills, gbfdleCharacters, indexWeaponSkills, transformData, weaponSkillFields } from './update_data.js';
+
+test('builds Cargo URLs with aliased fields and encoded query options', () => {
+    const url = new URL(createCargoUrl({
+        table: 'test_table',
+        fields: { id: null, evo_min: 'minUncap' },
+        limit: 50,
+        offset: 0,
+        where: "name='A & B'",
+        orderBy: 'unique_key',
+    }));
+    assert.equal(url.origin + url.pathname, 'https://gbf.wiki/index.php');
+    assert.deepEqual(Object.fromEntries(url.searchParams), {
+        title: 'Special:CargoExport', format: 'json', limit: '50', tables: 'test_table',
+        fields: 'id,evo_min=minUncap', offset: '0', where: "name='A & B'",
+        order_by: 'unique_key', formatversion: '2',
+    });
+    const weaponParams = new URL(createCargoUrl(dataQueries.weapons)).searchParams;
+    assert.equal(weaponParams.get('limit'), 'MAX');
+    assert.ok(weaponParams.get('fields').split(',').includes('evo_min=minUncap'));
+    assert.equal(weaponParams.has('offset'), false);
+});
 
 test('decodes every occurrence in nested fields without changing other values', () => {
     const input = {
@@ -74,17 +95,17 @@ test('builds GBFdle data from normalized characters without dropping non-SSR ent
     }, {
         id: 9876543200, styleId: 1, pageName: 'Other', rarity: 'SR',
         element: 'Water', race: ['Erune'], type: 'Defense', weapon: ['Staff'],
-        jpname: null, series: null, maxUncap: 0,
+        jpname: '別', series: null, maxUncap: 0,
     }]);
 
     assert.deepEqual(gbfdleCharacters(characters), {
         '9876543212': {
             pageName: "A's & B", rarity: 'SSR', element: 'Fire', race: ['Human'],
-            type: 'Attack', weapon: ['Sword', 'Dagger'], jpname: '名&前', series: 'Summer',
+            type: 'Attack', weapon: ['Sword', 'Dagger'], jpname: '名&前 (水着)', series: 'Summer',
         },
         '9876543200': {
             pageName: 'Other', rarity: 'SR', element: 'Water', race: ['Erune'],
-            type: 'Defense', weapon: ['Staff'], jpname: null, series: null,
+            type: 'Defense', weapon: ['Staff'], jpname: '別 ', series: null,
         },
     });
 });
@@ -104,13 +125,15 @@ test('normalizes previously untouched fields and bookmark values', () => {
         name: 'X&amp;Y', icon: 'A&amp;B.png', lvl: 0,
     }]);
     const weapon = transformData('weapons', [{
-        id: 'test-weapon', pageName: 'A&amp;B', maxUncap: 0, type: 'Gun',
+        id: 'test-weapon', pageName: 'A&amp;B', minUncap: 0, maxUncap: 3, type: 'Gun',
         character: "C&#039;D &amp; E",
         atk1: 1, atk100: 100, atk150: 150, atk200: 200, atk250: 250,
         hp1: 2, hp100: 20, hp150: 30, hp200: 40, hp250: 50,
         bullet1: 'A&amp;B',
     }], weaponSkills)['test-weapon'];
     assert.equal(weapon.character, "C'D & E");
+    assert.equal(weapon.minUncap, 0);
+    assert.equal(weapon.maxUncap, 3);
     assert.deepEqual(weapon.atk, [1, 100, 150, 200, 250]);
     assert.deepEqual(weapon.hp, [2, 20, 30, 40, 50]);
     assert.deepEqual(weapon.skill1, { name: 'X&Y', icon: 'A&B', lvl: 0, upgrades: [] });
@@ -129,8 +152,9 @@ test('embeds ordered base-skill upgrades and a fourth skill without selectable v
     ];
     const skills = indexWeaponSkills(rows);
     const weapon = transformData('weapons', [{
-        id: weaponId, pageName: 'Sword of Repudiation', maxUncap: 6, type: 'sabre', series: 'dark opus',
+        id: weaponId, pageName: 'Sword of Repudiation', minUncap: 4, maxUncap: 6, type: 'sabre', series: 'dark opus',
     }], skills)[weaponId];
+    assert.equal(weapon.minUncap, 4);
     assert.deepEqual(weapon.skill1, {
         name: "Zion's Majesty", icon: 'majesty', lvl: 0,
         upgrades: [
@@ -153,6 +177,10 @@ test('fetches all pages of weapon skills before indexing them', async () => {
             const offset = Number(params.get('offset'));
             offsets.push(offset);
             assert.equal(params.get('limit'), '5000');
+            assert.equal(params.get('tables'), 'weapon_skills');
+            assert.equal(params.get('fields'), 'weapon_id=weaponId,ix,type,upgrade,icon,name,lvl');
+            assert.equal(params.get('where'), "type='base' AND ix>=1 AND ix<=4");
+            assert.equal(params.get('order_by'), 'unique_key');
             const count = offset === 0 ? 5000 : 1;
             return { ok: true, json: async () => Array.from({ length: count }, (_, i) => ({
                 weaponId: offset + i, ix: 1, type: 'base', upgrade: 0, name: 'Skill', icon: 'icon.png', lvl: 0,
