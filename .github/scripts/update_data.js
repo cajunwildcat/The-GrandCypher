@@ -52,7 +52,7 @@ export const dataQueries = {
     },
     classes: {
         table: "classes",
-        fields: { name: null, jpname: null, id_num: "id", id: "imgid" },
+        fields: { name: null, jpname: null, id_num: "id", id: "imgid", wep1: null, wep2: null, row: null },
     },
     minos: {
         table: "manatura",
@@ -325,7 +325,9 @@ const jqQueries = {
         return [item.id, {
             name: item.name,
             imgid: item.imgid,
-            jpname: item.jpname
+            jpname: item.jpname,
+            weapons: [item.wep1, item.wep2],
+            row: item.row
         }];
     }),
 

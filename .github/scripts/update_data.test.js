@@ -234,6 +234,20 @@ test('normalizes names and Japanese names for the remaining data types', () => {
     }
 });
 
+test('includes both class weapon fields in the weapons array', () => {
+    assert.deepEqual(dataQueries.classes.fields, {
+        name: null, jpname: null, id_num: 'id', id: 'imgid', wep1: null, wep2: null, row: null,
+    });
+
+    const classData = transformData('classes', [{
+        id: 'test-class', name: 'Test Class', jpname: 'テスト',
+        wep1: 'Sword', wep2: 'Dagger', row: 'row-1',
+    }]);
+
+    assert.deepEqual(classData['test-class'].weapons, ['Sword', 'Dagger']);
+    assert.equal(classData['test-class'].row, 'row-1');
+});
+
 test('rejects unsuccessful fetches instead of returning empty data', async () => {
     const originalFetch = globalThis.fetch;
     try {
