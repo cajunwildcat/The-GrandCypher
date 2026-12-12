@@ -114,8 +114,15 @@ test('normalizes previously untouched fields and bookmark values', () => {
     const summon = transformData('summons', [{
         id: 'test-summon', pageName: "A&amp;B&#039;s", name: "C&amp;D",
         jpname: "名&#039;&amp;前", series: 'X&amp;Y', maxUncap: 0,
+        atk1: 1, atk100: 100, atk150: 150, atk200: 200, atk250: 250,
+        hp1: 2, hp100: 20, hp150: 30, hp200: 40, hp250: 50,
     }])['test-summon'];
     assert.equal(summon.series, 'X&Y');
+    assert.deepEqual(summon.atk, [1, 100, 150, 200, 250]);
+    assert.deepEqual(summon.hp, [2, 20, 30, 40, 50]);
+    const summonFields = new URL(createCargoUrl(dataQueries.summons)).searchParams.get('fields').split(',');
+    assert.ok(summonFields.includes('atk1') && summonFields.includes('atk5=atk250'));
+    assert.ok(summonFields.includes('hp1') && summonFields.includes('hp5=hp250'));
     assert.deepEqual(bookmarkMins.summons['test-summon'], {
         pageName: "A&B's", name: 'C&D', maxUncap: 0, jpname: "名'&前",
     });

@@ -3,6 +3,20 @@
     "pageName": "Wind Rabbit",
     "name": "Wind Rabbit",
     "maxUncap": 3,
+    "atk": [
+      50,
+      350,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      20,
+      140,
+      null,
+      null,
+      null
+    ],
     "rarity": "N",
     "element": "wind",
     "series": null,
@@ -12,6 +26,20 @@
     "pageName": "Air Devil",
     "name": "Air Devil",
     "maxUncap": 3,
+    "atk": [
+      45,
+      315,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      21,
+      147,
+      null,
+      null,
+      null
+    ],
     "rarity": "N",
     "element": "wind",
     "series": null,
@@ -21,6 +49,20 @@
     "pageName": "Killer Bee",
     "name": "Killer Bee",
     "maxUncap": 3,
+    "atk": [
+      55,
+      335,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      20,
+      149,
+      null,
+      null,
+      null
+    ],
     "rarity": "N",
     "element": "fire",
     "series": null,
@@ -30,6 +72,20 @@
     "pageName": "Goblin",
     "name": "Goblin",
     "maxUncap": 3,
+    "atk": [
+      55,
+      385,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      19,
+      133,
+      null,
+      null,
+      null
+    ],
     "rarity": "N",
     "element": "earth",
     "series": null,
@@ -39,6 +95,20 @@
     "pageName": "Scalewing",
     "name": "Scalewing",
     "maxUncap": 3,
+    "atk": [
+      50,
+      340,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      23,
+      160,
+      null,
+      null,
+      null
+    ],
     "rarity": "N",
     "element": "wind",
     "series": null,
@@ -48,6 +118,20 @@
     "pageName": "Pincer",
     "name": "Pincer",
     "maxUncap": 3,
+    "atk": [
+      55,
+      390,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      20,
+      138,
+      null,
+      null,
+      null
+    ],
     "rarity": "N",
     "element": "water",
     "series": null,
@@ -57,6 +141,20 @@
     "pageName": "Skewerfish",
     "name": "Skewerfish",
     "maxUncap": 3,
+    "atk": [
+      55,
+      380,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      19,
+      134,
+      null,
+      null,
+      null
+    ],
     "rarity": "N",
     "element": "water",
     "series": null,
@@ -66,6 +164,20 @@
     "pageName": "Timber Wolf",
     "name": "Timber Wolf",
     "maxUncap": 3,
+    "atk": [
+      50,
+      360,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      21,
+      144,
+      null,
+      null,
+      null
+    ],
     "rarity": "N",
     "element": "earth",
     "series": null,
@@ -75,6 +187,20 @@
     "pageName": "Mirage Maker",
     "name": "Mirage Maker",
     "maxUncap": 3,
+    "atk": [
+      1,
+      20,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      1,
+      50,
+      null,
+      null,
+      null
+    ],
     "rarity": "N",
     "element": "light",
     "series": "upgrader",
@@ -84,6 +210,20 @@
     "pageName": "Alpha Wolf",
     "name": "Alpha Wolf",
     "maxUncap": 3,
+    "atk": [
+      85,
+      550,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      36,
+      220,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "earth",
     "series": null,
@@ -93,6 +233,20 @@
     "pageName": "Storm Rabbit",
     "name": "Storm Rabbit",
     "maxUncap": 3,
+    "atk": [
+      85,
+      545,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      33,
+      214,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "wind",
     "series": null,
@@ -102,6 +256,20 @@
     "pageName": "Hornbird",
     "name": "Hornbird",
     "maxUncap": 3,
+    "atk": [
+      140,
+      810,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      52,
+      322,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "wind",
     "series": null,
@@ -111,6 +279,20 @@
     "pageName": "Magma Golem",
     "name": "Magma Golem",
     "maxUncap": 3,
+    "atk": [
+      80,
+      460,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      38,
+      244,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "fire",
     "series": null,
@@ -120,6 +302,20 @@
     "pageName": "Spearsting",
     "name": "Spearsting",
     "maxUncap": 3,
+    "atk": [
+      120,
+      685,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      51,
+      313,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "wind",
     "series": null,
@@ -129,6 +325,20 @@
     "pageName": "Lavavian",
     "name": "Lavavian",
     "maxUncap": 3,
+    "atk": [
+      95,
+      545,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      32,
+      212,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "fire",
     "series": null,
@@ -138,6 +348,20 @@
     "pageName": "Wind Elemental",
     "name": "Wind Elemental",
     "maxUncap": 3,
+    "atk": [
+      90,
+      545,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      35,
+      225,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "wind",
     "series": null,
@@ -147,6 +371,20 @@
     "pageName": "Skeleton",
     "name": "Skeleton",
     "maxUncap": 3,
+    "atk": [
+      175,
+      965,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      43,
+      280,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "dark",
     "series": null,
@@ -156,6 +394,20 @@
     "pageName": "Dragonflair",
     "name": "Dragonflair",
     "maxUncap": 3,
+    "atk": [
+      125,
+      745,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      56,
+      246,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "wind",
     "series": null,
@@ -165,6 +417,20 @@
     "pageName": "Crusher",
     "name": "Crusher",
     "maxUncap": 3,
+    "atk": [
+      145,
+      870,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      51,
+      310,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "water",
     "series": null,
@@ -174,6 +440,20 @@
     "pageName": "Minotaur",
     "name": "Minotaur",
     "maxUncap": 3,
+    "atk": [
+      160,
+      915,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      49,
+      312,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "fire",
     "series": null,
@@ -183,6 +463,20 @@
     "pageName": "Mandrake",
     "name": "Mandrake",
     "maxUncap": 3,
+    "atk": [
+      115,
+      720,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      57,
+      340,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "earth",
     "series": null,
@@ -192,6 +486,20 @@
     "pageName": "Sleepyhead",
     "name": "Sleepyhead",
     "maxUncap": 3,
+    "atk": [
+      110,
+      705,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      56,
+      332,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "earth",
     "series": null,
@@ -201,6 +509,20 @@
     "pageName": "Angelie",
     "name": "Angelie",
     "maxUncap": 3,
+    "atk": [
+      145,
+      890,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      52,
+      317,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "water",
     "series": null,
@@ -210,6 +532,20 @@
     "pageName": "Jawfish",
     "name": "Jawfish",
     "maxUncap": 3,
+    "atk": [
+      135,
+      820,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      49,
+      297,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "water",
     "series": null,
@@ -219,6 +555,20 @@
     "pageName": "Swordshark",
     "name": "Swordshark",
     "maxUncap": 3,
+    "atk": [
+      140,
+      855,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      50,
+      302,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "water",
     "series": null,
@@ -228,6 +578,20 @@
     "pageName": "Fire Elemental",
     "name": "Fire Elemental",
     "maxUncap": 3,
+    "atk": [
+      100,
+      560,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      35,
+      229,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "fire",
     "series": null,
@@ -237,6 +601,20 @@
     "pageName": "Water Elemental",
     "name": "Water Elemental",
     "maxUncap": 3,
+    "atk": [
+      80,
+      550,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      40,
+      238,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "water",
     "series": null,
@@ -246,6 +624,20 @@
     "pageName": "Earth Elemental",
     "name": "Earth Elemental",
     "maxUncap": 3,
+    "atk": [
+      90,
+      570,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      40,
+      243,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "earth",
     "series": null,
@@ -255,6 +647,20 @@
     "pageName": "Angel Queen",
     "name": "Angel Queen",
     "maxUncap": 3,
+    "atk": [
+      4,
+      40,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      10,
+      100,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "light",
     "series": "upgrader",
@@ -264,6 +670,20 @@
     "pageName": "Cave Bat",
     "name": "Cave Bat",
     "maxUncap": 3,
+    "atk": [
+      150,
+      825,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      49,
+      317,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "dark",
     "series": null,
@@ -273,6 +693,20 @@
     "pageName": "Rivacuda",
     "name": "Rivacuda",
     "maxUncap": 3,
+    "atk": [
+      135,
+      895,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      55,
+      325,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "water",
     "series": null,
@@ -282,6 +716,20 @@
     "pageName": "Lumacie Griffin",
     "name": "Lumacie Griffin",
     "maxUncap": 3,
+    "atk": [
+      130,
+      820,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      55,
+      331,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "earth",
     "series": null,
@@ -291,6 +739,20 @@
     "pageName": "Venom Lancer",
     "name": "Venom Lancer",
     "maxUncap": 3,
+    "atk": [
+      130,
+      750,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      55,
+      343,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "fire",
     "series": null,
@@ -300,6 +762,20 @@
     "pageName": "Rodfly",
     "name": "Rodfly",
     "maxUncap": 3,
+    "atk": [
+      120,
+      713,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      54,
+      330,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "wind",
     "series": null,
@@ -309,6 +785,20 @@
     "pageName": "Walking Torch",
     "name": "Walking Torch",
     "maxUncap": 3,
+    "atk": [
+      120,
+      655,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      56,
+      352,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "fire",
     "series": null,
@@ -318,6 +808,20 @@
     "pageName": "Slime",
     "name": "Slime",
     "maxUncap": 3,
+    "atk": [
+      100,
+      635,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      60,
+      356,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "water",
     "series": null,
@@ -327,6 +831,20 @@
     "pageName": "Imp",
     "name": "Imp",
     "maxUncap": 3,
+    "atk": [
+      180,
+      1010,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      45,
+      293,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "dark",
     "series": null,
@@ -336,6 +854,20 @@
     "pageName": "Bonethorn",
     "name": "Bonethorn",
     "maxUncap": 3,
+    "atk": [
+      115,
+      735,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      58,
+      348,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "earth",
     "series": null,
@@ -345,6 +877,20 @@
     "pageName": "Twilight Devil",
     "name": "Twilight Devil",
     "maxUncap": 3,
+    "atk": [
+      135,
+      790,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      57,
+      360,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "fire",
     "series": null,
@@ -354,6 +900,20 @@
     "pageName": "Purgatorian",
     "name": "Purgatorian",
     "maxUncap": 3,
+    "atk": [
+      155,
+      1000,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      51,
+      304,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "water",
     "series": null,
@@ -363,6 +923,20 @@
     "pageName": "Belle",
     "name": "Belle",
     "maxUncap": 3,
+    "atk": [
+      125,
+      730,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      54,
+      336,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "wind",
     "series": null,
@@ -372,6 +946,20 @@
     "pageName": "Ghost Light",
     "name": "Ghost Light",
     "maxUncap": 3,
+    "atk": [
+      130,
+      790,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      52,
+      315,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "light",
     "series": null,
@@ -381,6 +969,20 @@
     "pageName": "Crawler",
     "name": "Crawler",
     "maxUncap": 3,
+    "atk": [
+      120,
+      755,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      59,
+      355,
+      null,
+      null,
+      null
+    ],
     "rarity": "R",
     "element": "earth",
     "series": null,
@@ -390,6 +992,20 @@
     "pageName": "Tiamat (Summon)",
     "name": "Tiamat",
     "maxUncap": 3,
+    "atk": [
+      160,
+      970,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      63,
+      404,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "wind",
     "series": "omega",
@@ -399,6 +1015,20 @@
     "pageName": "Colossus (Summon)",
     "name": "Colossus",
     "maxUncap": 3,
+    "atk": [
+      165,
+      990,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      63,
+      410,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "fire",
     "series": "omega",
@@ -408,6 +1038,20 @@
     "pageName": "Proto Bahamut",
     "name": "Proto Bahamut",
     "maxUncap": 3,
+    "atk": [
+      160,
+      1000,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      60,
+      380,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "dark",
     "series": null,
@@ -417,6 +1061,20 @@
     "pageName": "Griffin",
     "name": "Griffin",
     "maxUncap": 3,
+    "atk": [
+      215,
+      1250,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      82,
+      497,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "wind",
     "series": null,
@@ -426,6 +1084,20 @@
     "pageName": "Golem",
     "name": "Golem",
     "maxUncap": 3,
+    "atk": [
+      165,
+      1025,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      96,
+      569,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "earth",
     "series": null,
@@ -435,6 +1107,20 @@
     "pageName": "Hydra",
     "name": "Hydra",
     "maxUncap": 3,
+    "atk": [
+      210,
+      1285,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      80,
+      530,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "fire",
     "series": null,
@@ -444,6 +1130,20 @@
     "pageName": "Wyvern",
     "name": "Wyvern",
     "maxUncap": 3,
+    "atk": [
+      230,
+      1360,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      85,
+      515,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "wind",
     "series": null,
@@ -453,6 +1153,20 @@
     "pageName": "Myconid",
     "name": "Myconid",
     "maxUncap": 3,
+    "atk": [
+      185,
+      1115,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      88,
+      524,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "earth",
     "series": null,
@@ -462,6 +1176,20 @@
     "pageName": "Hellhound",
     "name": "Hellhound",
     "maxUncap": 3,
+    "atk": [
+      220,
+      1280,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      83,
+      505,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "fire",
     "series": null,
@@ -471,6 +1199,20 @@
     "pageName": "Doomworm",
     "name": "Doomworm",
     "maxUncap": 3,
+    "atk": [
+      185,
+      1140,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      90,
+      533,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "earth",
     "series": null,
@@ -480,6 +1222,20 @@
     "pageName": "Leviathan",
     "name": "Leviathan",
     "maxUncap": 3,
+    "atk": [
+      150,
+      985,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      86,
+      420,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "water",
     "series": "omega",
@@ -489,6 +1245,20 @@
     "pageName": "Basilisk",
     "name": "Basilisk",
     "maxUncap": 3,
+    "atk": [
+      240,
+      1350,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      81,
+      503,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "dark",
     "series": null,
@@ -498,6 +1268,20 @@
     "pageName": "Machina Soldier MK II",
     "name": "Machina Soldier MK II",
     "maxUncap": 3,
+    "atk": [
+      180,
+      1100,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      93,
+      551,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "fire",
     "series": null,
@@ -507,6 +1291,20 @@
     "pageName": "Yggdrasil (Summon)",
     "name": "Yggdrasil",
     "maxUncap": 3,
+    "atk": [
+      155,
+      1005,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      86,
+      425,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "earth",
     "series": "omega",
@@ -516,6 +1314,20 @@
     "pageName": "Peridot Carbuncle",
     "name": "Peridot Carbuncle",
     "maxUncap": 3,
+    "atk": [
+      150,
+      950,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      60,
+      380,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "wind",
     "series": "carbuncle",
@@ -525,6 +1337,20 @@
     "pageName": "Archangel Queen",
     "name": "Archangel Queen",
     "maxUncap": 3,
+    "atk": [
+      40,
+      400,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      100,
+      250,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "light",
     "series": "upgrader",
@@ -534,6 +1360,20 @@
     "pageName": "Hitodama",
     "name": "Hitodama",
     "maxUncap": 3,
+    "atk": [
+      160,
+      960,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      61,
+      397,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "fire",
     "series": null,
@@ -543,6 +1383,20 @@
     "pageName": "Wilinus Icewyrm",
     "name": "Wilinus Icewyrm",
     "maxUncap": 3,
+    "atk": [
+      215,
+      1340,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      88,
+      516,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "water",
     "series": null,
@@ -552,6 +1406,20 @@
     "pageName": "Elmenhilde Windsprite",
     "name": "Elmenhilde Windsprite",
     "maxUncap": 3,
+    "atk": [
+      215,
+      1270,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      87,
+      530,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "wind",
     "series": null,
@@ -561,6 +1429,20 @@
     "pageName": "Aquamarine Carbuncle",
     "name": "Aquamarine Carbuncle",
     "maxUncap": 3,
+    "atk": [
+      205,
+      1280,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      88,
+      516,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "water",
     "series": "carbuncle",
@@ -570,6 +1452,20 @@
     "pageName": "Vrazarek Firewyrm",
     "name": "Vrazarek Firewyrm",
     "maxUncap": 3,
+    "atk": [
+      235,
+      1365,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      84,
+      514,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "fire",
     "series": null,
@@ -579,6 +1475,20 @@
     "pageName": "Stone Golem",
     "name": "Stone Golem",
     "maxUncap": 3,
+    "atk": [
+      180,
+      1120,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      92,
+      550,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "earth",
     "series": null,
@@ -588,6 +1498,20 @@
     "pageName": "Zircon Carbuncle",
     "name": "Zircon Carbuncle",
     "maxUncap": 3,
+    "atk": [
+      210,
+      1285,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      87,
+      517,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "earth",
     "series": "carbuncle",
@@ -597,6 +1521,20 @@
     "pageName": "Ruination Gargoyle",
     "name": "Ruination Gargoyle",
     "maxUncap": 3,
+    "atk": [
+      245,
+      1490,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      76,
+      449,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "earth",
     "series": null,
@@ -606,6 +1544,20 @@
     "pageName": "White Rabbit",
     "name": "White Rabbit",
     "maxUncap": 3,
+    "atk": [
+      155,
+      965,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      61,
+      386,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "light",
     "series": null,
@@ -615,6 +1567,20 @@
     "pageName": "Pixie",
     "name": "Pixie",
     "maxUncap": 3,
+    "atk": [
+      225,
+      1365,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      80,
+      474,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "light",
     "series": null,
@@ -624,6 +1590,20 @@
     "pageName": "Anneliefe",
     "name": "Anneliefe",
     "maxUncap": 3,
+    "atk": [
+      205,
+      1170,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      88,
+      540,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "fire",
     "series": null,
@@ -633,6 +1613,20 @@
     "pageName": "Garnet Carbuncle",
     "name": "Garnet Carbuncle",
     "maxUncap": 3,
+    "atk": [
+      225,
+      1300,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      84,
+      514,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "fire",
     "series": "carbuncle",
@@ -642,6 +1636,20 @@
     "pageName": "Luminiera",
     "name": "Luminiera",
     "maxUncap": 3,
+    "atk": [
+      160,
+      1010,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      64,
+      424,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "light",
     "series": "omega",
@@ -651,6 +1659,20 @@
     "pageName": "Elusious Windwyrm",
     "name": "Elusious Windwyrm",
     "maxUncap": 3,
+    "atk": [
+      235,
+      1385,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      86,
+      524,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "wind",
     "series": null,
@@ -660,6 +1682,20 @@
     "pageName": "Angelie Cascade",
     "name": "Angelie Cascade",
     "maxUncap": 3,
+    "atk": [
+      220,
+      1385,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      85,
+      495,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "water",
     "series": null,
@@ -669,6 +1705,20 @@
     "pageName": "Onyx Carbuncle",
     "name": "Onyx Carbuncle",
     "maxUncap": 3,
+    "atk": [
+      235,
+      1310,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      82,
+      512,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "dark",
     "series": "carbuncle",
@@ -678,6 +1728,20 @@
     "pageName": "Nopal",
     "name": "Nopal",
     "maxUncap": 3,
+    "atk": [
+      185,
+      1150,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      92,
+      536,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "water",
     "series": null,
@@ -687,6 +1751,20 @@
     "pageName": "Celeste",
     "name": "Celeste",
     "maxUncap": 3,
+    "atk": [
+      180,
+      1030,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      60,
+      420,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "dark",
     "series": "omega",
@@ -696,6 +1774,20 @@
     "pageName": "Opal Carbuncle",
     "name": "Opal Carbuncle",
     "maxUncap": 3,
+    "atk": [
+      215,
+      1290,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      86,
+      516,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "light",
     "series": "carbuncle",
@@ -705,6 +1797,20 @@
     "pageName": "Belle Sylphid",
     "name": "Belle Sylphid",
     "maxUncap": 3,
+    "atk": [
+      140,
+      865,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      67,
+      433,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "wind",
     "series": null,
@@ -714,6 +1820,20 @@
     "pageName": "Tiamat Alter",
     "name": "Tiamat Alter",
     "maxUncap": 3,
+    "atk": [
+      145,
+      870,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      57,
+      364,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "wind",
     "series": "omega",
@@ -723,6 +1843,20 @@
     "pageName": "Colossus Alter",
     "name": "Colossus Alter",
     "maxUncap": 3,
+    "atk": [
+      150,
+      890,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      56,
+      369,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "fire",
     "series": "omega",
@@ -732,6 +1866,20 @@
     "pageName": "Leviathan Alter",
     "name": "Leviathan Alter",
     "maxUncap": 3,
+    "atk": [
+      135,
+      885,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      61,
+      378,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "water",
     "series": "omega",
@@ -741,6 +1889,20 @@
     "pageName": "Yggdrasil Alter",
     "name": "Yggdrasil Alter",
     "maxUncap": 3,
+    "atk": [
+      140,
+      905,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      62,
+      382,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "earth",
     "series": "omega",
@@ -750,6 +1912,20 @@
     "pageName": "Luminiera Alter",
     "name": "Luminiera Alter",
     "maxUncap": 3,
+    "atk": [
+      145,
+      910,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      58,
+      381,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "light",
     "series": "omega",
@@ -759,6 +1935,20 @@
     "pageName": "Celeste Alter",
     "name": "Celeste Alter",
     "maxUncap": 3,
+    "atk": [
+      160,
+      930,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      54,
+      377,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "dark",
     "series": "omega",
@@ -768,6 +1958,20 @@
     "pageName": "Diantha (Summon)",
     "name": "Diantha",
     "maxUncap": 1,
+    "atk": [
+      100,
+      657,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      45,
+      280,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "water",
     "series": null,
@@ -777,6 +1981,20 @@
     "pageName": "Linaria",
     "name": "Linaria",
     "maxUncap": 1,
+    "atk": [
+      120,
+      687,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      40,
+      280,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "dark",
     "series": null,
@@ -786,6 +2004,20 @@
     "pageName": "Harie",
     "name": "Harie",
     "maxUncap": 1,
+    "atk": [
+      110,
+      660,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      42,
+      273,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "fire",
     "series": null,
@@ -795,6 +2027,20 @@
     "pageName": "Canna",
     "name": "Canna",
     "maxUncap": 1,
+    "atk": [
+      107,
+      647,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      42,
+      269,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "wind",
     "series": null,
@@ -804,6 +2050,20 @@
     "pageName": "Diola",
     "name": "Diola",
     "maxUncap": 1,
+    "atk": [
+      103,
+      670,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      45,
+      283,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "earth",
     "series": null,
@@ -813,6 +2073,20 @@
     "pageName": "Ruby Carbuncle",
     "name": "Ruby Carbuncle",
     "maxUncap": 3,
+    "atk": [
+      140,
+      860,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      53,
+      338,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "fire",
     "series": "carbuncle",
@@ -822,6 +2096,20 @@
     "pageName": "Sapphire Carbuncle",
     "name": "Sapphire Carbuncle",
     "maxUncap": 3,
+    "atk": [
+      120,
+      840,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      57,
+      342,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "water",
     "series": "carbuncle",
@@ -831,6 +2119,20 @@
     "pageName": "Amber Carbuncle",
     "name": "Amber Carbuncle",
     "maxUncap": 3,
+    "atk": [
+      125,
+      845,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      56,
+      341,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "earth",
     "series": "carbuncle",
@@ -840,6 +2142,20 @@
     "pageName": "Jade Carbuncle",
     "name": "Jade Carbuncle",
     "maxUncap": 3,
+    "atk": [
+      135,
+      855,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      54,
+      339,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "wind",
     "series": "carbuncle",
@@ -849,6 +2165,20 @@
     "pageName": "Moonlight Carbuncle",
     "name": "Moonlight Carbuncle",
     "maxUncap": 3,
+    "atk": [
+      130,
+      850,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      55,
+      340,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "light",
     "series": "carbuncle",
@@ -858,6 +2188,20 @@
     "pageName": "Obsidian Carbuncle",
     "name": "Obsidian Carbuncle",
     "maxUncap": 3,
+    "atk": [
+      150,
+      870,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      51,
+      336,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "dark",
     "series": "carbuncle",
@@ -867,6 +2211,20 @@
     "pageName": "Black Rabbit",
     "name": "Black Rabbit",
     "maxUncap": 3,
+    "atk": [
+      155,
+      965,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      61,
+      386,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "dark",
     "series": null,
@@ -876,6 +2234,20 @@
     "pageName": "Clay Golem",
     "name": "Clay Golem",
     "maxUncap": 3,
+    "atk": [
+      190,
+      1300,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      92,
+      530,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "earth",
     "series": null,
@@ -885,6 +2257,20 @@
     "pageName": "Justice (SR)",
     "name": "Justice",
     "maxUncap": 3,
+    "atk": [
+      170,
+      1120,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      77,
+      475,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "water",
     "series": "arcarum",
@@ -894,6 +2280,20 @@
     "pageName": "The Hanged Man (SR)",
     "name": "The Hanged Man",
     "maxUncap": 3,
+    "atk": [
+      185,
+      1180,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      73,
+      452,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "earth",
     "series": "arcarum",
@@ -903,6 +2303,20 @@
     "pageName": "Death (SR)",
     "name": "Death",
     "maxUncap": 3,
+    "atk": [
+      210,
+      1205,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      71,
+      469,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "dark",
     "series": "arcarum",
@@ -912,6 +2326,20 @@
     "pageName": "Temperance (SR)",
     "name": "Temperance",
     "maxUncap": 3,
+    "atk": [
+      185,
+      1135,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      74,
+      472,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "wind",
     "series": "arcarum",
@@ -921,6 +2349,20 @@
     "pageName": "The Devil (SR)",
     "name": "The Devil",
     "maxUncap": 3,
+    "atk": [
+      190,
+      1140,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      73,
+      471,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "fire",
     "series": "arcarum",
@@ -930,6 +2372,20 @@
     "pageName": "The Tower (SR)",
     "name": "The Tower",
     "maxUncap": 3,
+    "atk": [
+      174,
+      1125,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      76,
+      474,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "earth",
     "series": "arcarum",
@@ -939,6 +2395,20 @@
     "pageName": "The Star (SR)",
     "name": "The Star",
     "maxUncap": 3,
+    "atk": [
+      190,
+      1185,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      75,
+      473,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "light",
     "series": "arcarum",
@@ -948,6 +2418,20 @@
     "pageName": "The Moon (SR)",
     "name": "The Moon",
     "maxUncap": 3,
+    "atk": [
+      180,
+      1175,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      74,
+      453,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "water",
     "series": "arcarum",
@@ -957,6 +2441,20 @@
     "pageName": "The Sun (SR)",
     "name": "The Sun",
     "maxUncap": 3,
+    "atk": [
+      200,
+      1195,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      70,
+      449,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "fire",
     "series": "arcarum",
@@ -966,6 +2464,20 @@
     "pageName": "Judgement (SR)",
     "name": "Judgement",
     "maxUncap": 3,
+    "atk": [
+      195,
+      1190,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      71,
+      450,
+      null,
+      null,
+      null
+    ],
     "rarity": "SR",
     "element": "wind",
     "series": "arcarum",
@@ -975,6 +2487,20 @@
     "pageName": "Satan",
     "name": "Satan",
     "maxUncap": 3,
+    "atk": [
+      415,
+      2390,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      115,
+      710,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -984,6 +2510,20 @@
     "pageName": "Macula Marius (Summon)",
     "name": "Macula Marius",
     "maxUncap": 4,
+    "atk": [
+      305,
+      1880,
+      2270,
+      null,
+      null
+    ],
+    "hp": [
+      135,
+      796,
+      960,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -993,6 +2533,20 @@
     "pageName": "Bahamut",
     "name": "Bahamut",
     "maxUncap": 6,
+    "atk": [
+      380,
+      2160,
+      3050,
+      3495,
+      3940
+    ],
+    "hp": [
+      140,
+      850,
+      1210,
+      1390,
+      1570
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "providence",
@@ -1002,6 +2556,20 @@
     "pageName": "Vortex Dragon",
     "name": "Vortex Dragon",
     "maxUncap": 4,
+    "atk": [
+      330,
+      1985,
+      2400,
+      null,
+      null
+    ],
+    "hp": [
+      126,
+      756,
+      910,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -1011,6 +2579,20 @@
     "pageName": "Dark Angel Olivia",
     "name": "Dark Angel Olivia",
     "maxUncap": 4,
+    "atk": [
+      335,
+      2000,
+      2420,
+      null,
+      null
+    ],
+    "hp": [
+      128,
+      770,
+      930,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -1020,6 +2602,20 @@
     "pageName": "Anat",
     "name": "Anat",
     "maxUncap": 3,
+    "atk": [
+      320,
+      1940,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      132,
+      784,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -1029,6 +2625,20 @@
     "pageName": "Grani",
     "name": "Grani",
     "maxUncap": 4,
+    "atk": [
+      315,
+      1890,
+      2280,
+      null,
+      null
+    ],
+    "hp": [
+      126,
+      756,
+      910,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -1038,6 +2648,20 @@
     "pageName": "Phoenix",
     "name": "Phoenix",
     "maxUncap": 3,
+    "atk": [
+      245,
+      1455,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      91,
+      576,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -1047,6 +2671,20 @@
     "pageName": "Quetzalcoatl",
     "name": "Quetzalcoatl",
     "maxUncap": 3,
+    "atk": [
+      320,
+      1895,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      125,
+      755,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -1056,6 +2694,20 @@
     "pageName": "Cocytus",
     "name": "Cocytus",
     "maxUncap": 4,
+    "atk": [
+      220,
+      1430,
+      1670,
+      null,
+      null
+    ],
+    "hp": [
+      100,
+      606,
+      710,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -1065,6 +2717,20 @@
     "pageName": "Nephthys",
     "name": "Nephthys",
     "maxUncap": 3,
+    "atk": [
+      240,
+      1450,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      94,
+      577,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -1074,6 +2740,20 @@
     "pageName": "Lich (Summon)",
     "name": "Lich",
     "maxUncap": 4,
+    "atk": [
+      390,
+      2240,
+      2700,
+      null,
+      null
+    ],
+    "hp": [
+      111,
+      700,
+      850,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -1083,6 +2763,20 @@
     "pageName": "Baal (Summon)",
     "name": "Baal",
     "maxUncap": 4,
+    "atk": [
+      310,
+      1900,
+      2300,
+      null,
+      null
+    ],
+    "hp": [
+      127,
+      755,
+      910,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -1092,6 +2786,20 @@
     "pageName": "Vohu Manah",
     "name": "Vohu Manah",
     "maxUncap": 4,
+    "atk": [
+      230,
+      1440,
+      1680,
+      null,
+      null
+    ],
+    "hp": [
+      94,
+      579,
+      680,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -1101,6 +2809,20 @@
     "pageName": "Manawydan",
     "name": "Manawydan",
     "maxUncap": 3,
+    "atk": [
+      225,
+      1435,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      95,
+      580,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -1110,6 +2832,20 @@
     "pageName": "Ifrit",
     "name": "Ifrit",
     "maxUncap": 4,
+    "atk": [
+      290,
+      1745,
+      2040,
+      null,
+      null
+    ],
+    "hp": [
+      82,
+      518,
+      610,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -1119,6 +2855,20 @@
     "pageName": "Siren",
     "name": "Siren",
     "maxUncap": 3,
+    "atk": [
+      325,
+      1925,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      127,
+      767,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -1128,6 +2878,20 @@
     "pageName": "Midgardsormr",
     "name": "Midgardsormr",
     "maxUncap": 3,
+    "atk": [
+      235,
+      1510,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      94,
+      577,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -1137,6 +2901,20 @@
     "pageName": "Behemoth",
     "name": "Behemoth",
     "maxUncap": 3,
+    "atk": [
+      285,
+      1670,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      114,
+      656,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -1146,6 +2924,20 @@
     "pageName": "Tiamat Omega",
     "name": "Tiamat Omega",
     "maxUncap": 6,
+    "atk": [
+      270,
+      1630,
+      1960,
+      2310,
+      2660
+    ],
+    "hp": [
+      104,
+      650,
+      780,
+      923,
+      1066
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": "omega",
@@ -1155,6 +2947,20 @@
     "pageName": "Athena (Summon)",
     "name": "Athena",
     "maxUncap": 4,
+    "atk": [
+      360,
+      2090,
+      2520,
+      null,
+      null
+    ],
+    "hp": [
+      125,
+      770,
+      930,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -1164,6 +2970,20 @@
     "pageName": "Grendel",
     "name": "Grendel",
     "maxUncap": 3,
+    "atk": [
+      295,
+      1660,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      112,
+      658,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -1173,6 +2993,20 @@
     "pageName": "Apollo",
     "name": "Apollo",
     "maxUncap": 4,
+    "atk": [
+      340,
+      2040,
+      2470,
+      null,
+      null
+    ],
+    "hp": [
+      130,
+      780,
+      940,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -1182,6 +3016,20 @@
     "pageName": "Albacore",
     "name": "Albacore",
     "maxUncap": 3,
+    "atk": [
+      245,
+      1550,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      91,
+      557,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -1191,6 +3039,20 @@
     "pageName": "Cait Sith",
     "name": "Cait Sith",
     "maxUncap": 3,
+    "atk": [
+      320,
+      1920,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      128,
+      768,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -1200,6 +3062,20 @@
     "pageName": "Gugalanna",
     "name": "Gugalanna",
     "maxUncap": 3,
+    "atk": [
+      290,
+      1655,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      113,
+      659,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -1209,6 +3085,20 @@
     "pageName": "Yggdrasil Omega",
     "name": "Yggdrasil Omega",
     "maxUncap": 6,
+    "atk": [
+      260,
+      1620,
+      1950,
+      2300,
+      2650
+    ],
+    "hp": [
+      106,
+      651,
+      781,
+      924,
+      1067
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "omega",
@@ -1218,6 +3108,20 @@
     "pageName": "Leviathan Omega",
     "name": "Leviathan Omega",
     "maxUncap": 6,
+    "atk": [
+      255,
+      1615,
+      1945,
+      2295,
+      2645
+    ],
+    "hp": [
+      107,
+      652,
+      782,
+      925,
+      1068
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "omega",
@@ -1227,6 +3131,20 @@
     "pageName": "Odin",
     "name": "Odin",
     "maxUncap": 4,
+    "atk": [
+      340,
+      2100,
+      2540,
+      null,
+      null
+    ],
+    "hp": [
+      135,
+      860,
+      1040,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -1236,6 +3154,20 @@
     "pageName": "Hekatonkheir",
     "name": "Hekatonkheir",
     "maxUncap": 3,
+    "atk": [
+      230,
+      1480,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      93,
+      570,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -1245,6 +3177,20 @@
     "pageName": "Sagittarius",
     "name": "Sagittarius",
     "maxUncap": 4,
+    "atk": [
+      235,
+      1445,
+      1690,
+      null,
+      null
+    ],
+    "hp": [
+      100,
+      600,
+      700,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -1254,6 +3200,20 @@
     "pageName": "Cerberus (Summon)",
     "name": "Cerberus",
     "maxUncap": 4,
+    "atk": [
+      300,
+      1755,
+      2050,
+      null,
+      null
+    ],
+    "hp": [
+      80,
+      516,
+      600,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -1263,6 +3223,20 @@
     "pageName": "Oceanus",
     "name": "Oceanus",
     "maxUncap": 4,
+    "atk": [
+      310,
+      1910,
+      2310,
+      null,
+      null
+    ],
+    "hp": [
+      130,
+      800,
+      970,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -1272,6 +3246,20 @@
     "pageName": "Colossus Omega",
     "name": "Colossus Omega",
     "maxUncap": 6,
+    "atk": [
+      275,
+      1635,
+      1965,
+      2315,
+      2665
+    ],
+    "hp": [
+      103,
+      648,
+      778,
+      921,
+      1064
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "omega",
@@ -1281,6 +3269,20 @@
     "pageName": "Allosaurus",
     "name": "Allosaurus",
     "maxUncap": 3,
+    "atk": [
+      280,
+      1645,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      115,
+      661,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -1290,6 +3292,20 @@
     "pageName": "Cybele",
     "name": "Cybele",
     "maxUncap": 4,
+    "atk": [
+      315,
+      1920,
+      2320,
+      null,
+      null
+    ],
+    "hp": [
+      129,
+      790,
+      960,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -1299,6 +3315,20 @@
     "pageName": "Poseidon (Summon)",
     "name": "Poseidon",
     "maxUncap": 4,
+    "atk": [
+      245,
+      1575,
+      1840,
+      null,
+      null
+    ],
+    "hp": [
+      95,
+      565,
+      660,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -1308,6 +3338,20 @@
     "pageName": "Brunnhilde",
     "name": "Brunnhilde",
     "maxUncap": 3,
+    "atk": [
+      250,
+      1750,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      77,
+      500,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "collab",
@@ -1317,6 +3361,20 @@
     "pageName": "Mithra",
     "name": "Mithra",
     "maxUncap": 3,
+    "atk": [
+      195,
+      1200,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      105,
+      650,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -1326,6 +3384,20 @@
     "pageName": "Jack-o'-Lantern",
     "name": "Jack-o'-Lantern",
     "maxUncap": 3,
+    "atk": [
+      255,
+      1600,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      99,
+      550,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -1335,6 +3407,20 @@
     "pageName": "Nezha (Summon)",
     "name": "Nezha",
     "maxUncap": 4,
+    "atk": [
+      355,
+      2115,
+      2560,
+      null,
+      null
+    ],
+    "hp": [
+      121,
+      729,
+      880,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -1344,6 +3430,20 @@
     "pageName": "Marduk",
     "name": "Marduk",
     "maxUncap": 4,
+    "atk": [
+      240,
+      1600,
+      1940,
+      null,
+      null
+    ],
+    "hp": [
+      93,
+      548,
+      660,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -1353,6 +3453,20 @@
     "pageName": "Corow",
     "name": "Corow",
     "maxUncap": 4,
+    "atk": [
+      240,
+      1535,
+      1790,
+      null,
+      null
+    ],
+    "hp": [
+      92,
+      560,
+      650,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -1362,6 +3476,20 @@
     "pageName": "Audumbla",
     "name": "Audumbla",
     "maxUncap": 3,
+    "atk": [
+      275,
+      1640,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      120,
+      662,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -1371,6 +3499,20 @@
     "pageName": "Celeste Omega",
     "name": "Celeste Omega",
     "maxUncap": 6,
+    "atk": [
+      285,
+      1645,
+      1975,
+      2325,
+      2675
+    ],
+    "hp": [
+      101,
+      646,
+      776,
+      919,
+      1062
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "omega",
@@ -1380,6 +3522,20 @@
     "pageName": "Luminiera Omega",
     "name": "Luminiera Omega",
     "maxUncap": 6,
+    "atk": [
+      265,
+      1625,
+      1955,
+      2305,
+      2655
+    ],
+    "hp": [
+      105,
+      650,
+      780,
+      923,
+      1066
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "omega",
@@ -1389,6 +3545,20 @@
     "pageName": "Sylph (Summon)",
     "name": "Sylph",
     "maxUncap": 3,
+    "atk": [
+      220,
+      1310,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      96,
+      605,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -1398,6 +3568,20 @@
     "pageName": "Fenrir",
     "name": "Fenrir",
     "maxUncap": 4,
+    "atk": [
+      225,
+      1535,
+      1800,
+      null,
+      null
+    ],
+    "hp": [
+      95,
+      560,
+      650,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -1407,6 +3591,20 @@
     "pageName": "Mahisha",
     "name": "Mahisha",
     "maxUncap": 3,
+    "atk": [
+      285,
+      1650,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      114,
+      660,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -1416,6 +3614,20 @@
     "pageName": "Satyr (Summon)",
     "name": "Satyr",
     "maxUncap": 4,
+    "atk": [
+      325,
+      1950,
+      2360,
+      null,
+      null
+    ],
+    "hp": [
+      127,
+      785,
+      950,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -1425,6 +3637,20 @@
     "pageName": "Wind God and Thunder God",
     "name": "Wind God and Thunder God",
     "maxUncap": 3,
+    "atk": [
+      265,
+      1595,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      87,
+      550,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -1434,6 +3660,20 @@
     "pageName": "Lucifer",
     "name": "Lucifer",
     "maxUncap": 6,
+    "atk": [
+      340,
+      2015,
+      2850,
+      3268,
+      3686
+    ],
+    "hp": [
+      136,
+      900,
+      1280,
+      1470,
+      1660
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "providence",
@@ -1443,6 +3683,20 @@
     "pageName": "Ranko Kanzaki (Summon)",
     "name": "[Skybound] Ranko Kanzaki",
     "maxUncap": 4,
+    "atk": [
+      180,
+      1250,
+      1666,
+      null,
+      null
+    ],
+    "hp": [
+      100,
+      666,
+      740,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "collab",
@@ -1452,6 +3706,20 @@
     "pageName": "Kirari Moroboshi",
     "name": "Kirari Moroboshi",
     "maxUncap": 3,
+    "atk": [
+      200,
+      1400,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      91,
+      615,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "collab",
@@ -1461,6 +3729,20 @@
     "pageName": "Medusa (Summon)",
     "name": "Medusa",
     "maxUncap": 4,
+    "atk": [
+      325,
+      1970,
+      2380,
+      null,
+      null
+    ],
+    "hp": [
+      128,
+      780,
+      940,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -1470,6 +3752,20 @@
     "pageName": "Branwen",
     "name": "Branwen",
     "maxUncap": 3,
+    "atk": [
+      215,
+      1300,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      105,
+      200,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -1479,6 +3775,20 @@
     "pageName": "Diablo",
     "name": "Diablo",
     "maxUncap": 4,
+    "atk": [
+      300,
+      1755,
+      2050,
+      null,
+      null
+    ],
+    "hp": [
+      80,
+      516,
+      600,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -1488,6 +3798,20 @@
     "pageName": "Twin Elements",
     "name": "Twin Elements",
     "maxUncap": 4,
+    "atk": [
+      360,
+      2120,
+      2560,
+      null,
+      null
+    ],
+    "hp": [
+      120,
+      728,
+      880,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -1497,6 +3821,20 @@
     "pageName": "Magus (Summon)",
     "name": "Magus",
     "maxUncap": 3,
+    "atk": [
+      225,
+      1450,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      94,
+      580,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -1506,6 +3844,20 @@
     "pageName": "Grand Order",
     "name": "Grand Order",
     "maxUncap": 5,
+    "atk": [
+      350,
+      2080,
+      2945,
+      3378,
+      null
+    ],
+    "hp": [
+      140,
+      880,
+      1250,
+      1435,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "dynamis",
@@ -1515,6 +3867,20 @@
     "pageName": "Mammon",
     "name": "Mammon",
     "maxUncap": 3,
+    "atk": [
+      270,
+      1640,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      86,
+      540,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -1524,6 +3890,20 @@
     "pageName": "Neptune",
     "name": "Neptune",
     "maxUncap": 3,
+    "atk": [
+      330,
+      2070,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      125,
+      740,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -1533,6 +3913,20 @@
     "pageName": "Garuda",
     "name": "Garuda",
     "maxUncap": 4,
+    "atk": [
+      320,
+      1980,
+      2400,
+      null,
+      null
+    ],
+    "hp": [
+      131,
+      775,
+      940,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -1542,6 +3936,20 @@
     "pageName": "Avaritia",
     "name": "Avaritia",
     "maxUncap": 3,
+    "atk": [
+      215,
+      1300,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      97,
+      610,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -1551,6 +3959,20 @@
     "pageName": "Kirari",
     "name": "[Skybound] Kirari",
     "maxUncap": 3,
+    "atk": [
+      150,
+      1150,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      110,
+      700,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "collab",
@@ -1560,6 +3982,20 @@
     "pageName": "Oxymoron",
     "name": "Oxymoron",
     "maxUncap": 3,
+    "atk": [
+      200,
+      1270,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      100,
+      634,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -1569,6 +4005,20 @@
     "pageName": "Zeus",
     "name": "Zeus",
     "maxUncap": 6,
+    "atk": [
+      370,
+      2220,
+      3145,
+      3608,
+      4071
+    ],
+    "hp": [
+      130,
+      790,
+      1120,
+      1285,
+      1450
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "optimus",
@@ -1578,6 +4028,20 @@
     "pageName": "Robomi Rocket",
     "name": "Robomi Rocket",
     "maxUncap": 3,
+    "atk": [
+      200,
+      1270,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      100,
+      634,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -1587,6 +4051,20 @@
     "pageName": "Titan",
     "name": "Titan",
     "maxUncap": 6,
+    "atk": [
+      310,
+      1940,
+      2755,
+      3163,
+      3571
+    ],
+    "hp": [
+      140,
+      920,
+      1310,
+      1505,
+      1700
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "optimus",
@@ -1596,6 +4074,20 @@
     "pageName": "Ebisu",
     "name": "Ebisu",
     "maxUncap": 3,
+    "atk": [
+      225,
+      1390,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      97,
+      600,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -1605,6 +4097,20 @@
     "pageName": "Inchoate World",
     "name": "Inchoate World",
     "maxUncap": 3,
+    "atk": [
+      245,
+      1420,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      85,
+      555,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -1614,6 +4120,20 @@
     "pageName": "Hades",
     "name": "Hades",
     "maxUncap": 6,
+    "atk": [
+      420,
+      2350,
+      3315,
+      3798,
+      4281
+    ],
+    "hp": [
+      123,
+      755,
+      1071,
+      1229,
+      1387
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "optimus",
@@ -1623,6 +4143,20 @@
     "pageName": "Veselago",
     "name": "Veselago",
     "maxUncap": 3,
+    "atk": [
+      225,
+      1325,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      94,
+      610,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -1632,6 +4166,20 @@
     "pageName": "Agni",
     "name": "Agni",
     "maxUncap": 6,
+    "atk": [
+      385,
+      2270,
+      3213,
+      3685,
+      4157
+    ],
+    "hp": [
+      127,
+      770,
+      1092,
+      1253,
+      1414
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "optimus",
@@ -1641,6 +4189,20 @@
     "pageName": "Deirdre",
     "name": "Deirdre",
     "maxUncap": 3,
+    "atk": [
+      240,
+      1520,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      92,
+      572,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -1650,6 +4212,20 @@
     "pageName": "Pierre",
     "name": "Pierre",
     "maxUncap": 3,
+    "atk": [
+      235,
+      1450,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      92,
+      575,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "collab",
@@ -1659,6 +4235,20 @@
     "pageName": "Harvest Myconid",
     "name": "Harvest Myconid",
     "maxUncap": 3,
+    "atk": [
+      200,
+      1295,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      99,
+      608,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -1668,6 +4258,20 @@
     "pageName": "Zephyrus",
     "name": "Zephyrus",
     "maxUncap": 6,
+    "atk": [
+      380,
+      2250,
+      3185,
+      3653,
+      4121
+    ],
+    "hp": [
+      128,
+      774,
+      1097,
+      1259,
+      1421
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": "optimus",
@@ -1677,6 +4281,20 @@
     "pageName": "Fafnir",
     "name": "Fafnir",
     "maxUncap": 3,
+    "atk": [
+      250,
+      1520,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      91,
+      575,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -1686,6 +4304,20 @@
     "pageName": "Varuna",
     "name": "Varuna",
     "maxUncap": 6,
+    "atk": [
+      370,
+      2150,
+      3040,
+      3485,
+      3930
+    ],
+    "hp": [
+      130,
+      800,
+      1135,
+      1303,
+      1471
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "optimus",
@@ -1695,6 +4327,20 @@
     "pageName": "Rose Queen",
     "name": "Rose Queen",
     "maxUncap": 4,
+    "atk": [
+      304,
+      1870,
+      2260,
+      null,
+      null
+    ],
+    "hp": [
+      140,
+      780,
+      940,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -1704,6 +4350,20 @@
     "pageName": "Illuyanka",
     "name": "Illuyanka",
     "maxUncap": 3,
+    "atk": [
+      265,
+      1695,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      107,
+      650,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -1713,6 +4373,20 @@
     "pageName": "Odajumoki Gang",
     "name": "Odajumoki Gang",
     "maxUncap": 3,
+    "atk": [
+      250,
+      1580,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      90,
+      551,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -1722,6 +4396,20 @@
     "pageName": "Kaguya (Summon)",
     "name": "Kaguya",
     "maxUncap": 4,
+    "atk": [
+      350,
+      2140,
+      3035,
+      null,
+      null
+    ],
+    "hp": [
+      150,
+      860,
+      1215,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "dynamis",
@@ -1731,6 +4419,20 @@
     "pageName": "Joya",
     "name": "Joya",
     "maxUncap": 3,
+    "atk": [
+      235,
+      1447,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      92,
+      575,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -1740,6 +4442,20 @@
     "pageName": "Morrigna (Summon)",
     "name": "Morrigna",
     "maxUncap": 4,
+    "atk": [
+      305,
+      1915,
+      2320,
+      null,
+      null
+    ],
+    "hp": [
+      140,
+      823,
+      990,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": "epic",
@@ -1749,6 +4465,20 @@
     "pageName": "King Krustacea",
     "name": "King Krustacea",
     "maxUncap": 3,
+    "atk": [
+      245,
+      1290,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      91,
+      622,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -1758,6 +4488,20 @@
     "pageName": "Ti Icniuhtli Xolotl",
     "name": "Ti Icniuhtli Xolotl",
     "maxUncap": 3,
+    "atk": [
+      225,
+      1400,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      90,
+      560,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -1767,6 +4511,20 @@
     "pageName": "Prometheus",
     "name": "Prometheus",
     "maxUncap": 4,
+    "atk": [
+      300,
+      1920,
+      2330,
+      null,
+      null
+    ],
+    "hp": [
+      140,
+      822,
+      990,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "epic",
@@ -1776,6 +4534,20 @@
     "pageName": "Lady Katapillar",
     "name": "Lady Katapillar",
     "maxUncap": 3,
+    "atk": [
+      230,
+      1410,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      95,
+      600,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -1785,6 +4557,20 @@
     "pageName": "Gilgamesh",
     "name": "Gilgamesh",
     "maxUncap": 4,
+    "atk": [
+      300,
+      1905,
+      2310,
+      null,
+      null
+    ],
+    "hp": [
+      140,
+      825,
+      1000,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "epic",
@@ -1794,6 +4580,20 @@
     "pageName": "Bahamut Unchained",
     "name": "Bahamut Unchained",
     "maxUncap": 3,
+    "atk": [
+      295,
+      1725,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      101,
+      644,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -1803,6 +4603,20 @@
     "pageName": "Druj",
     "name": "Druj",
     "maxUncap": 3,
+    "atk": [
+      250,
+      1530,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      90,
+      570,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -1812,6 +4626,20 @@
     "pageName": "Anubis",
     "name": "Anubis",
     "maxUncap": 4,
+    "atk": [
+      300,
+      1930,
+      2340,
+      null,
+      null
+    ],
+    "hp": [
+      140,
+      820,
+      990,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "epic",
@@ -1821,6 +4649,20 @@
     "pageName": "Queen Bee",
     "name": "Queen Bee",
     "maxUncap": 3,
+    "atk": [
+      240,
+      1465,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      109,
+      680,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -1830,6 +4672,20 @@
     "pageName": "Ikelos",
     "name": "Ikelos",
     "maxUncap": 3,
+    "atk": [
+      200,
+      1300,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      102,
+      620,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -1839,6 +4695,20 @@
     "pageName": "Hector",
     "name": "Hector",
     "maxUncap": 4,
+    "atk": [
+      300,
+      1910,
+      2310,
+      null,
+      null
+    ],
+    "hp": [
+      140,
+      824,
+      1000,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "epic",
@@ -1848,6 +4718,20 @@
     "pageName": "Huanglong",
     "name": "Huanglong",
     "maxUncap": 3,
+    "atk": [
+      260,
+      1650,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      105,
+      645,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -1857,6 +4741,20 @@
     "pageName": "Qilin",
     "name": "Qilin",
     "maxUncap": 3,
+    "atk": [
+      250,
+      1630,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      107,
+      649,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -1866,6 +4764,20 @@
     "pageName": "Super Robo Gigantes",
     "name": "Super Robo Gigantes",
     "maxUncap": 3,
+    "atk": [
+      230,
+      1440,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      93,
+      576,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -1875,6 +4787,20 @@
     "pageName": "Ca Ong",
     "name": "Ca Ong",
     "maxUncap": 4,
+    "atk": [
+      300,
+      1990,
+      2410,
+      null,
+      null
+    ],
+    "hp": [
+      140,
+      804,
+      970,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "epic",
@@ -1884,6 +4810,20 @@
     "pageName": "Bonito",
     "name": "Bonito",
     "maxUncap": 4,
+    "atk": [
+      295,
+      1800,
+      2180,
+      null,
+      null
+    ],
+    "hp": [
+      120,
+      716,
+      860,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -1893,6 +4833,20 @@
     "pageName": "Custos Citrullus",
     "name": "Custos Citrullus",
     "maxUncap": 3,
+    "atk": [
+      250,
+      1530,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      90,
+      570,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -1902,6 +4856,20 @@
     "pageName": "Milia",
     "name": "Milia",
     "maxUncap": 3,
+    "atk": [
+      300,
+      1700,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      79,
+      525,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "collab",
@@ -1911,6 +4879,20 @@
     "pageName": "Sethlans",
     "name": "Sethlans",
     "maxUncap": 4,
+    "atk": [
+      305,
+      1820,
+      2200,
+      null,
+      null
+    ],
+    "hp": [
+      118,
+      712,
+      860,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -1920,6 +4902,20 @@
     "pageName": "Treant",
     "name": "Treant",
     "maxUncap": 3,
+    "atk": [
+      215,
+      1300,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      96,
+      605,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -1929,6 +4925,20 @@
     "pageName": "Tezcatlipoca",
     "name": "Tezcatlipoca",
     "maxUncap": 4,
+    "atk": [
+      300,
+      1810,
+      2190,
+      null,
+      null
+    ],
+    "hp": [
+      119,
+      716,
+      860,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -1938,6 +4948,20 @@
     "pageName": "Verona Heart",
     "name": "Verona Heart",
     "maxUncap": 3,
+    "atk": [
+      220,
+      1420,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      95,
+      580,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -1947,6 +4971,20 @@
     "pageName": "Setekh",
     "name": "Setekh",
     "maxUncap": 4,
+    "atk": [
+      300,
+      1800,
+      2170,
+      null,
+      null
+    ],
+    "hp": [
+      119,
+      717,
+      860,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -1956,6 +4994,20 @@
     "pageName": "Grueler",
     "name": "Grueler",
     "maxUncap": 3,
+    "atk": [
+      250,
+      1460,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      90,
+      570,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -1965,6 +5017,20 @@
     "pageName": "Typhon",
     "name": "Typhon",
     "maxUncap": 4,
+    "atk": [
+      340,
+      2095,
+      2530,
+      null,
+      null
+    ],
+    "hp": [
+      120,
+      735,
+      890,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -1974,6 +5040,20 @@
     "pageName": "Dragon Knights",
     "name": "Dragon Knights",
     "maxUncap": 4,
+    "atk": [
+      235,
+      1450,
+      1750,
+      null,
+      null
+    ],
+    "hp": [
+      92,
+      575,
+      700,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -1983,6 +5063,20 @@
     "pageName": "Blue Orbit",
     "name": "Blue Orbit",
     "maxUncap": 3,
+    "atk": [
+      230,
+      1440,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      93,
+      573,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -1992,6 +5086,20 @@
     "pageName": "Shiva (Summon)",
     "name": "Shiva",
     "maxUncap": 4,
+    "atk": [
+      345,
+      2150,
+      3053,
+      null,
+      null
+    ],
+    "hp": [
+      135,
+      850,
+      1208,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "genesis",
@@ -2001,6 +5109,20 @@
     "pageName": "Thor",
     "name": "Thor",
     "maxUncap": 4,
+    "atk": [
+      310,
+      1810,
+      2190,
+      null,
+      null
+    ],
+    "hp": [
+      117,
+      710,
+      860,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -2010,6 +5132,20 @@
     "pageName": "Levin Sisters (Summon)",
     "name": "Levin Sisters",
     "maxUncap": 3,
+    "atk": [
+      220,
+      1425,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      95,
+      570,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -2019,6 +5155,20 @@
     "pageName": "Bellringer Angel",
     "name": "Bellringer Angel",
     "maxUncap": 3,
+    "atk": [
+      200,
+      1400,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      91,
+      575,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "collab",
@@ -2028,6 +5178,20 @@
     "pageName": "Sandalphon (Summon)",
     "name": "Sandalphon",
     "maxUncap": 3,
+    "atk": [
+      240,
+      1410,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      90,
+      580,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -2037,6 +5201,20 @@
     "pageName": "Dark Flame Scion",
     "name": "Dark Flame Scion",
     "maxUncap": 3,
+    "atk": [
+      245,
+      1420,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      86,
+      556,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -2046,6 +5224,20 @@
     "pageName": "Seraphim Cradle",
     "name": "Seraphim Cradle",
     "maxUncap": 3,
+    "atk": [
+      60,
+      600,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      150,
+      375,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "upgrader",
@@ -2055,6 +5247,20 @@
     "pageName": "Raphael (Summon)",
     "name": "Raphael",
     "maxUncap": 4,
+    "atk": [
+      251,
+      1750,
+      2500,
+      null,
+      null
+    ],
+    "hp": [
+      158,
+      930,
+      1316,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": "archangel",
@@ -2064,6 +5270,20 @@
     "pageName": "Uriel (Summon)",
     "name": "Uriel",
     "maxUncap": 4,
+    "atk": [
+      352,
+      2180,
+      3094,
+      null,
+      null
+    ],
+    "hp": [
+      133,
+      844,
+      1200,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "archangel",
@@ -2073,6 +5293,20 @@
     "pageName": "Godsworn Alexiel",
     "name": "Godsworn Alexiel",
     "maxUncap": 4,
+    "atk": [
+      320,
+      2100,
+      2990,
+      null,
+      null
+    ],
+    "hp": [
+      140,
+      870,
+      1235,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "genesis",
@@ -2082,6 +5316,20 @@
     "pageName": "H.P.A.",
     "name": "H.P.A.",
     "maxUncap": 3,
+    "atk": [
+      250,
+      1470,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      83,
+      574,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -2091,6 +5339,20 @@
     "pageName": "Super Cute Genius Alchemist",
     "name": "Super Cute Genius Alchemist",
     "maxUncap": 3,
+    "atk": [
+      240,
+      1450,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      91,
+      578,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -2100,6 +5362,20 @@
     "pageName": "Nacht",
     "name": "Nacht",
     "maxUncap": 4,
+    "atk": [
+      285,
+      1780,
+      2150,
+      null,
+      null
+    ],
+    "hp": [
+      128,
+      731,
+      880,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -2109,6 +5385,20 @@
     "pageName": "Lumiel Gourmet",
     "name": "Lumiel Gourmet",
     "maxUncap": 3,
+    "atk": [
+      235,
+      1440,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      92,
+      577,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -2118,6 +5408,20 @@
     "pageName": "Aphrodite",
     "name": "Aphrodite",
     "maxUncap": 4,
+    "atk": [
+      290,
+      1795,
+      2170,
+      null,
+      null
+    ],
+    "hp": [
+      124,
+      724,
+      870,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -2127,6 +5431,20 @@
     "pageName": "Forest Ranger",
     "name": "Forest Ranger",
     "maxUncap": 3,
+    "atk": [
+      231,
+      1446,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      93,
+      575,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -2136,6 +5454,20 @@
     "pageName": "Garula, Shining Hawk",
     "name": "Garula, Shining Hawk",
     "maxUncap": 3,
+    "atk": [
+      320,
+      1880,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      107,
+      693,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -2145,6 +5477,20 @@
     "pageName": "Urkin",
     "name": "Urkin",
     "maxUncap": 3,
+    "atk": [
+      220,
+      1420,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      95,
+      580,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -2154,6 +5500,20 @@
     "pageName": "Europa (Summon)",
     "name": "Europa",
     "maxUncap": 4,
+    "atk": [
+      325,
+      2070,
+      2943,
+      null,
+      null
+    ],
+    "hp": [
+      150,
+      880,
+      1245,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "genesis",
@@ -2163,6 +5523,20 @@
     "pageName": "Lonesome Dragoness (Summon)",
     "name": "Lonesome Dragoness",
     "maxUncap": 3,
+    "atk": [
+      225,
+      1430,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      94,
+      578,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -2172,6 +5546,20 @@
     "pageName": "Zaoshen",
     "name": "Zaoshen",
     "maxUncap": 4,
+    "atk": [
+      293,
+      1711,
+      2060,
+      null,
+      null
+    ],
+    "hp": [
+      122,
+      756,
+      920,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -2181,6 +5569,20 @@
     "pageName": "Sharom",
     "name": "Sharom",
     "maxUncap": 3,
+    "atk": [
+      230,
+      1320,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      95,
+      600,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -2190,6 +5592,20 @@
     "pageName": "Ankusha",
     "name": "Ankusha",
     "maxUncap": 3,
+    "atk": [
+      261,
+      1521,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      129,
+      796,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -2199,6 +5615,20 @@
     "pageName": "Kero-chan",
     "name": "Kero-chan",
     "maxUncap": 5,
+    "atk": [
+      245,
+      1450,
+      1751,
+      1902,
+      null
+    ],
+    "hp": [
+      90,
+      575,
+      696,
+      757,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "collab",
@@ -2208,6 +5638,20 @@
     "pageName": "Justice (SSR)",
     "name": "Justice",
     "maxUncap": 5,
+    "atk": [
+      260,
+      1660,
+      2365,
+      2717,
+      null
+    ],
+    "hp": [
+      116,
+      702,
+      990,
+      1134,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "arcarum",
@@ -2217,6 +5661,20 @@
     "pageName": "The Hanged Man (SSR)",
     "name": "The Hanged Man",
     "maxUncap": 5,
+    "atk": [
+      280,
+      1745,
+      2465,
+      2825,
+      null
+    ],
+    "hp": [
+      109,
+      667,
+      951,
+      1093,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "arcarum",
@@ -2226,6 +5684,20 @@
     "pageName": "Death (SSR)",
     "name": "Death",
     "maxUncap": 5,
+    "atk": [
+      300,
+      1770,
+      2490,
+      2850,
+      null
+    ],
+    "hp": [
+      109,
+      695,
+      984,
+      1128,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "arcarum",
@@ -2235,6 +5707,20 @@
     "pageName": "Temperance (SSR)",
     "name": "Temperance",
     "maxUncap": 5,
+    "atk": [
+      275,
+      1675,
+      2380,
+      2732,
+      null
+    ],
+    "hp": [
+      113,
+      699,
+      987,
+      1131,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": "arcarum",
@@ -2244,6 +5730,20 @@
     "pageName": "The Devil (SSR)",
     "name": "The Devil",
     "maxUncap": 5,
+    "atk": [
+      280,
+      1680,
+      2385,
+      2737,
+      null
+    ],
+    "hp": [
+      112,
+      698,
+      986,
+      1130,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "arcarum",
@@ -2253,6 +5753,20 @@
     "pageName": "The Tower (SSR)",
     "name": "The Tower",
     "maxUncap": 5,
+    "atk": [
+      265,
+      1665,
+      2370,
+      2722,
+      null
+    ],
+    "hp": [
+      115,
+      700,
+      989,
+      1133,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "arcarum",
@@ -2262,6 +5776,20 @@
     "pageName": "The Star (SSR)",
     "name": "The Star",
     "maxUncap": 5,
+    "atk": [
+      280,
+      1750,
+      2470,
+      2830,
+      null
+    ],
+    "hp": [
+      113,
+      699,
+      988,
+      1132,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "arcarum",
@@ -2271,6 +5799,20 @@
     "pageName": "The Moon (SSR)",
     "name": "The Moon",
     "maxUncap": 5,
+    "atk": [
+      275,
+      1740,
+      2460,
+      2820,
+      null
+    ],
+    "hp": [
+      110,
+      668,
+      952,
+      1094,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "arcarum",
@@ -2280,6 +5822,20 @@
     "pageName": "The Sun (SSR)",
     "name": "The Sun",
     "maxUncap": 5,
+    "atk": [
+      295,
+      1765,
+      2480,
+      2837,
+      null
+    ],
+    "hp": [
+      106,
+      664,
+      948,
+      1090,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "arcarum",
@@ -2289,6 +5845,20 @@
     "pageName": "Judgement (SSR)",
     "name": "Judgement",
     "maxUncap": 5,
+    "atk": [
+      290,
+      1760,
+      2475,
+      2832,
+      null
+    ],
+    "hp": [
+      107,
+      665,
+      949,
+      1091,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": "arcarum",
@@ -2298,6 +5868,20 @@
     "pageName": "Sapphire Dance: Gentiana",
     "name": "Sapphire Dance: Gentiana",
     "maxUncap": 3,
+    "atk": [
+      220,
+      1435,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      95,
+      580,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -2307,6 +5891,20 @@
     "pageName": "Snow White",
     "name": "Snow White",
     "maxUncap": 3,
+    "atk": [
+      276,
+      1772,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      124,
+      722,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -2316,6 +5914,20 @@
     "pageName": "Knight of Knights",
     "name": "Knight of Knights",
     "maxUncap": 3,
+    "atk": [
+      250,
+      1455,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      90,
+      570,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -2325,6 +5937,20 @@
     "pageName": "Adramelech",
     "name": "Adramelech",
     "maxUncap": 3,
+    "atk": [
+      300,
+      1808,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      106,
+      715,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -2334,6 +5960,20 @@
     "pageName": "Eren",
     "name": "Eren",
     "maxUncap": 3,
+    "atk": [
+      251,
+      1495,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      88,
+      559,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "collab",
@@ -2343,6 +5983,20 @@
     "pageName": "Crimson Spear, Ebony Scythe",
     "name": "Crimson Spear, Ebony Scythe",
     "maxUncap": 3,
+    "atk": [
+      240,
+      1455,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      91,
+      574,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -2352,6 +6006,20 @@
     "pageName": "Grimnir (Summon)",
     "name": "Grimnir",
     "maxUncap": 4,
+    "atk": [
+      347,
+      2145,
+      3044,
+      null,
+      null
+    ],
+    "hp": [
+      134,
+      851,
+      1210,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": "genesis",
@@ -2361,6 +6029,20 @@
     "pageName": "Tsukuyomi (Summon)",
     "name": "Tsukuyomi",
     "maxUncap": 3,
+    "atk": [
+      319,
+      1828,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      116,
+      711,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -2370,6 +6052,20 @@
     "pageName": "Demi Agni",
     "name": "Demi Agni",
     "maxUncap": 4,
+    "atk": [
+      270,
+      1630,
+      2310,
+      null,
+      null
+    ],
+    "hp": [
+      103,
+      647,
+      919,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "Demi Optimus",
@@ -2379,6 +6075,20 @@
     "pageName": "Demi Varuna",
     "name": "Demi Varuna",
     "maxUncap": 4,
+    "atk": [
+      250,
+      1610,
+      2290,
+      null,
+      null
+    ],
+    "hp": [
+      107,
+      653,
+      926,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "demi optimus",
@@ -2388,6 +6098,20 @@
     "pageName": "Demi Titan",
     "name": "Demi Titan",
     "maxUncap": 4,
+    "atk": [
+      255,
+      1615,
+      2295,
+      null,
+      null
+    ],
+    "hp": [
+      106,
+      650,
+      922,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "demi optimus",
@@ -2397,6 +6121,20 @@
     "pageName": "Demi Zephyrus",
     "name": "Demi Zephyrus",
     "maxUncap": 4,
+    "atk": [
+      265,
+      1625,
+      2305,
+      null,
+      null
+    ],
+    "hp": [
+      104,
+      648,
+      920,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": "demi optimus",
@@ -2406,6 +6144,20 @@
     "pageName": "Demi Zeus",
     "name": "Demi Zeus",
     "maxUncap": 4,
+    "atk": [
+      260,
+      1620,
+      2300,
+      null,
+      null
+    ],
+    "hp": [
+      105,
+      651,
+      924,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "demi optimus",
@@ -2415,6 +6167,20 @@
     "pageName": "Demi Hades",
     "name": "Demi Hades",
     "maxUncap": 4,
+    "atk": [
+      280,
+      1640,
+      2320,
+      null,
+      null
+    ],
+    "hp": [
+      101,
+      645,
+      917,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "demi optimus",
@@ -2424,6 +6190,20 @@
     "pageName": "Halluel and Malluel (Summon)",
     "name": "Halluel and Malluel",
     "maxUncap": 4,
+    "atk": [
+      350,
+      2075,
+      2938,
+      null,
+      null
+    ],
+    "hp": [
+      135,
+      808,
+      1145,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "archangel",
@@ -2433,6 +6213,20 @@
     "pageName": "Gigante Blazer",
     "name": "Gigante Blazer",
     "maxUncap": 3,
+    "atk": [
+      195,
+      1425,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      100,
+      580,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -2442,6 +6236,20 @@
     "pageName": "Freyr (Summon)",
     "name": "Freyr",
     "maxUncap": 4,
+    "atk": [
+      312,
+      1835,
+      2220,
+      null,
+      null
+    ],
+    "hp": [
+      117,
+      710,
+      860,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -2451,6 +6259,20 @@
     "pageName": "Unrivaled Fighter",
     "name": "Unrivaled Fighter",
     "maxUncap": 3,
+    "atk": [
+      260,
+      1567,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      87,
+      551,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -2460,6 +6282,20 @@
     "pageName": "Gorilla",
     "name": "Gorilla",
     "maxUncap": 4,
+    "atk": [
+      397,
+      2132,
+      2570,
+      null,
+      null
+    ],
+    "hp": [
+      100,
+      650,
+      790,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -2469,6 +6305,20 @@
     "pageName": "Lunalu (Summon)",
     "name": "Lunalu",
     "maxUncap": 3,
+    "atk": [
+      240,
+      1452,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      91,
+      578,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -2478,6 +6328,20 @@
     "pageName": "Morgana Car",
     "name": "Morgana Car",
     "maxUncap": 5,
+    "atk": [
+      270,
+      1492,
+      1800,
+      1954,
+      null
+    ],
+    "hp": [
+      85,
+      570,
+      690,
+      750,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "collab",
@@ -2487,6 +6351,20 @@
     "pageName": "Nobiyo",
     "name": "Nobiyo",
     "maxUncap": 4,
+    "atk": [
+      192,
+      1214,
+      1406,
+      null,
+      null
+    ],
+    "hp": [
+      98,
+      622,
+      720,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -2496,6 +6374,20 @@
     "pageName": "Narita",
     "name": "Narita",
     "maxUncap": 4,
+    "atk": [
+      300,
+      1761,
+      2061,
+      null,
+      null
+    ],
+    "hp": [
+      79,
+      512,
+      591,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -2505,6 +6397,20 @@
     "pageName": "Electric Eal",
     "name": "Electric Eal",
     "maxUncap": 3,
+    "atk": [
+      250,
+      1580,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      90,
+      550,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -2514,6 +6420,20 @@
     "pageName": "Macula Marius (Summer)",
     "name": "Macula Marius",
     "maxUncap": 4,
+    "atk": [
+      345,
+      2090,
+      2530,
+      null,
+      null
+    ],
+    "hp": [
+      125,
+      755,
+      910,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "summer",
@@ -2523,6 +6443,20 @@
     "pageName": "JEHUTY",
     "name": "JEHUTY",
     "maxUncap": 3,
+    "atk": [
+      230,
+      1472,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      93,
+      570,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "collab",
@@ -2532,6 +6466,20 @@
     "pageName": "Gearcycle",
     "name": "Gearcycle",
     "maxUncap": 3,
+    "atk": [
+      250,
+      1610,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      69,
+      460,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -2541,6 +6489,20 @@
     "pageName": "Hamsa",
     "name": "Hamsa",
     "maxUncap": 4,
+    "atk": [
+      305,
+      1800,
+      2170,
+      null,
+      null
+    ],
+    "hp": [
+      120,
+      720,
+      870,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -2550,6 +6512,20 @@
     "pageName": "Anat, for Love and War",
     "name": "Anat, for Love and War",
     "maxUncap": 3,
+    "atk": [
+      295,
+      1750,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      120,
+      725,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -2559,6 +6535,20 @@
     "pageName": "H.D. Mining Excavator",
     "name": "H.D. Mining Excavator",
     "maxUncap": 3,
+    "atk": [
+      235,
+      1325,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      90,
+      600,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -2568,6 +6558,20 @@
     "pageName": "Mepple and Mipple",
     "name": "Mepple and Mipple",
     "maxUncap": 4,
+    "atk": [
+      245,
+      1475,
+      1780,
+      null,
+      null
+    ],
+    "hp": [
+      90,
+      570,
+      690,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "collab",
@@ -2577,6 +6581,20 @@
     "pageName": "Vane's Cooking",
     "name": "Vane's Cooking",
     "maxUncap": 3,
+    "atk": [
+      245,
+      1537,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      90,
+      557,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -2586,6 +6604,20 @@
     "pageName": "Krelkulkil",
     "name": "Krelkulkil",
     "maxUncap": 3,
+    "atk": [
+      270,
+      1562,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      84,
+      556,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -2595,6 +6627,20 @@
     "pageName": "Poseidon, the Tide Father",
     "name": "Poseidon, the Tide Father",
     "maxUncap": 3,
+    "atk": [
+      272,
+      1752,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      123,
+      726,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -2604,6 +6650,20 @@
     "pageName": "Princess Knight",
     "name": "Princess Knight",
     "maxUncap": 3,
+    "atk": [
+      220,
+      1422,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      95,
+      580,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "collab",
@@ -2613,6 +6673,20 @@
     "pageName": "Sylph, Flutterspirit of Purity",
     "name": "Sylph, Flutterspirit of Purity",
     "maxUncap": 3,
+    "atk": [
+      300,
+      1780,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      100,
+      720,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -2622,6 +6696,20 @@
     "pageName": "Cerberus, Hellhound Trifecta",
     "name": "Cerberus, Hellhound Trifecta",
     "maxUncap": 3,
+    "atk": [
+      350,
+      1860,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      110,
+      705,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -2631,6 +6719,20 @@
     "pageName": "Michael (Summon)",
     "name": "Michael",
     "maxUncap": 4,
+    "atk": [
+      359,
+      2240,
+      3181,
+      null,
+      null
+    ],
+    "hp": [
+      129,
+      832,
+      1184,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "archangel",
@@ -2640,6 +6742,20 @@
     "pageName": "Flamek Pact",
     "name": "Flamek Pact",
     "maxUncap": 3,
+    "atk": [
+      270,
+      1495,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      85,
+      570,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -2649,6 +6765,20 @@
     "pageName": "Magus, Triad of Wisdom",
     "name": "Magus, Triad of Wisdom",
     "maxUncap": 3,
+    "atk": [
+      292,
+      1767,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      121,
+      723,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -2658,6 +6788,20 @@
     "pageName": "Gabriel (Summon)",
     "name": "Gabriel",
     "maxUncap": 4,
+    "atk": [
+      375,
+      2100,
+      2963,
+      null,
+      null
+    ],
+    "hp": [
+      140,
+      850,
+      1205,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "archangel",
@@ -2667,6 +6811,20 @@
     "pageName": "Cat Parade",
     "name": "Cat Parade",
     "maxUncap": 3,
+    "atk": [
+      245,
+      1562,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      90,
+      552,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -2676,6 +6834,20 @@
     "pageName": "Marduk, Battlefield Reaper",
     "name": "Marduk, Battlefield Reaper",
     "maxUncap": 3,
+    "atk": [
+      272,
+      1767,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      125,
+      723,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -2685,6 +6857,20 @@
     "pageName": "Dragon's Rage",
     "name": "Dragon's Rage",
     "maxUncap": 3,
+    "atk": [
+      225,
+      1437,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      94,
+      577,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -2694,6 +6880,20 @@
     "pageName": "Delinquent Spirit",
     "name": "Delinquent Spirit",
     "maxUncap": 3,
+    "atk": [
+      235,
+      1400,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      92,
+      580,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -2703,6 +6903,20 @@
     "pageName": "Demonbream",
     "name": "Demonbream",
     "maxUncap": 4,
+    "atk": [
+      327,
+      1990,
+      2410,
+      null,
+      null
+    ],
+    "hp": [
+      114,
+      679,
+      820,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -2712,6 +6926,20 @@
     "pageName": "Sariel (Summon)",
     "name": "Sariel",
     "maxUncap": 4,
+    "atk": [
+      357,
+      2155,
+      3054,
+      null,
+      null
+    ],
+    "hp": [
+      132,
+      790,
+      1119,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "archangel",
@@ -2721,6 +6949,20 @@
     "pageName": "Gorgon Sisters",
     "name": "Gorgon Sisters",
     "maxUncap": 3,
+    "atk": [
+      220,
+      1522,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      95,
+      560,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -2730,6 +6972,20 @@
     "pageName": "From Ladiva with Love",
     "name": "From Ladiva with Love",
     "maxUncap": 3,
+    "atk": [
+      210,
+      1422,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      97,
+      580,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -2739,6 +6995,20 @@
     "pageName": "Metatron (Summon)",
     "name": "Metatron",
     "maxUncap": 4,
+    "atk": [
+      327,
+      2022,
+      2870,
+      null,
+      null
+    ],
+    "hp": [
+      138,
+      816,
+      1155,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "archangel",
@@ -2748,6 +7018,20 @@
     "pageName": "C.C.",
     "name": "C.C.",
     "maxUncap": 5,
+    "atk": [
+      215,
+      1300,
+      1570,
+      1705,
+      null
+    ],
+    "hp": [
+      100,
+      650,
+      790,
+      860,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "collab",
@@ -2757,6 +7041,20 @@
     "pageName": "Rainy Day",
     "name": "Rainy Day",
     "maxUncap": 3,
+    "atk": [
+      270,
+      1572,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      85,
+      550,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -2766,6 +7064,20 @@
     "pageName": "Yggdrasil (Summer)",
     "name": "Yggdrasil (Summer)",
     "maxUncap": 4,
+    "atk": [
+      332,
+      2002,
+      2500,
+      null,
+      null
+    ],
+    "hp": [
+      137,
+      820,
+      1030,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "summer",
@@ -2775,6 +7087,20 @@
     "pageName": "God Albacore",
     "name": "God Albacore",
     "maxUncap": 3,
+    "atk": [
+      240,
+      1330,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      91,
+      600,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -2784,6 +7110,20 @@
     "pageName": "Satyr (Summer)",
     "name": "Satyr",
     "maxUncap": 4,
+    "atk": [
+      347,
+      2050,
+      2476,
+      null,
+      null
+    ],
+    "hp": [
+      134,
+      810,
+      979,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "summer",
@@ -2793,6 +7133,20 @@
     "pageName": "Rose Queen (Summer)",
     "name": "Rose Queen",
     "maxUncap": 4,
+    "atk": [
+      342,
+      1900,
+      2290,
+      null,
+      null
+    ],
+    "hp": [
+      135,
+      840,
+      1020,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": "summer",
@@ -2802,6 +7156,20 @@
     "pageName": "Dancing Man",
     "name": "Dancing Man",
     "maxUncap": 3,
+    "atk": [
+      235,
+      1200,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      92,
+      625,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -2811,6 +7179,20 @@
     "pageName": "Surtr",
     "name": "Surtr",
     "maxUncap": 4,
+    "atk": [
+      367,
+      2102,
+      2540,
+      null,
+      null
+    ],
+    "hp": [
+      130,
+      800,
+      970,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "crest",
@@ -2820,6 +7202,20 @@
     "pageName": "Team Chickadee",
     "name": "Team Chickadee",
     "maxUncap": 3,
+    "atk": [
+      200,
+      1407,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      99,
+      583,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -2829,6 +7225,20 @@
     "pageName": "Princess Long Ji",
     "name": "Princess Long Ji",
     "maxUncap": 4,
+    "atk": [
+      327,
+      2022,
+      2450,
+      null,
+      null
+    ],
+    "hp": [
+      138,
+      816,
+      990,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "crest",
@@ -2838,6 +7248,20 @@
     "pageName": "Sapphire Dance: Habotan",
     "name": "Sapphire Dance: Habotan",
     "maxUncap": 3,
+    "atk": [
+      240,
+      1420,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      91,
+      580,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -2847,6 +7271,20 @@
     "pageName": "Dogu",
     "name": "Dogu",
     "maxUncap": 4,
+    "atk": [
+      332,
+      2027,
+      2450,
+      null,
+      null
+    ],
+    "hp": [
+      137,
+      815,
+      980,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "crest",
@@ -2856,6 +7294,20 @@
     "pageName": "Sky Carriage SS Pew Pew",
     "name": "Sky Carriage SS Pew Pew",
     "maxUncap": 3,
+    "atk": [
+      245,
+      1462,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      90,
+      572,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -2865,6 +7317,20 @@
     "pageName": "Elil",
     "name": "Elil",
     "maxUncap": 4,
+    "atk": [
+      367,
+      2052,
+      2470,
+      null,
+      null
+    ],
+    "hp": [
+      130,
+      810,
+      980,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": "crest",
@@ -2874,6 +7340,20 @@
     "pageName": "Mukku",
     "name": "Mukku",
     "maxUncap": 4,
+    "atk": [
+      240,
+      1472,
+      1780,
+      null,
+      null
+    ],
+    "hp": [
+      91,
+      570,
+      690,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "collab",
@@ -2883,6 +7363,20 @@
     "pageName": "Belial",
     "name": "Belial",
     "maxUncap": 4,
+    "atk": [
+      400,
+      2310,
+      3265,
+      null,
+      null
+    ],
+    "hp": [
+      120,
+      800,
+      1140,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "providence",
@@ -2892,6 +7386,20 @@
     "pageName": "Proto-Joya",
     "name": "Proto-Joya",
     "maxUncap": 3,
+    "atk": [
+      235,
+      1450,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      92,
+      575,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -2901,6 +7409,20 @@
     "pageName": "Swinger of the Ebony Scythe",
     "name": "Swinger of the Ebony Scythe",
     "maxUncap": 3,
+    "atk": [
+      343,
+      1892,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      71,
+      490,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -2910,6 +7432,20 @@
     "pageName": "Heimdallr",
     "name": "Heimdallr",
     "maxUncap": 4,
+    "atk": [
+      402,
+      2269,
+      2740,
+      null,
+      null
+    ],
+    "hp": [
+      123,
+      767,
+      930,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "crest",
@@ -2919,6 +7455,20 @@
     "pageName": "The Eternal Defenders",
     "name": "The Eternal Defenders",
     "maxUncap": 3,
+    "atk": [
+      246,
+      1310,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      87,
+      610,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -2928,6 +7478,20 @@
     "pageName": "Nyarlathotep",
     "name": "Nyarlathotep",
     "maxUncap": 4,
+    "atk": [
+      412,
+      2032,
+      2440,
+      null,
+      null
+    ],
+    "hp": [
+      121,
+      814,
+      990,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "crest",
@@ -2937,6 +7501,20 @@
     "pageName": "Dynamic Merc Duo",
     "name": "Dynamic Merc Duo",
     "maxUncap": 3,
+    "atk": [
+      215,
+      1387,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      96,
+      587,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -2946,6 +7524,20 @@
     "pageName": "Red Hare",
     "name": "Red Hare",
     "maxUncap": 4,
+    "atk": [
+      347,
+      2042,
+      2466,
+      null,
+      null
+    ],
+    "hp": [
+      134,
+      812,
+      982,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "bellum",
@@ -2955,6 +7547,20 @@
     "pageName": "Silver Salvation",
     "name": "Silver Salvation",
     "maxUncap": 3,
+    "atk": [
+      215,
+      1410,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      109,
+      660,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -2964,6 +7570,20 @@
     "pageName": "Charybdis",
     "name": "Charybdis",
     "maxUncap": 4,
+    "atk": [
+      265,
+      1680,
+      2034,
+      null,
+      null
+    ],
+    "hp": [
+      160,
+      900,
+      1085,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "bellum",
@@ -2973,6 +7593,20 @@
     "pageName": "Golden Piña",
     "name": "Golden Piña",
     "maxUncap": 4,
+    "atk": [
+      185,
+      1292,
+      1570,
+      null,
+      null
+    ],
+    "hp": [
+      102,
+      606,
+      730,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "collab",
@@ -2982,6 +7616,20 @@
     "pageName": "Goregrinders",
     "name": "Goregrinders",
     "maxUncap": 3,
+    "atk": [
+      255,
+      1467,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      88,
+      571,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -2991,6 +7639,20 @@
     "pageName": "Owlcat",
     "name": "Owlcat",
     "maxUncap": 4,
+    "atk": [
+      362,
+      2057,
+      2481,
+      null,
+      null
+    ],
+    "hp": [
+      131,
+      809,
+      979,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": "bellum",
@@ -3000,6 +7662,20 @@
     "pageName": "Xeno Ifrit",
     "name": "Xeno Ifrit",
     "maxUncap": 4,
+    "atk": [
+      280,
+      1657,
+      2346,
+      null,
+      null
+    ],
+    "hp": [
+      101,
+      641,
+      911,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -3009,6 +7685,20 @@
     "pageName": "Mammoth",
     "name": "Mammoth",
     "maxUncap": 4,
+    "atk": [
+      317,
+      2012,
+      2436,
+      null,
+      null
+    ],
+    "hp": [
+      140,
+      818,
+      988,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "bellum",
@@ -3018,6 +7708,20 @@
     "pageName": "Athena (Summer)",
     "name": "Athena",
     "maxUncap": 4,
+    "atk": [
+      332,
+      2027,
+      2450,
+      null,
+      null
+    ],
+    "hp": [
+      137,
+      815,
+      980,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "summer",
@@ -3027,6 +7731,20 @@
     "pageName": "Xeno Vohu Manah",
     "name": "Xeno Vohu Manah",
     "maxUncap": 4,
+    "atk": [
+      255,
+      1617,
+      2298,
+      null,
+      null
+    ],
+    "hp": [
+      106,
+      649,
+      921,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -3036,6 +7754,20 @@
     "pageName": "Deepflight Oyster",
     "name": "Deepflight Oyster",
     "maxUncap": 3,
+    "atk": [
+      241,
+      1546,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      91,
+      555,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -3045,6 +7777,20 @@
     "pageName": "Colossal Hermit",
     "name": "Colossal Hermit",
     "maxUncap": 3,
+    "atk": [
+      245,
+      1550,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      90,
+      555,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -3054,6 +7800,20 @@
     "pageName": "Freyr (Yukata)",
     "name": "Freyr",
     "maxUncap": 4,
+    "atk": [
+      332,
+      2027,
+      2450,
+      null,
+      null
+    ],
+    "hp": [
+      137,
+      815,
+      980,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "yukata",
@@ -3063,6 +7823,20 @@
     "pageName": "Kaguya (Summer)",
     "name": "Kaguya",
     "maxUncap": 4,
+    "atk": [
+      317,
+      1912,
+      2310,
+      null,
+      null
+    ],
+    "hp": [
+      147,
+      880,
+      1060,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "summer",
@@ -3072,6 +7846,20 @@
     "pageName": "Zhuque",
     "name": "Zhuque",
     "maxUncap": 5,
+    "atk": [
+      270,
+      1632,
+      2313,
+      2654,
+      null
+    ],
+    "hp": [
+      103,
+      646,
+      918,
+      1054,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -3081,6 +7869,20 @@
     "pageName": "Xuanwu",
     "name": "Xuanwu",
     "maxUncap": 5,
+    "atk": [
+      275,
+      1742,
+      2476,
+      2843,
+      null
+    ],
+    "hp": [
+      102,
+      624,
+      885,
+      1016,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -3090,6 +7892,20 @@
     "pageName": "Baihu",
     "name": "Baihu",
     "maxUncap": 5,
+    "atk": [
+      255,
+      1617,
+      2298,
+      2639,
+      null
+    ],
+    "hp": [
+      106,
+      649,
+      921,
+      1057,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -3099,6 +7915,20 @@
     "pageName": "Qinglong",
     "name": "Qinglong",
     "maxUncap": 5,
+    "atk": [
+      278,
+      1708,
+      2423,
+      2781,
+      null
+    ],
+    "hp": [
+      104,
+      647,
+      919,
+      1055,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -3108,6 +7938,20 @@
     "pageName": "Blessed Wedding",
     "name": "Blessed Wedding",
     "maxUncap": 3,
+    "atk": [
+      160,
+      1162,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      107,
+      632,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -3117,6 +7961,20 @@
     "pageName": "Artemis",
     "name": "Artemis",
     "maxUncap": 4,
+    "atk": [
+      337,
+      2032,
+      2456,
+      null,
+      null
+    ],
+    "hp": [
+      136,
+      814,
+      984,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "bellum",
@@ -3126,6 +7984,20 @@
     "pageName": "Xeno Sagittarius",
     "name": "Xeno Sagittarius",
     "maxUncap": 4,
+    "atk": [
+      265,
+      1627,
+      2308,
+      null,
+      null
+    ],
+    "hp": [
+      104,
+      647,
+      919,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -3135,6 +8007,20 @@
     "pageName": "Ignis Dragon",
     "name": "Ignis Dragon",
     "maxUncap": 4,
+    "atk": [
+      252,
+      1524,
+      1842,
+      null,
+      null
+    ],
+    "hp": [
+      91,
+      574,
+      695,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "collab",
@@ -3144,6 +8030,20 @@
     "pageName": "Frost Lord's Army",
     "name": "Frost Lord's Army",
     "maxUncap": 3,
+    "atk": [
+      245,
+      1457,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      90,
+      573,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -3153,6 +8053,20 @@
     "pageName": "Zirnitra",
     "name": "Zirnitra",
     "maxUncap": 4,
+    "atk": [
+      394,
+      2174,
+      2619,
+      null,
+      null
+    ],
+    "hp": [
+      128,
+      806,
+      976,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "bellum",
@@ -3162,6 +8076,20 @@
     "pageName": "Cutest Golden Statue in the Skies",
     "name": "Cutest Golden Statue in the Skies",
     "maxUncap": 3,
+    "atk": [
+      200,
+      1337,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      99,
+      627,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -3171,6 +8099,20 @@
     "pageName": "Guardian Ku-Keoloewa",
     "name": "Guardian Ku-Keoloewa",
     "maxUncap": 3,
+    "atk": [
+      230,
+      1442,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      93,
+      576,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -3180,6 +8122,20 @@
     "pageName": "Sariel (Holiday)",
     "name": "Sariel",
     "maxUncap": 4,
+    "atk": [
+      382,
+      2077,
+      2501,
+      null,
+      null
+    ],
+    "hp": [
+      127,
+      805,
+      975,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "holiday",
@@ -3189,6 +8145,20 @@
     "pageName": "Giyu Tomioka",
     "name": "Giyu Tomioka",
     "maxUncap": 4,
+    "atk": [
+      210,
+      1300,
+      1573,
+      null,
+      null
+    ],
+    "hp": [
+      98,
+      615,
+      744,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "collab",
@@ -3198,6 +8168,20 @@
     "pageName": "Xeno Corow",
     "name": "Xeno Corow",
     "maxUncap": 4,
+    "atk": [
+      260,
+      1622,
+      2303,
+      null,
+      null
+    ],
+    "hp": [
+      105,
+      648,
+      920,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -3207,6 +8191,20 @@
     "pageName": "Ultra Robo Grand God Kaiser",
     "name": "Ultra Robo Grand God Kaiser",
     "maxUncap": 3,
+    "atk": [
+      250,
+      1497,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      89,
+      565,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -3216,6 +8214,20 @@
     "pageName": "Tsuchinoko",
     "name": "Tsuchinoko",
     "maxUncap": 4,
+    "atk": [
+      310,
+      2080,
+      2965,
+      null,
+      null
+    ],
+    "hp": [
+      153,
+      875,
+      1236,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "cryptid",
@@ -3225,6 +8237,20 @@
     "pageName": "Idle Sparkle",
     "name": "Idle Sparkle",
     "maxUncap": 3,
+    "atk": [
+      215,
+      1407,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      96,
+      583,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -3234,6 +8260,20 @@
     "pageName": "Automagod Triumvirate",
     "name": "Automagod Triumvirate",
     "maxUncap": 3,
+    "atk": [
+      255,
+      1255,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      88,
+      613,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -3243,6 +8283,20 @@
     "pageName": "Xeno Cocytus",
     "name": "Xeno Cocytus",
     "maxUncap": 4,
+    "atk": [
+      250,
+      1612,
+      2293,
+      null,
+      null
+    ],
+    "hp": [
+      107,
+      650,
+      922,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -3252,6 +8306,20 @@
     "pageName": "Snapshot of Divinity",
     "name": "Snapshot of Divinity",
     "maxUncap": 3,
+    "atk": [
+      155,
+      1782,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      108,
+      508,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": null,
@@ -3261,6 +8329,20 @@
     "pageName": "Arbiter of Lies",
     "name": "Arbiter of Lies",
     "maxUncap": 3,
+    "atk": [
+      220,
+      1287,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      95,
+      607,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -3270,6 +8352,20 @@
     "pageName": "Wilnas (Summon)",
     "name": "Wilnas",
     "maxUncap": 4,
+    "atk": [
+      399,
+      2349,
+      3324,
+      null,
+      null
+    ],
+    "hp": [
+      127,
+      771,
+      1093,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "six dragons",
@@ -3279,6 +8375,20 @@
     "pageName": "Xeno Diablo",
     "name": "Xeno Diablo",
     "maxUncap": 4,
+    "atk": [
+      280,
+      1642,
+      2323,
+      null,
+      null
+    ],
+    "hp": [
+      101,
+      644,
+      916,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -3288,6 +8398,20 @@
     "pageName": "Destiny Nocturnes",
     "name": "Destiny Nocturnes",
     "maxUncap": 3,
+    "atk": [
+      255,
+      1582,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      88,
+      548,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": null,
@@ -3297,6 +8421,20 @@
     "pageName": "Galleon (Summon)",
     "name": "Galleon",
     "maxUncap": 4,
+    "atk": [
+      324,
+      2049,
+      2912,
+      null,
+      null
+    ],
+    "hp": [
+      142,
+      831,
+      1176,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "six dragons",
@@ -3306,6 +8444,20 @@
     "pageName": "Tiamat (Summer)",
     "name": "Tiamat",
     "maxUncap": 4,
+    "atk": [
+      315,
+      1850,
+      2230,
+      null,
+      null
+    ],
+    "hp": [
+      140,
+      850,
+      1030,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": "summer",
@@ -3315,6 +8467,20 @@
     "pageName": "Mandrake (Summer)",
     "name": "Mandrake",
     "maxUncap": 4,
+    "atk": [
+      220,
+      1620,
+      1970,
+      null,
+      null
+    ],
+    "hp": [
+      162,
+      905,
+      1090,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "summer",
@@ -3324,6 +8490,20 @@
     "pageName": "Gold Ship and Mejiro McQueen",
     "name": "Gold Ship and Mejiro McQueen",
     "maxUncap": 4,
+    "atk": [
+      245,
+      1637,
+      1985,
+      null,
+      null
+    ],
+    "hp": [
+      90,
+      537,
+      649,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "collab",
@@ -3333,6 +8513,20 @@
     "pageName": "Kotaro Katsura and Elizabeth",
     "name": "Kotaro Katsura and Elizabeth",
     "maxUncap": 4,
+    "atk": [
+      200,
+      1374,
+      1668,
+      null,
+      null
+    ],
+    "hp": [
+      95,
+      600,
+      726,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": "collab",
@@ -3342,6 +8536,20 @@
     "pageName": "Ewiyar (Summon)",
     "name": "Ewiyar",
     "maxUncap": 4,
+    "atk": [
+      365,
+      2145,
+      3035,
+      null,
+      null
+    ],
+    "hp": [
+      134,
+      812,
+      1151,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": "six dragons",
@@ -3351,6 +8559,20 @@
     "pageName": "Shizuka, Gian, and Suneo",
     "name": "Shizuka, Gian, and Suneo",
     "maxUncap": 4,
+    "atk": [
+      240,
+      1500,
+      1815,
+      null,
+      null
+    ],
+    "hp": [
+      90,
+      570,
+      690,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "collab",
@@ -3360,6 +8582,20 @@
     "pageName": "Beelzebub",
     "name": "Beelzebub",
     "maxUncap": 4,
+    "atk": [
+      407,
+      2317,
+      3272,
+      null,
+      null
+    ],
+    "hp": [
+      122,
+      761,
+      1081,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "providence",
@@ -3369,6 +8605,20 @@
     "pageName": "Lu Woh (Summon)",
     "name": "Lu Woh",
     "maxUncap": 4,
+    "atk": [
+      255,
+      1800,
+      2573,
+      null,
+      null
+    ],
+    "hp": [
+      155,
+      880,
+      1243,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "six dragons",
@@ -3378,6 +8628,20 @@
     "pageName": "Shantotto II",
     "name": "Shantotto II",
     "maxUncap": 4,
+    "atk": [
+      255,
+      1562,
+      1889,
+      null,
+      null
+    ],
+    "hp": [
+      88,
+      556,
+      673,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "collab",
@@ -3387,6 +8651,20 @@
     "pageName": "Belial (Summer)",
     "name": "Belial",
     "maxUncap": 4,
+    "atk": [
+      412,
+      2442,
+      3457,
+      null,
+      null
+    ],
+    "hp": [
+      121,
+      732,
+      1038,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "summer",
@@ -3396,6 +8674,20 @@
     "pageName": "Sleepyhead (Summer)",
     "name": "Sleepyhead",
     "maxUncap": 4,
+    "atk": [
+      325,
+      1850,
+      2231,
+      null,
+      null
+    ],
+    "hp": [
+      139,
+      851,
+      1029,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "summer",
@@ -3405,6 +8697,20 @@
     "pageName": "Wamdus (Summon)",
     "name": "Wamdus",
     "maxUncap": 4,
+    "atk": [
+      234,
+      1704,
+      2439,
+      null,
+      null
+    ],
+    "hp": [
+      160,
+      900,
+      1270,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "Six Dragons",
@@ -3414,6 +8720,20 @@
     "pageName": "Usopp, Chopper, Franky, Brook, and Jimbei",
     "name": "Usopp, Chopper, Franky, Brook, and Jimbei",
     "maxUncap": 4,
+    "atk": [
+      255,
+      1432,
+      1726,
+      null,
+      null
+    ],
+    "hp": [
+      88,
+      578,
+      701,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "collab",
@@ -3423,6 +8743,20 @@
     "pageName": "Uta",
     "name": "Uta",
     "maxUncap": 4,
+    "atk": [
+      230,
+      1442,
+      1745,
+      null,
+      null
+    ],
+    "hp": [
+      93,
+      576,
+      697,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "collab",
@@ -3432,6 +8766,20 @@
     "pageName": "Hekate (Summon)",
     "name": "Hekate",
     "maxUncap": 4,
+    "atk": [
+      347,
+      2042,
+      2466,
+      null,
+      null
+    ],
+    "hp": [
+      134,
+      812,
+      982,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -3441,6 +8789,20 @@
     "pageName": "Yatima (Summon)",
     "name": "Yatima",
     "maxUncap": 4,
+    "atk": [
+      327,
+      2022,
+      2870,
+      null,
+      null
+    ],
+    "hp": [
+      138,
+      816,
+      1155,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "providence",
@@ -3450,6 +8812,20 @@
     "pageName": "Fediel (Summon)",
     "name": "Fediel",
     "maxUncap": 4,
+    "atk": [
+      374,
+      2154,
+      3044,
+      null,
+      null
+    ],
+    "hp": [
+      132,
+      810,
+      1149,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "six dragons",
@@ -3459,6 +8835,20 @@
     "pageName": "Sanrio Characters",
     "name": "Sanrio Characters",
     "maxUncap": 4,
+    "atk": [
+      210,
+      1403,
+      1701,
+      null,
+      null
+    ],
+    "hp": [
+      97,
+      588,
+      711,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "collab",
@@ -3468,6 +8858,20 @@
     "pageName": "Cerberus (Summer)",
     "name": "Cerberus",
     "maxUncap": 4,
+    "atk": [
+      325,
+      1850,
+      2231,
+      null,
+      null
+    ],
+    "hp": [
+      139,
+      851,
+      1029,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "summer",
@@ -3477,6 +8881,20 @@
     "pageName": "Satoru Gojo",
     "name": "Satoru Gojo",
     "maxUncap": 4,
+    "atk": [
+      260,
+      1532,
+      1850,
+      null,
+      null
+    ],
+    "hp": [
+      87,
+      562,
+      681,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "collab",
@@ -3486,6 +8904,20 @@
     "pageName": "Aoi Todo",
     "name": "Aoi Todo",
     "maxUncap": 4,
+    "atk": [
+      240,
+      1487,
+      1800,
+      null,
+      null
+    ],
+    "hp": [
+      91,
+      567,
+      685,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "collab",
@@ -3495,6 +8927,20 @@
     "pageName": "Tyrannosaurus (Summer)",
     "name": "Tyrannosaurus",
     "maxUncap": 4,
+    "atk": [
+      327,
+      2022,
+      2446,
+      null,
+      null
+    ],
+    "hp": [
+      138,
+      816,
+      986,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "summer",
@@ -3504,6 +8950,20 @@
     "pageName": "Noire (Summon)",
     "name": "Noire",
     "maxUncap": 4,
+    "atk": [
+      415,
+      2350,
+      2834,
+      null,
+      null
+    ],
+    "hp": [
+      120,
+      750,
+      908,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -3513,6 +8973,20 @@
     "pageName": "Triple Zero",
     "name": "Triple Zero",
     "maxUncap": 4,
+    "atk": [
+      367,
+      2087,
+      2947,
+      null,
+      null
+    ],
+    "hp": [
+      130,
+      803,
+      1140,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "providence",
@@ -3522,6 +8996,20 @@
     "pageName": "All Might",
     "name": "All Might",
     "maxUncap": 4,
+    "atk": [
+      290,
+      1802,
+      2180,
+      null,
+      null
+    ],
+    "hp": [
+      81,
+      504,
+      610,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "collab",
@@ -3531,6 +9019,20 @@
     "pageName": "Tuna and Salmun",
     "name": "Tuna and Salmun",
     "maxUncap": 3,
+    "atk": [
+      240,
+      1455,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      91,
+      573,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": null,
@@ -3540,6 +9042,20 @@
     "pageName": "Mars (Summer)",
     "name": "Mars",
     "maxUncap": 4,
+    "atk": [
+      362,
+      2082,
+      2512,
+      null,
+      null
+    ],
+    "hp": [
+      131,
+      804,
+      972,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "summer",
@@ -3549,6 +9065,20 @@
     "pageName": "Beelzebub (Summer)",
     "name": "Beelzebub",
     "maxUncap": 4,
+    "atk": [
+      442,
+      2137,
+      2985,
+      null,
+      null
+    ],
+    "hp": [
+      115,
+      793,
+      1132,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "summer",
@@ -3558,6 +9088,20 @@
     "pageName": "Wedges of the Sky",
     "name": "Wedges of the Sky",
     "maxUncap": 4,
+    "atk": [
+      277,
+      1740,
+      2106,
+      null,
+      null
+    ],
+    "hp": [
+      109,
+      668,
+      808,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": null,
@@ -3567,6 +9111,20 @@
     "pageName": "Milim Nava",
     "name": "Milim Nava",
     "maxUncap": 4,
+    "atk": [
+      300,
+      1787,
+      2531,
+      null,
+      null
+    ],
+    "hp": [
+      79,
+      511,
+      727,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "collab",
@@ -3576,6 +9134,20 @@
     "pageName": "God Rabbit Gigamax",
     "name": "God Rabbit Gigamax",
     "maxUncap": 3,
+    "atk": [
+      220,
+      1382,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      95,
+      588,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -3585,6 +9157,20 @@
     "pageName": "Orologia (Summon)",
     "name": "Orologia",
     "maxUncap": 4,
+    "atk": [
+      310,
+      2023,
+      2880,
+      null,
+      null
+    ],
+    "hp": [
+      145,
+      836,
+      1182,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "providence",
@@ -3594,6 +9180,20 @@
     "pageName": "Asuna Kagurazaka",
     "name": "Asuna Kagurazaka",
     "maxUncap": 4,
+    "atk": [
+      245,
+      1477,
+      1785,
+      null,
+      null
+    ],
+    "hp": [
+      90,
+      569,
+      689,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "collab",
@@ -3603,6 +9203,20 @@
     "pageName": "Tetragod",
     "name": "Tetragod",
     "maxUncap": 3,
+    "atk": [
+      342,
+      2112,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      135,
+      798,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "robur",
@@ -3612,6 +9226,20 @@
     "pageName": "Soul Invoker",
     "name": "Soul Invoker",
     "maxUncap": 3,
+    "atk": [
+      372,
+      2192,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      129,
+      782,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "robur",
@@ -3621,6 +9249,20 @@
     "pageName": "Bastet (Summer)",
     "name": "Bastet",
     "maxUncap": 4,
+    "atk": [
+      327,
+      2022,
+      2446,
+      null,
+      null
+    ],
+    "hp": [
+      138,
+      816,
+      986,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": "summer",
@@ -3630,6 +9272,20 @@
     "pageName": "Commander of Destruction",
     "name": "Commander of Destruction",
     "maxUncap": 3,
+    "atk": [
+      352,
+      2177,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      133,
+      785,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "robur",
@@ -3639,6 +9295,20 @@
     "pageName": "Nobunaga, Feitan, Machi, and Uvogin",
     "name": "Nobunaga, Feitan, Machi, and Uvogin",
     "maxUncap": 4,
+    "atk": [
+      367,
+      2112,
+      2548,
+      null,
+      null
+    ],
+    "hp": [
+      130,
+      802,
+      970,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "collab",
@@ -3648,6 +9318,20 @@
     "pageName": "Hisoka",
     "name": "Hisoka",
     "maxUncap": 4,
+    "atk": [
+      246,
+      1606,
+      1946,
+      null,
+      null
+    ],
+    "hp": [
+      90,
+      543,
+      656,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "collab",
@@ -3657,6 +9341,20 @@
     "pageName": "Vepar",
     "name": "Vepar",
     "maxUncap": 3,
+    "atk": [
+      322,
+      2017,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      139,
+      817,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "robur",
@@ -3666,6 +9364,20 @@
     "pageName": "Fairy Princess",
     "name": "Fairy Princess",
     "maxUncap": 3,
+    "atk": [
+      297,
+      1972,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      144,
+      826,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "robur",
@@ -3675,6 +9387,20 @@
     "pageName": "Cassiopeia",
     "name": "Cassiopeia",
     "maxUncap": 3,
+    "atk": [
+      327,
+      1952,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      138,
+      830,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": "robur",
@@ -3684,6 +9410,20 @@
     "pageName": "Trigger of Awakening: Shinji and Rei",
     "name": "Trigger of Awakening: Shinji and Rei",
     "maxUncap": 4,
+    "atk": [
+      362,
+      2112,
+      2550,
+      null,
+      null
+    ],
+    "hp": [
+      131,
+      798,
+      965,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "collab",
@@ -3693,6 +9433,20 @@
     "pageName": "Mari and Unit 08",
     "name": "Mari and Unit 08",
     "maxUncap": 4,
+    "atk": [
+      238,
+      1486,
+      1798,
+      null,
+      null
+    ],
+    "hp": [
+      88,
+      568,
+      688,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": "collab",
@@ -3702,6 +9456,20 @@
     "pageName": "Belmervolk (Summon)",
     "name": "Belmervolk",
     "maxUncap": 5,
+    "atk": [
+      355,
+      1717,
+      2058,
+      2229,
+      null
+    ],
+    "hp": [
+      86,
+      629,
+      765,
+      833,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "odious",
@@ -3711,6 +9479,20 @@
     "pageName": "Nihuyvintae (Summon)",
     "name": "Nihuyvintae",
     "maxUncap": 5,
+    "atk": [
+      155,
+      1517,
+      1858,
+      2029,
+      null
+    ],
+    "hp": [
+      126,
+      669,
+      805,
+      873,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "odious",
@@ -3720,6 +9502,20 @@
     "pageName": "Versusia",
     "name": "Versusia",
     "maxUncap": 4,
+    "atk": [
+      412,
+      2107,
+      2955,
+      null,
+      null
+    ],
+    "hp": [
+      121,
+      799,
+      1138,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "providence",
@@ -3729,6 +9525,20 @@
     "pageName": "Virtuous Huanglong",
     "name": "Virtuous Huanglong",
     "maxUncap": 5,
+    "atk": [
+      220,
+      1582,
+      2263,
+      2604,
+      null
+    ],
+    "hp": [
+      113,
+      656,
+      928,
+      1064,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": null,
@@ -3738,6 +9548,20 @@
     "pageName": "Stygian Qilin",
     "name": "Stygian Qilin",
     "maxUncap": 5,
+    "atk": [
+      320,
+      1682,
+      2363,
+      2704,
+      null
+    ],
+    "hp": [
+      93,
+      640,
+      914,
+      1051,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": null,
@@ -3747,6 +9571,20 @@
     "pageName": "Narophirmidas (Summon)",
     "name": "Narophirmidas",
     "maxUncap": 4,
+    "atk": [
+      295,
+      1692,
+      2041,
+      null,
+      null
+    ],
+    "hp": [
+      98,
+      634,
+      768,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "odious",
@@ -3756,6 +9594,20 @@
     "pageName": "Macutanmacar (Summon)",
     "name": "Macutanmacar",
     "maxUncap": 4,
+    "atk": [
+      215,
+      1512,
+      1836,
+      null,
+      null
+    ],
+    "hp": [
+      114,
+      670,
+      809,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": "odious",
@@ -3765,6 +9617,20 @@
     "pageName": "Papahlukruva (Summon)",
     "name": "Papahlukruva",
     "maxUncap": 4,
+    "atk": [
+      230,
+      1422,
+      1720,
+      null,
+      null
+    ],
+    "hp": [
+      111,
+      688,
+      832,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "odious",
@@ -3774,6 +9640,20 @@
     "pageName": "Zamalvoch (Summon)",
     "name": "Zamalvoch",
     "maxUncap": 5,
+    "atk": [
+      320,
+      1852,
+      2235,
+      2427,
+      null
+    ],
+    "hp": [
+      93,
+      606,
+      734,
+      798,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "odious",
@@ -3783,6 +9663,20 @@
     "pageName": "Alphonse Elric",
     "name": "Alphonse Elric",
     "maxUncap": 4,
+    "atk": [
+      180,
+      1147,
+      1389,
+      null,
+      null
+    ],
+    "hp": [
+      103,
+      635,
+      768,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "collab",
@@ -3792,6 +9686,20 @@
     "pageName": "Alex Louis Armstrong",
     "name": "Alex Louis Armstrong",
     "maxUncap": 4,
+    "atk": [
+      317,
+      1997,
+      2417,
+      null,
+      null
+    ],
+    "hp": [
+      140,
+      821,
+      991,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "water",
     "series": "collab",
@@ -3801,6 +9709,20 @@
     "pageName": "Lodern",
     "name": "Lodern",
     "maxUncap": 3,
+    "atk": [
+      397,
+      2107,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      124,
+      799,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "fire",
     "series": "acies",
@@ -3810,6 +9732,20 @@
     "pageName": "The Supreme Conqueror",
     "name": "The Supreme Conqueror",
     "maxUncap": 4,
+    "atk": [
+      407,
+      2317,
+      3272,
+      null,
+      null
+    ],
+    "hp": [
+      122,
+      761,
+      1081,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "providence",
@@ -3819,6 +9755,20 @@
     "pageName": "Byakuya Kuchiki, Kenpachi Zaraki, and Mayuri Kurotsuchi",
     "name": "Byakuya Kuchiki, Kenpachi Zaraki, and Mayuri Kurotsuchi",
     "maxUncap": 4,
+    "atk": [
+      245,
+      1472,
+      1779,
+      null,
+      null
+    ],
+    "hp": [
+      90,
+      570,
+      690,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "wind",
     "series": "collab",
@@ -3828,6 +9778,20 @@
     "pageName": "Kisuke Urahara",
     "name": "Kisuke Urahara",
     "maxUncap": 4,
+    "atk": [
+      327,
+      2002,
+      2421,
+      null,
+      null
+    ],
+    "hp": [
+      138,
+      820,
+      991,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "collab",
@@ -3837,6 +9801,20 @@
     "pageName": "Ms. Tart Man (Summer)",
     "name": "Ms. Tart Man",
     "maxUncap": 4,
+    "atk": [
+      342,
+      2037,
+      2461,
+      null,
+      null
+    ],
+    "hp": [
+      135,
+      813,
+      983,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "earth",
     "series": "summer",
@@ -3846,6 +9824,20 @@
     "pageName": "Bastet",
     "name": "Bastet",
     "maxUncap": 3,
+    "atk": [
+      287,
+      1982,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      146,
+      824,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "light",
     "series": "acies",
@@ -3855,6 +9847,20 @@
     "pageName": "Poppet Hareloom",
     "name": "Poppet Hareloom",
     "maxUncap": 3,
+    "atk": [
+      367,
+      2062,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      130,
+      808,
+      null,
+      null,
+      null
+    ],
     "rarity": "SSR",
     "element": "dark",
     "series": "acies",

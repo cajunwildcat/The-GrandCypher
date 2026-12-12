@@ -18,6 +18,8 @@ export const dataQueries = {
         fields: {
             id: null, _pageName: "pageName", name: null, evo_max: "maxUncap",
             rarity: null, element: null, series: null, jpname: null,
+            atk1: null, atk2: "atk100", atk3: "atk150", atk4: "atk200", atk5: "atk250",
+            hp1: null, hp2: "hp100", hp3: "hp150", hp4: "hp200", hp5: "hp250",
         },
     },
     characters: {
@@ -203,6 +205,8 @@ const jqQueries = {
             pageName: item.pageName,
             name: item.name,
             maxUncap: item.maxUncap,
+            atk: [item.atk1, item.atk100, item.atk150, item.atk200, item.atk250],
+            hp: [item.hp1, item.hp100, item.hp150, item.hp200, item.hp250],
             rarity: item.rarity,
             element: item.element,
             series: item.series,
