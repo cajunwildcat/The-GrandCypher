@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync } from 'node:fs';
-import { bookmarkMins, createCargoUrl, dataQueries, decodeHtmlFields, fetchData, fetchWeaponSkills, gbfdleCharacters, indexWeaponSkills, transformData, weaponSkillFields } from './update_data.js';
+import { bookmarkMins, createCargoUrl, dataQueries, decodeHtmlFields, fetchData, fetchWeaponSkills, gbfdleCharacters, indexSkillIconFiles, indexWeaponSkills, transformData, weaponSkillFields } from './update_data.js';
 
 test('builds Cargo URLs with aliased fields and encoded query options', () => {
     const url = new URL(createCargoUrl({
@@ -203,7 +203,7 @@ test('fetches all pages of weapon skills before indexing them', async () => {
 });
 
 test('uses the existing asset filename casing for base and upgraded icons', () => {
-    const existing = readdirSync('./assets/weapons/skills').find(file => file.toLowerCase() === 'ws_skill_job_weapon.webp');
+    const existing = readdirSync('./assets/weapons/skills').sort().find(file => file.toLowerCase() === 'ws_skill_job_weapon.webp');
     assert.ok(existing);
     const stem = existing.slice(0, -5);
     const skills = indexWeaponSkills([
@@ -213,6 +213,16 @@ test('uses the existing asset filename casing for base and upgraded icons', () =
     const { skill1 } = weaponSkillFields(1, skills);
     assert.equal(skill1.icon, stem);
     assert.equal(skill1.upgrades[0].icon, stem);
+});
+
+test('picks the same icon capitalization regardless of directory order', () => {
+    const files = ['ws_skill_atk.webp', 'Ws_skill_atk.webp', 'other.png', 'Solo.webp'];
+    for (const order of [files, [...files].reverse()]) {
+        const icons = indexSkillIconFiles(order);
+        assert.equal(icons.get('ws_skill_atk.webp'), 'Ws_skill_atk');
+        assert.equal(icons.get('solo.webp'), 'Solo');
+        assert.equal(icons.has('other.png'), false);
+    }
 });
 
 test('removes extensions from every icon in weapon skill icon sets', () => {

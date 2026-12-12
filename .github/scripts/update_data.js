@@ -159,14 +159,22 @@ export function indexWeaponSkills(data) {
     return weapons;
 }
 
+// Some icons exist under more than one capitalization. Directory listing order
+// differs between platforms, so pick the first name in code-unit order to keep
+// the output stable wherever the script runs.
+export function indexSkillIconFiles(files) {
+    const icons = new Map();
+    for (const file of files.filter(file => file.endsWith('.webp')).sort()) {
+        const key = file.toLowerCase();
+        if (!icons.has(key)) icons.set(key, file.slice(0, -5));
+    }
+    return icons;
+}
+
 let weaponSkillIcons;
 function prepareWeaponSkillVersion(version) {
     if (!version.icon) return { ...version };
-    if (!weaponSkillIcons) {
-        weaponSkillIcons = new Map(readdirSync('./assets/weapons/skills')
-            .filter(file => file.endsWith('.webp'))
-            .map(file => [file.toLowerCase(), file.slice(0, -5)]));
-    }
+    weaponSkillIcons ??= indexSkillIconFiles(readdirSync('./assets/weapons/skills'));
     const icon = version.icon.split(";").map(file => {
         const stem = file.replace(/\.png$/i, "");
         const key = `${stem}.webp`.toLowerCase();

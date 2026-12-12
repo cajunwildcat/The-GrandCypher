@@ -4903,7 +4903,7 @@
     "character": null,
     "skill1": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -5056,7 +5056,7 @@
     "character": null,
     "skill1": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -5311,7 +5311,7 @@
     "character": "Farrah",
     "skill1": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -5464,7 +5464,7 @@
     "character": null,
     "skill1": {
       "name": "Earth's Might",
-      "icon": "ws_skill_atk_3_1",
+      "icon": "Ws_skill_atk_3_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -5770,7 +5770,7 @@
     "character": "Herja",
     "skill1": {
       "name": "Earth's Might",
-      "icon": "ws_skill_atk_3_1",
+      "icon": "Ws_skill_atk_3_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -7249,7 +7249,7 @@
     "character": null,
     "skill1": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -7300,7 +7300,7 @@
     "character": "Walder (Summer)",
     "skill1": {
       "name": "Earth's Might",
-      "icon": "ws_skill_atk_3_1",
+      "icon": "Ws_skill_atk_3_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -7861,7 +7861,7 @@
     "character": null,
     "skill1": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -8269,7 +8269,7 @@
     "character": null,
     "skill1": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -8677,7 +8677,7 @@
     "character": null,
     "skill1": {
       "name": "Earth's Might",
-      "icon": "ws_skill_atk_3_1",
+      "icon": "Ws_skill_atk_3_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -8779,7 +8779,7 @@
     "character": null,
     "skill1": {
       "name": "Earth's Might",
-      "icon": "ws_skill_atk_3_1",
+      "icon": "Ws_skill_atk_3_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -9085,7 +9085,7 @@
     "character": null,
     "skill1": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -9340,7 +9340,7 @@
     "character": "Ryan",
     "skill1": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -9646,7 +9646,7 @@
     "character": "Jasmine",
     "skill1": {
       "name": "Earth's Might",
-      "icon": "ws_skill_atk_3_1",
+      "icon": "Ws_skill_atk_3_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -10258,7 +10258,7 @@
     "character": null,
     "skill1": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -10666,7 +10666,7 @@
     "character": "Anna (Summer)",
     "skill1": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -10717,7 +10717,7 @@
     "character": "Walder (Holiday)",
     "skill1": {
       "name": "Earth's Might",
-      "icon": "ws_skill_atk_3_1",
+      "icon": "Ws_skill_atk_3_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -11234,7 +11234,7 @@
     "character": null,
     "skill1": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -11756,7 +11756,7 @@
     "character": null,
     "skill1": {
       "name": "Earth's Might",
-      "icon": "ws_skill_atk_3_1",
+      "icon": "Ws_skill_atk_3_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -11814,7 +11814,7 @@
     "character": "Mary (Summer)",
     "skill1": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -11930,7 +11930,7 @@
     "character": "Barawa",
     "skill1": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -11988,7 +11988,7 @@
     "character": "Karva",
     "skill1": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -12155,7 +12155,7 @@
     "character": null,
     "skill1": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -12257,7 +12257,7 @@
     "character": "Hazen",
     "skill1": {
       "name": "Earth's Might",
-      "icon": "ws_skill_atk_3_1",
+      "icon": "Ws_skill_atk_3_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -12614,7 +12614,7 @@
     "character": null,
     "skill1": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -12716,7 +12716,7 @@
     "character": null,
     "skill1": {
       "name": "Earth's Might",
-      "icon": "ws_skill_atk_3_1",
+      "icon": "Ws_skill_atk_3_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -13277,7 +13277,7 @@
     "character": null,
     "skill1": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -13328,7 +13328,7 @@
     "character": null,
     "skill1": {
       "name": "Earth's Might",
-      "icon": "ws_skill_atk_3_1",
+      "icon": "Ws_skill_atk_3_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -13430,7 +13430,7 @@
     "character": null,
     "skill1": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -13532,7 +13532,7 @@
     "character": null,
     "skill1": {
       "name": "Earth's Might",
-      "icon": "ws_skill_atk_3_1",
+      "icon": "Ws_skill_atk_3_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -13634,7 +13634,7 @@
     "character": "Flesselles",
     "skill1": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -13991,7 +13991,7 @@
     "character": null,
     "skill1": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -17516,7 +17516,7 @@
     },
     "skill2": {
       "name": "Whirlwind's Haunt",
-      "icon": "ws_skill_nirrti_4",
+      "icon": "Ws_skill_nirrti_4",
       "lvl": 0,
       "upgrades": []
     },
@@ -19811,7 +19811,7 @@
     },
     "skill2": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -27761,7 +27761,7 @@
     "character": "Abby (Promo)",
     "skill1": {
       "name": "Earth's Might",
-      "icon": "ws_skill_atk_3_1",
+      "icon": "Ws_skill_atk_3_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -37472,7 +37472,7 @@
     "character": "Aster",
     "skill1": {
       "name": "Hellfire's Dual-Edge",
-      "icon": "ws_skill_ta_1_2",
+      "icon": "Ws_skill_ta_1_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -53477,7 +53477,7 @@
     },
     "skill2": {
       "name": "Whirlwind's Haunt",
-      "icon": "ws_skill_nirrti_4",
+      "icon": "Ws_skill_nirrti_4",
       "lvl": 0,
       "upgrades": []
     },
@@ -57548,7 +57548,7 @@
     },
     "skill2": {
       "name": "Hoarfrost's Mystery",
-      "icon": "ws_skill_sp_atk_2_3",
+      "icon": "Ws_skill_sp_atk_2_3",
       "lvl": 0,
       "upgrades": []
     },
@@ -68948,7 +68948,7 @@
     },
     "skill3": {
       "name": "Hellfire's Garrison",
-      "icon": "ws_skill_guard_1_2",
+      "icon": "Ws_skill_guard_1_2",
       "lvl": 120,
       "upgrades": []
     },
@@ -70678,7 +70678,7 @@
     },
     "skill3": {
       "name": "Earth's Might",
-      "icon": "ws_skill_atk_3_1",
+      "icon": "Ws_skill_atk_3_1",
       "lvl": 120,
       "upgrades": []
     },
@@ -79900,7 +79900,7 @@
     "character": "Grimnir",
     "skill1": {
       "name": "Ventosus's Stamina II",
-      "icon": "ws_skill_whole_4_3_2",
+      "icon": "Ws_skill_whole_4_3_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -81625,7 +81625,7 @@
     },
     "skill2": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 120,
       "upgrades": []
     },
@@ -94710,7 +94710,7 @@
     },
     "skill2": {
       "name": "Earth's Might",
-      "icon": "ws_skill_atk_3_1",
+      "icon": "Ws_skill_atk_3_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -94812,7 +94812,7 @@
     },
     "skill2": {
       "name": "Hellfire's Garrison",
-      "icon": "ws_skill_guard_1_2",
+      "icon": "Ws_skill_guard_1_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -96864,7 +96864,7 @@
     },
     "skill2": {
       "name": "Light's Trium",
-      "icon": "ws_skill_ta_5_1",
+      "icon": "Ws_skill_ta_5_1",
       "lvl": 150,
       "upgrades": []
     },
@@ -98204,7 +98204,7 @@
     },
     "skill3": {
       "name": "Hellfire's Garrison",
-      "icon": "ws_skill_guard_1_2",
+      "icon": "Ws_skill_guard_1_2",
       "lvl": 200,
       "upgrades": []
     },
@@ -99050,7 +99050,7 @@
     },
     "skill2": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -110091,7 +110091,7 @@
     },
     "skill2": {
       "name": "Earth's Might",
-      "icon": "ws_skill_atk_3_1",
+      "icon": "Ws_skill_atk_3_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -110691,7 +110691,7 @@
     },
     "skill3": {
       "name": "Hellfire's Trium",
-      "icon": "ws_skill_ta_1_2",
+      "icon": "Ws_skill_ta_1_2",
       "lvl": 200,
       "upgrades": []
     },
@@ -116157,7 +116157,7 @@
     "character": "Isaac",
     "skill1": {
       "name": "Hoarfrost's Mystery",
-      "icon": "ws_skill_sp_atk_2_3",
+      "icon": "Ws_skill_sp_atk_2_3",
       "lvl": 0,
       "upgrades": []
     },
@@ -116395,7 +116395,7 @@
     },
     "skill2": {
       "name": "Earth's Might",
-      "icon": "ws_skill_atk_3_1",
+      "icon": "Ws_skill_atk_3_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -124208,7 +124208,7 @@
     },
     "skill2": {
       "name": "Earth's Stamina",
-      "icon": "ws_skill_whole_3_1",
+      "icon": "Ws_skill_whole_3_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -127992,7 +127992,7 @@
     "character": "Raphael",
     "skill1": {
       "name": "Ventosus's Stamina II",
-      "icon": "ws_skill_whole_4_3_2",
+      "icon": "Ws_skill_whole_4_3_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -128781,7 +128781,7 @@
     },
     "skill3": {
       "name": "Hellfire's Garrison",
-      "icon": "ws_skill_guard_1_2",
+      "icon": "Ws_skill_guard_1_2",
       "lvl": 120,
       "upgrades": []
     },
@@ -129154,7 +129154,7 @@
     },
     "skill2": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -136634,7 +136634,7 @@
     },
     "skill3": {
       "name": "Light's Trium",
-      "icon": "ws_skill_ta_5_1",
+      "icon": "Ws_skill_ta_5_1",
       "lvl": 120,
       "upgrades": []
     },
@@ -144224,7 +144224,7 @@
     },
     "skill2": {
       "name": "Earth's Stamina",
-      "icon": "ws_skill_whole_3_1",
+      "icon": "Ws_skill_whole_3_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -145813,7 +145813,7 @@
     },
     "skill2": {
       "name": "Hellfire's Garrison",
-      "icon": "ws_skill_guard_1_2",
+      "icon": "Ws_skill_guard_1_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -146170,7 +146170,7 @@
     },
     "skill2": {
       "name": "Hellfire's Garrison",
-      "icon": "ws_skill_guard_1_2",
+      "icon": "Ws_skill_guard_1_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -149294,7 +149294,7 @@
     },
     "skill3": {
       "name": "Hellfire's Trium",
-      "icon": "ws_skill_ta_1_2",
+      "icon": "Ws_skill_ta_1_2",
       "lvl": 200,
       "upgrades": []
     },
@@ -149675,7 +149675,7 @@
     },
     "skill2": {
       "name": "Earth's Might",
-      "icon": "ws_skill_atk_3_1",
+      "icon": "Ws_skill_atk_3_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -153492,7 +153492,7 @@
     },
     "skill2": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -154723,7 +154723,7 @@
     },
     "skill3": {
       "name": "Fire's Might",
-      "icon": "ws_skill_atk_1_1",
+      "icon": "Ws_skill_atk_1_1",
       "lvl": 120,
       "upgrades": []
     },
@@ -156502,7 +156502,7 @@
     "character": "Toshiro Hitsugaya and Rangiku Matsumoto",
     "skill1": {
       "name": "Hoarfrost's Mystery",
-      "icon": "ws_skill_sp_atk_2_3",
+      "icon": "Ws_skill_sp_atk_2_3",
       "lvl": 0,
       "upgrades": []
     },
@@ -158737,7 +158737,7 @@
     },
     "skill3": {
       "name": "Medium Normal Garrison",
-      "icon": "ws_skill_guard_1_2;ws_skill_guard_2_2;Ws_skill_guard_3_2;ws_skill_guard_4_2;ws_skill_guard_5_2;ws_skill_guard_6_2",
+      "icon": "Ws_skill_guard_1_2;ws_skill_guard_2_2;Ws_skill_guard_3_2;ws_skill_guard_4_2;ws_skill_guard_5_2;ws_skill_guard_6_2",
       "lvl": 200,
       "upgrades": []
     },
@@ -159267,7 +159267,7 @@
     },
     "skill3": {
       "name": "Medium Normal Trium",
-      "icon": "ws_skill_ta_1_2;ws_skill_ta_2_2;ws_skill_ta_3_2;ws_skill_ta_4_2;ws_skill_ta_5_2;ws_skill_ta_6_2",
+      "icon": "Ws_skill_ta_1_2;ws_skill_ta_2_2;ws_skill_ta_3_2;ws_skill_ta_4_2;ws_skill_ta_5_2;ws_skill_ta_6_2",
       "lvl": 200,
       "upgrades": []
     },
@@ -161037,7 +161037,7 @@
     },
     "skill3": {
       "name": "Medium Normal Trium",
-      "icon": "ws_skill_ta_1_2;ws_skill_ta_2_2;ws_skill_ta_3_2;ws_skill_ta_4_2;ws_skill_ta_5_2;ws_skill_ta_6_2",
+      "icon": "Ws_skill_ta_1_2;ws_skill_ta_2_2;ws_skill_ta_3_2;ws_skill_ta_4_2;ws_skill_ta_5_2;ws_skill_ta_6_2",
       "lvl": 200,
       "upgrades": []
     },
