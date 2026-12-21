@@ -9865,5 +9865,28 @@
     "element": "dark",
     "series": "acies",
     "jpname": "ポペットバニット"
+  },
+  "2040464000": {
+    "pageName": "Fairy Princess (Holiday)",
+    "name": "Fairy Princess",
+    "maxUncap": 4,
+    "atk": [
+      292,
+      1967,
+      2386,
+      null,
+      null
+    ],
+    "hp": [
+      145,
+      827,
+      998,
+      null,
+      null
+    ],
+    "rarity": "SSR",
+    "element": "earth",
+    "series": "holiday",
+    "jpname": null
   }
 }

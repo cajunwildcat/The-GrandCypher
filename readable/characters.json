@@ -17954,7 +17954,7 @@
   "3040061000": {
     "pageName": "Feena",
     "name": "Feena",
-    "maxUncap": 4,
+    "maxUncap": 5,
     "rarity": "SSR",
     "element": "Wind",
     "series": null,
@@ -17967,7 +17967,7 @@
     "obtain": [
       "classic"
     ],
-    "flbDate": null,
+    "flbDate": "2026-12-21",
     "atk": [
       9400,
       null,
@@ -17989,7 +17989,8 @@
     ],
     "recruitWeapon": "Heroic Bow",
     "weapon": [
-      "Bow"
+      "Bow",
+      "Spear"
     ],
     "artbouns": false,
     "artex": false,
@@ -45825,5 +45826,95 @@
     "artbouns": false,
     "artex": false,
     "charid": 3065
+  },
+  "3040689000": {
+    "pageName": "Nehan (Holiday)",
+    "name": "Nehan",
+    "maxUncap": 4,
+    "rarity": "SSR",
+    "element": "Earth",
+    "series": "holiday",
+    "styleName": "Default",
+    "styleId": 1,
+    "jpname": "ネハン",
+    "jpPageName": "ネハン (クリスマス)",
+    "releaseDate": "2026-12-21",
+    "gender": "m",
+    "obtain": [
+      "premium,holiday"
+    ],
+    "flbDate": null,
+    "atk": [
+      8060,
+      null,
+      null
+    ],
+    "crossFateAtk": null,
+    "hp": [
+      1124,
+      null,
+      null
+    ],
+    "bonusHp": null,
+    "baseDa": null,
+    "baseTa": null,
+    "expeditionType": "???",
+    "type": "Special",
+    "race": [
+      "Erune"
+    ],
+    "recruitWeapon": "Blooming Higan",
+    "weapon": [
+      "Gun",
+      "Melee"
+    ],
+    "artbouns": false,
+    "artex": false,
+    "charid": 3182
+  },
+  "3040690000": {
+    "pageName": "Kumbhira (Holiday)",
+    "name": "Kumbhira",
+    "maxUncap": 4,
+    "rarity": "SSR",
+    "element": "Water",
+    "series": "12generals,holiday",
+    "styleName": "Default",
+    "styleId": 1,
+    "jpname": "クビラ",
+    "jpPageName": "クビラ (クリスマス)",
+    "releaseDate": "2026-12-21",
+    "gender": "f",
+    "obtain": [
+      "premium,holiday"
+    ],
+    "flbDate": null,
+    "atk": [
+      10505,
+      null,
+      null
+    ],
+    "crossFateAtk": null,
+    "hp": [
+      1419,
+      null,
+      null
+    ],
+    "bonusHp": null,
+    "baseDa": null,
+    "baseTa": null,
+    "expeditionType": "???",
+    "type": "Attack",
+    "race": [
+      "Draph"
+    ],
+    "recruitWeapon": "Twelfth Cane of the Passel",
+    "weapon": [
+      "Spear",
+      "Axe"
+    ],
+    "artbouns": false,
+    "artex": false,
+    "charid": 3127
   }
 }

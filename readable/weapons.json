@@ -94935,6 +94935,57 @@
     "jpname": "ペインキラー",
     "bullets": null
   },
+  "1040320600": {
+    "pageName": "Fiendaxe of Knowledge Verboten",
+    "minUncap": 0,
+    "maxUncap": 4,
+    "atk": [
+      485,
+      0,
+      3045,
+      0,
+      0
+    ],
+    "hp": [
+      11,
+      0,
+      197,
+      0,
+      0
+    ],
+    "rarity": "SSR",
+    "series": "odious",
+    "element": "light",
+    "character": null,
+    "skill1": {
+      "name": "Odious Exalto Luminis",
+      "icon": "ws_skill_evil_5",
+      "lvl": 0,
+      "upgrades": []
+    },
+    "skill2": {
+      "name": "Taboo Banelight's Puncturing",
+      "icon": "ws_skill_penetrate_defense_k_5_1",
+      "lvl": 0,
+      "upgrades": []
+    },
+    "skill3": {
+      "name": "Taboo Banelight's Pact III",
+      "icon": "ws_skill_secret_k_5_3",
+      "lvl": 120,
+      "upgrades": []
+    },
+    "skill4": {
+      "name": null,
+      "icon": null,
+      "lvl": null,
+      "upgrades": []
+    },
+    "type": "axe",
+    "awakening": null,
+    "jpname": null,
+    "bullets": null
+  },
   "1040400200": {
     "pageName": "Kerykeion",
     "minUncap": 0,
@@ -108125,6 +108176,57 @@
     "type": "staff",
     "awakening": null,
     "jpname": "天才魔術師の緋装書",
+    "bullets": null
+  },
+  "1040426600": {
+    "pageName": "Twelfth Cane of the Passel",
+    "minUncap": 0,
+    "maxUncap": 4,
+    "atk": [
+      374,
+      0,
+      2617,
+      0,
+      0
+    ],
+    "hp": [
+      45,
+      0,
+      344,
+      0,
+      0
+    ],
+    "rarity": "SSR",
+    "series": null,
+    "element": "water",
+    "character": "Kumbhira (Holiday)",
+    "skill1": {
+      "name": "Tsunami's Celere",
+      "icon": "ws_skill_moment_2",
+      "lvl": 0,
+      "upgrades": []
+    },
+    "skill2": {
+      "name": "Water's Trium",
+      "icon": "Ws_skill_ta_2_1",
+      "lvl": 0,
+      "upgrades": []
+    },
+    "skill3": {
+      "name": "Tsunami's Garrison",
+      "icon": "ws_skill_guard_2_2",
+      "lvl": 120,
+      "upgrades": []
+    },
+    "skill4": {
+      "name": null,
+      "icon": null,
+      "lvl": null,
+      "upgrades": []
+    },
+    "type": "staff",
+    "awakening": null,
+    "jpname": null,
     "bullets": null
   },
   "1040500000": {
@@ -147029,6 +147131,57 @@
     "jpname": "イーウィヤ・ポーカス",
     "bullets": null
   },
+  "1040818900": {
+    "pageName": "Blooming Higan",
+    "minUncap": 0,
+    "maxUncap": 3,
+    "atk": [
+      319,
+      2163,
+      0,
+      0,
+      0
+    ],
+    "hp": [
+      56,
+      285,
+      0,
+      0,
+      0
+    ],
+    "rarity": "SSR",
+    "series": null,
+    "element": "earth",
+    "character": "Nehan (Holiday)",
+    "skill1": {
+      "name": "Mountain's Stamina",
+      "icon": "ws_skill_whole_3_2",
+      "lvl": 0,
+      "upgrades": []
+    },
+    "skill2": {
+      "name": "Mountain's Healing",
+      "icon": "ws_skill_heal_limit_3_2",
+      "lvl": 0,
+      "upgrades": []
+    },
+    "skill3": {
+      "name": null,
+      "icon": null,
+      "lvl": null,
+      "upgrades": []
+    },
+    "skill4": {
+      "name": null,
+      "icon": null,
+      "lvl": null,
+      "upgrades": []
+    },
+    "type": "harp",
+    "awakening": null,
+    "jpname": null,
+    "bullets": null
+  },
   "1040900000": {
     "pageName": "Asura",
     "minUncap": 0,
@@ -156629,6 +156782,57 @@
     "type": "katana",
     "awakening": null,
     "jpname": "蜘蛛切丸",
+    "bullets": null
+  },
+  "1040919200": {
+    "pageName": "Abyssblade of Knowledge Verboten",
+    "minUncap": 0,
+    "maxUncap": 4,
+    "atk": [
+      311,
+      0,
+      2905,
+      0,
+      0
+    ],
+    "hp": [
+      47,
+      0,
+      228,
+      0,
+      0
+    ],
+    "rarity": "SSR",
+    "series": "odious",
+    "element": "light",
+    "character": null,
+    "skill1": {
+      "name": "Banelight's Vitiation",
+      "icon": "Ws_skill_job_weapon",
+      "lvl": 0,
+      "upgrades": []
+    },
+    "skill2": {
+      "name": "Taboo Banelight's Paean",
+      "icon": "ws_skill_atk_heal_limit_k_5_1",
+      "lvl": 0,
+      "upgrades": []
+    },
+    "skill3": {
+      "name": "Banelight's Guile",
+      "icon": "Ws_skill_job_weapon",
+      "lvl": 120,
+      "upgrades": []
+    },
+    "skill4": {
+      "name": null,
+      "icon": null,
+      "lvl": null,
+      "upgrades": []
+    },
+    "type": "katana",
+    "awakening": null,
+    "jpname": null,
     "bullets": null
   },
   "1040002000_note": {
