@@ -398,6 +398,8 @@ async function importCharEMPS(importText = null) {
             document.querySelector("#perp-ring-check").checked = s[1];
             return;
         }
+        // Entries this page doesn't use, such as the flat ATK and HP totals for the Grid Maker's verifier.
+        if (!skill) return;
         let inp = document.querySelector(`#mods-input-table tr[id="${skill}"] td:nth-child(3) .mod-value-input`);
         if (!inp) addModsTableRow(skill, [0, val]);
         else inp.value = val + parseFloat(inp.value || 0);
