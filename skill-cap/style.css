@@ -299,17 +299,18 @@ span:has(>.sub-table-input:not(.active)) {
 
     .rng-number .yellow-highlight {
         background-color: rgb(255, 244, 183);
-
-        &.plus-one::before {
-            content: "↑";
-        }
-        &.minus-one::before {
-            content: "↓";
-        }
     }
 
     .rng-number .orange-highlight {
         background-color: rgb(252, 209, 160);
+    }
+
+    .rng-number .plus-one::before {
+        content: "↑";
+    }
+
+    .rng-number .minus-one::before {
+        content: "↓";
     }
 
     #result-match-count {

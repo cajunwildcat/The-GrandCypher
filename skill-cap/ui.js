@@ -435,8 +435,7 @@ function fillResultTable(valueArr, subValueArr = null) {
         p.textContent = formatNum(d);
         p.style.fontSize = "";
         s.appendChild(p);
-        if (s.textContent.length > 7) s.style.fontSize = "15px";
-        if (s.textContent.length > 9) s.style.fontSize = "13px";
+        sizeResultCell(s);
         if (subValueArr) {
             let sp = document.createElement("p");
             sp.textContent = formatNum(subValueArr[i]);
@@ -448,6 +447,14 @@ function fillResultTable(valueArr, subValueArr = null) {
     highlightResultTable(getObsInput());
 }
 
+// Shrinks long numbers to fit their cell, counting the highlight's arrow (added by CSS).
+function sizeResultCell(cell) {
+    let num = cell.querySelector("p");
+    if (!num) return;
+    let length = num.textContent.length + (num.matches(".plus-one, .minus-one") ? 1 : 0);
+    cell.style.fontSize = length > 9 ? "13px" : length > 7 ? "15px" : "";
+}
+
 function highlightResultTable(dmgNumList) {
     if (dmgNumList.length == 0) return;
     dmgNumList = [...new Set(dmgNumList)];
@@ -457,14 +464,18 @@ function highlightResultTable(dmgNumList) {
     [...table.childNodes].forEach(cell => {
         [...cell.querySelectorAll("p")].forEach(num => {
             num.classList.toggle("green-highlight", dmgNumList.includes(parseInt(num.dataset.value)));
-            if (dmgNumList.includes(parseInt(num.dataset.value) - 1)) {
-                num.classList.add("yellow-highlight", "minus-one")
-            }
-            else if (dmgNumList.includes(parseInt(num.dataset.value) + 1)) {
-                num.classList.add("yellow-highlight", "plus-one")
-            }
-            num.classList.toggle("orange-highlight", dmgNumList.includes(parseInt(num.dataset.value) - 2) || dmgNumList.includes(parseInt(num.dataset.value) + 2));
+            let value = parseInt(num.dataset.value);
+            let offByOne = dmgNumList.includes(value - 1) || dmgNumList.includes(value + 1);
+            let offByTwo = dmgNumList.includes(value - 2) || dmgNumList.includes(value + 2);
+            num.classList.toggle("yellow-highlight", offByOne);
+            num.classList.toggle("orange-highlight", offByTwo);
+            // The arrow points toward the observed number, the nearer one first.
+            let off = offByOne ? 1 : 2;
+            let minus = (offByOne || offByTwo) && dmgNumList.includes(value - off);
+            num.classList.toggle("minus-one", minus);
+            num.classList.toggle("plus-one", !minus && (offByOne || offByTwo));
         });
+        sizeResultCell(cell);
         if (cell.querySelector(".green-highlight")) g++;
         if (cell.querySelector(".yellow-highlight") || cell.querySelector(".orange-highlight")) y++;
     });
