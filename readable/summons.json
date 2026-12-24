@@ -9616,19 +9616,19 @@
   "2040453000": {
     "pageName": "Papahlukruva (Summon)",
     "name": "Papahlukruva",
-    "maxUncap": 4,
+    "maxUncap": 5,
     "atk": [
       230,
       1422,
       1720,
-      null,
+      1869,
       null
     ],
     "hp": [
       111,
       688,
       832,
-      null,
+      904,
       null
     ],
     "rarity": "SSR",
