@@ -45427,7 +45427,7 @@
     ],
     "artbouns": false,
     "artex": false,
-    "charid": null
+    "charid": 3324
   },
   "3040680000": {
     "pageName": "Ewiyar (Halloween)",
@@ -45592,7 +45592,7 @@
     "bonusHp": null,
     "baseDa": null,
     "baseTa": null,
-    "expeditionType": "???",
+    "expeditionType": null,
     "type": "Attack",
     "race": [
       "Human"
@@ -45678,8 +45678,8 @@
       null
     ],
     "bonusHp": null,
-    "baseDa": null,
-    "baseTa": null,
+    "baseDa": 10,
+    "baseTa": 5,
     "expeditionType": "???",
     "type": "Attack",
     "race": [
@@ -45766,9 +45766,9 @@
       null
     ],
     "bonusHp": null,
-    "baseDa": null,
-    "baseTa": null,
-    "expeditionType": "???",
+    "baseDa": 10,
+    "baseTa": 5,
+    "expeditionType": null,
     "type": "Attack",
     "race": [
       "Primal"
@@ -45811,9 +45811,9 @@
       null
     ],
     "bonusHp": null,
-    "baseDa": null,
-    "baseTa": null,
-    "expeditionType": "???",
+    "baseDa": 7,
+    "baseTa": 3,
+    "expeditionType": null,
     "type": "Special",
     "race": [
       "Other"
