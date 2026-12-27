@@ -7,7 +7,11 @@ let addFlat = (source, name, value) => {
     let number = parseFloat(value.replace(/[+,]/g, "")) || 0;
     if (["ATK", "HP"].includes(name) && !value.includes("%") && number) flat.push([name, number, "flat", source]);
 };
-Game.view.bonusListModel.attributes.bonus_list.forEach(b => addFlat("emp", b.name, b.disp_total_param?.[b.current_level] ?? b.bonus[b.current_level]));
+// ATK (Hit to DEF) counts as flat ATK: its bonus is "ATK,DEF penalty" (e.g. "900,10"), and the penalty is not imported.
+Game.view.bonusListModel.attributes.bonus_list.forEach(b => {
+    let hitToDef = b.name?.trim() == "ATK (Hit to DEF)";
+    addFlat("emp", hitToDef ? "ATK" : b.name, hitToDef ? b.bonus[b.current_level].split(",")[0] : b.disp_total_param?.[b.current_level] ?? b.bonus[b.current_level]);
+});
 Game.view.npcaugmentData.param_data.forEach(pd => addFlat(ringSource(pd), pd.type.name, pd.param.disp_total_param));
 document.querySelectorAll("#prt-extend-numbers-list .txt-bonus-name").forEach(n => addFlat("radiance", ...n.textContent.split(" +")));
 document.querySelectorAll("#prt-domain-evoker-list .prt-bonus-detail").forEach(e => addFlat("domain", e.querySelector(".txt-bonus-name")?.textContent, e.querySelector(".txt-current-bonus")?.textContent));
