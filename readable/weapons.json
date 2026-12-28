@@ -58325,12 +58325,12 @@
     },
     "skill2": {
       "name": "Oceansoul's Progression II",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_m_2_2",
       "lvl": 120,
       "upgrades": [
         {
           "name": "Oceansoul's Progression III",
-          "icon": "Ws_skill_job_weapon",
+          "icon": "ws_skill_prog_m_2_3",
           "lvl": 200
         }
       ]
@@ -60579,7 +60579,7 @@
     "character": "Seruel (Summer)",
     "skill1": {
       "name": "Thunder's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_5_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -69152,12 +69152,12 @@
     },
     "skill2": {
       "name": "Lifetree's Progression II",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_m_3_2",
       "lvl": 120,
       "upgrades": [
         {
           "name": "Lifetree's Progression III",
-          "icon": "Ws_skill_job_weapon",
+          "icon": "ws_skill_prog_m_3_3",
           "lvl": 200
         }
       ]
@@ -70394,7 +70394,7 @@
     },
     "skill2": {
       "name": "Hatred's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_6_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -70933,7 +70933,7 @@
     },
     "skill3": {
       "name": "Water's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_2_1",
       "lvl": 120,
       "upgrades": []
     },
@@ -72055,7 +72055,7 @@
     },
     "skill2": {
       "name": "Thunder's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_5_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -72373,7 +72373,7 @@
     },
     "skill2": {
       "name": "Hatred's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_6_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -73676,7 +73676,7 @@
     },
     "skill3": {
       "name": "Earth's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_3_1",
       "lvl": 120,
       "upgrades": []
     },
@@ -74180,7 +74180,7 @@
     "character": null,
     "skill1": {
       "name": "Inferno's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_1_3",
       "lvl": 60,
       "upgrades": []
     },
@@ -76436,7 +76436,7 @@
     "character": null,
     "skill1": {
       "name": "Hoarfrost's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_2_3",
       "lvl": 60,
       "upgrades": []
     },
@@ -76493,7 +76493,7 @@
     "character": null,
     "skill1": {
       "name": "Terra's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_3_3",
       "lvl": 60,
       "upgrades": []
     },
@@ -76550,7 +76550,7 @@
     "character": null,
     "skill1": {
       "name": "Ventosus's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_4_3",
       "lvl": 60,
       "upgrades": []
     },
@@ -76607,7 +76607,7 @@
     "character": null,
     "skill1": {
       "name": "Zion's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_5_3",
       "lvl": 60,
       "upgrades": []
     },
@@ -76664,7 +76664,7 @@
     "character": null,
     "skill1": {
       "name": "Oblivion's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_6_3",
       "lvl": 60,
       "upgrades": []
     },
@@ -80271,7 +80271,7 @@
     },
     "skill2": {
       "name": "Thunder's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_5_2",
       "lvl": 150,
       "upgrades": []
     },
@@ -84647,14 +84647,14 @@
     "maxUncap": 4,
     "atk": [
       421,
-      0,
+      2513,
       3036,
       0,
       0
     ],
     "hp": [
       47,
-      0,
+      287,
       347,
       0,
       0
@@ -84689,7 +84689,7 @@
     },
     "type": "spear",
     "awakening": null,
-    "jpname": null,
+    "jpname": "大精進槍",
     "bullets": null
   },
   "1040300000": {
@@ -91129,7 +91129,7 @@
     "character": "Leona (Grand)",
     "skill1": {
       "name": "Terra's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_3_3",
       "lvl": 0,
       "upgrades": []
     },
@@ -91290,12 +91290,12 @@
     },
     "skill2": {
       "name": "Ironflame's Progression II",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_m_1_2",
       "lvl": 120,
       "upgrades": [
         {
           "name": "Ironflame's Progression III",
-          "icon": "Ws_skill_job_weapon",
+          "icon": "ws_skill_prog_m_1_3",
           "lvl": 200
         }
       ]
@@ -91824,7 +91824,7 @@
     },
     "skill2": {
       "name": "Tsunami's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_2_2",
       "lvl": 120,
       "upgrades": []
     },
@@ -92460,7 +92460,7 @@
     },
     "skill2": {
       "name": "Whirlwind's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_4_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -92811,7 +92811,7 @@
     "character": "Jasmine (SSR)",
     "skill1": {
       "name": "Hatred's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_6_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -102809,7 +102809,7 @@
     },
     "skill2": {
       "name": "Tsunami's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_2_2",
       "lvl": 120,
       "upgrades": []
     },
@@ -102911,7 +102911,7 @@
     },
     "skill2": {
       "name": "Hellfire's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_1_2",
       "lvl": 120,
       "upgrades": []
     },
@@ -103235,7 +103235,7 @@
     },
     "skill3": {
       "name": "Hellfire's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_1_2",
       "lvl": 120,
       "upgrades": []
     },
@@ -106144,7 +106144,7 @@
     "character": "Robertina",
     "skill1": {
       "name": "Thunder's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_5_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -108106,7 +108106,7 @@
     },
     "skill2": {
       "name": "Mountain's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_3_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -115770,12 +115770,12 @@
     },
     "skill2": {
       "name": "Stormwyrm's Progression II",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_m_4_2",
       "lvl": 120,
       "upgrades": [
         {
           "name": "Stormwyrm's Progression III",
-          "icon": "Ws_skill_job_weapon",
+          "icon": "ws_skill_prog_m_4_3",
           "lvl": 200
         }
       ]
@@ -117261,7 +117261,7 @@
     "character": "Enyo (Summer)",
     "skill1": {
       "name": "Hellfire's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_1_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -127419,7 +127419,7 @@
     "character": "Lowain (SSR)",
     "skill1": {
       "name": "Hatred's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_6_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -128202,12 +128202,12 @@
     },
     "skill2": {
       "name": "Mistfall's Progression II",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_m_6_2",
       "lvl": 120,
       "upgrades": [
         {
           "name": "Mistfall's Progression III",
-          "icon": "Ws_skill_job_weapon",
+          "icon": "ws_skill_prog_m_6_3",
           "lvl": 200
         }
       ]
@@ -129607,7 +129607,7 @@
     "character": "Randall (Halloween)",
     "skill1": {
       "name": "Thunder's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_5_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -135623,7 +135623,7 @@
     },
     "skill2": {
       "name": "Thunder's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_5_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -136934,12 +136934,12 @@
     },
     "skill2": {
       "name": "Knightcode's Progression II",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_m_5_2",
       "lvl": 120,
       "upgrades": [
         {
           "name": "Knightcode's Progression III",
-          "icon": "Ws_skill_job_weapon",
+          "icon": "ws_skill_prog_m_5_3",
           "lvl": 200
         }
       ]
@@ -137376,7 +137376,7 @@
     },
     "skill2": {
       "name": "Taboo Allowater's Progression III",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_k_2_3",
       "lvl": 0,
       "upgrades": []
     },
@@ -143541,7 +143541,7 @@
     "character": "Vania and Malinda",
     "skill1": {
       "name": "Tsunami's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_2_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -143592,7 +143592,7 @@
     "character": "Rei",
     "skill1": {
       "name": "Oblivion's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_6_3",
       "lvl": 0,
       "upgrades": []
     },
@@ -143694,7 +143694,7 @@
     "character": "Mugen",
     "skill1": {
       "name": "Inferno's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_1_3",
       "lvl": 0,
       "upgrades": []
     },
@@ -146176,7 +146176,7 @@
     },
     "skill3": {
       "name": "Hatred's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_6_2",
       "lvl": 120,
       "upgrades": []
     },
@@ -146368,7 +146368,7 @@
     "character": "Atum (Summer)",
     "skill1": {
       "name": "Hellfire's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_1_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -147161,7 +147161,7 @@
     },
     "skill2": {
       "name": "Whirlwind's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_4_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -156298,7 +156298,7 @@
     "character": "Haaselia (Summer)",
     "skill1": {
       "name": "Whirlwind's Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_4_2",
       "lvl": 0,
       "upgrades": []
     },
@@ -158146,7 +158146,7 @@
     "character": null,
     "skill1": {
       "name": "Big Normal Progression",
-      "icon": "Ws_skill_job_weapon",
+      "icon": "ws_skill_prog_1_3;ws_skill_prog_2_3;ws_skill_prog_3_3;ws_skill_prog_4_3;ws_skill_prog_5_3;ws_skill_prog_6_3",
       "lvl": 60,
       "upgrades": []
     },

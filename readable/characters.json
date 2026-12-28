@@ -45931,7 +45931,7 @@
     "releaseDate": "2026-12-28",
     "gender": "m",
     "obtain": [
-      "premium,gala,flash"
+      "premium,grand,flash"
     ],
     "flbDate": null,
     "atk": [
@@ -45946,8 +45946,8 @@
       null
     ],
     "bonusHp": null,
-    "baseDa": null,
-    "baseTa": null,
+    "baseDa": 10,
+    "baseTa": 5,
     "expeditionType": "???",
     "type": "Attack",
     "race": [
@@ -45960,7 +45960,7 @@
     ],
     "artbouns": false,
     "artex": false,
-    "charid": null
+    "charid": 3327
   },
   "3040695000": {
     "pageName": "Nozuchi",
