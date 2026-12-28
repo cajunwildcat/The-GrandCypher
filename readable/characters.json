@@ -45916,5 +45916,95 @@
     "artbouns": false,
     "artex": false,
     "charid": 3127
+  },
+  "3040691000": {
+    "pageName": "Mapra",
+    "name": "Mapra",
+    "maxUncap": 4,
+    "rarity": "SSR",
+    "element": "Wind",
+    "series": "grand,13buddhas",
+    "styleName": "Default",
+    "styleId": 1,
+    "jpname": "マプラ",
+    "jpPageName": "マプラ (リミテッド)",
+    "releaseDate": "2026-12-28",
+    "gender": "m",
+    "obtain": [
+      "premium,gala,flash"
+    ],
+    "flbDate": null,
+    "atk": [
+      10400,
+      null,
+      null
+    ],
+    "crossFateAtk": null,
+    "hp": [
+      1120,
+      null,
+      null
+    ],
+    "bonusHp": null,
+    "baseDa": null,
+    "baseTa": null,
+    "expeditionType": "???",
+    "type": "Attack",
+    "race": [
+      "Human"
+    ],
+    "recruitWeapon": "Spear of Great Strength",
+    "weapon": [
+      "Spear",
+      "Axe"
+    ],
+    "artbouns": false,
+    "artex": false,
+    "charid": null
+  },
+  "3040695000": {
+    "pageName": "Nozuchi",
+    "name": "Nozuchi",
+    "maxUncap": 4,
+    "rarity": "SSR",
+    "element": "Earth",
+    "series": null,
+    "styleName": "Default",
+    "styleId": 1,
+    "jpname": "ノヅチ",
+    "jpPageName": "ノヅチ ",
+    "releaseDate": "2026-12-28",
+    "gender": "m",
+    "obtain": [
+      "premium,normal"
+    ],
+    "flbDate": null,
+    "atk": [
+      8700,
+      null,
+      null
+    ],
+    "crossFateAtk": null,
+    "hp": [
+      1300,
+      null,
+      null
+    ],
+    "bonusHp": null,
+    "baseDa": null,
+    "baseTa": null,
+    "expeditionType": "???",
+    "type": "Special",
+    "race": [
+      "Other"
+    ],
+    "recruitWeapon": "Tsuchinuckle",
+    "weapon": [
+      "Melee",
+      "Staff"
+    ],
+    "artbouns": false,
+    "artex": false,
+    "charid": null
   }
 }

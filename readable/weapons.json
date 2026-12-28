@@ -84641,6 +84641,57 @@
     "jpname": null,
     "bullets": null
   },
+  "1040221900": {
+    "pageName": "Spear of Great Strength",
+    "minUncap": 0,
+    "maxUncap": 4,
+    "atk": [
+      421,
+      0,
+      3036,
+      0,
+      0
+    ],
+    "hp": [
+      47,
+      0,
+      347,
+      0,
+      0
+    ],
+    "rarity": "SSR",
+    "series": "grand",
+    "element": "wind",
+    "character": "Mapra",
+    "skill1": {
+      "name": "Ventosus's Verity",
+      "icon": "ws_skill_tec_4_3",
+      "lvl": 0,
+      "upgrades": []
+    },
+    "skill2": {
+      "name": "Jade Impulse",
+      "icon": "Ws_skill_job_weapon",
+      "lvl": 120,
+      "upgrades": []
+    },
+    "skill3": {
+      "name": "Ventosus's Stratagem",
+      "icon": "ws_skill_tec_rise_4_3",
+      "lvl": 150,
+      "upgrades": []
+    },
+    "skill4": {
+      "name": null,
+      "icon": null,
+      "lvl": null,
+      "upgrades": []
+    },
+    "type": "spear",
+    "awakening": null,
+    "jpname": null,
+    "bullets": null
+  },
   "1040300000": {
     "pageName": "Ukonvasara",
     "minUncap": 0,
@@ -129785,6 +129836,57 @@
     "type": "melee",
     "awakening": null,
     "jpname": "ラー・エン・ペレト",
+    "bullets": null
+  },
+  "1040622900": {
+    "pageName": "Tsuchinuckle",
+    "minUncap": 0,
+    "maxUncap": 3,
+    "atk": [
+      346,
+      2089,
+      0,
+      0,
+      0
+    ],
+    "hp": [
+      50,
+      300,
+      0,
+      0,
+      0
+    ],
+    "rarity": "SSR",
+    "series": null,
+    "element": "earth",
+    "character": "Nozuchi",
+    "skill1": {
+      "name": "Mountain's Sentence",
+      "icon": "ws_skill_deadly_3_2",
+      "lvl": 0,
+      "upgrades": []
+    },
+    "skill2": {
+      "name": "Mountain's Garrison",
+      "icon": "Ws_skill_guard_3_2",
+      "lvl": 0,
+      "upgrades": []
+    },
+    "skill3": {
+      "name": null,
+      "icon": null,
+      "lvl": null,
+      "upgrades": []
+    },
+    "skill4": {
+      "name": null,
+      "icon": null,
+      "lvl": null,
+      "upgrades": []
+    },
+    "type": "melee",
+    "awakening": null,
+    "jpname": null,
     "bullets": null
   },
   "1040700000": {

@@ -9888,5 +9888,28 @@
     "element": "earth",
     "series": "holiday",
     "jpname": null
+  },
+  "2040466000": {
+    "pageName": "Urhirsch",
+    "name": "Urhirsch",
+    "maxUncap": 3,
+    "atk": [
+      317,
+      2012,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      140,
+      818,
+      null,
+      null,
+      null
+    ],
+    "rarity": "SSR",
+    "element": "wind",
+    "series": "acies",
+    "jpname": null
   }
 }

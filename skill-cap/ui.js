@@ -257,6 +257,16 @@ function setupDMGCapContextMenu() {
         return value !== "" && Number.isFinite(Number(value)) ? Number(value) : null;
     }
 
+    // The select is empty in New Cap mode, where the cap is the custom curve's simple soft cap.
+    function getCapText() {
+        if (MODE !== "new") return capSelect.value;
+        try {
+            return `${formatNum(simpleSoftCap(getCustomCapInfo()))} (Unknown ID)`;
+        } catch {
+            return "";
+        }
+    }
+
     ["mousedown", "mouseup"].forEach(type => {
         capControl.addEventListener(type, event => {
             if (event.button === 2) event.stopImmediatePropagation();
@@ -266,8 +276,8 @@ function setupDMGCapContextMenu() {
     capControl.addEventListener("contextmenu", event => {
         event.preventDefault();
         if (capControl.classList.contains("chosen-with-drop")) $(capSelect).trigger("chosen:close");
-        copyButton.disabled = !capSelect.value;
-        copyModCapButton.disabled = !capSelect.value || getDamageModifier() === null;
+        copyButton.disabled = !getCapText();
+        copyModCapButton.disabled = !getCapText() || getDamageModifier() === null;
         menu.classList.add("visible");
         menu.style.left = `${Math.max(0, Math.min(event.clientX, window.innerWidth - menu.offsetWidth))}px`;
         menu.style.top = `${Math.max(0, Math.min(event.clientY, window.innerHeight - menu.offsetHeight))}px`;
@@ -284,15 +294,16 @@ function setupDMGCapContextMenu() {
         }
     }
 
-    copyButton.addEventListener("click", () => copyToClipboard(capSelect.value));
+    copyButton.addEventListener("click", () => copyToClipboard(getCapText()));
     copyModCapButton.addEventListener("click", () => {
         let modifier = getDamageModifier();
-        if (!capSelect.value || modifier === null) {
+        let cap = getCapText();
+        if (!cap || modifier === null) {
             alert("Select a damage cap and enter a valid damage modifier before copying.");
             hideMenu();
             return;
         }
-        return copyToClipboard(`${modifier}% mod | ${capSelect.value} cap`);
+        return copyToClipboard(`${modifier}% mod | ${cap} cap`);
     });
 
     document.addEventListener("pointerdown", event => {
