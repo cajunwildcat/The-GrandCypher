@@ -1,0 +1,3 @@
+# The data files are written with LF line endings (by the updater, locally and on GitHub Actions), so check them out
+# the same way everywhere. Without this, core.autocrlf on Windows lists rewritten files as changed.
+*.json text eol=lf
