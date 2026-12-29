@@ -84692,6 +84692,57 @@
     "jpname": "大精進槍",
     "bullets": null
   },
+  "1040222000": {
+    "pageName": "Shadowtide Spear",
+    "minUncap": 0,
+    "maxUncap": 3,
+    "atk": [
+      272,
+      1744,
+      0,
+      0,
+      0
+    ],
+    "hp": [
+      38,
+      227,
+      0,
+      0,
+      0
+    ],
+    "rarity": "SSR",
+    "series": null,
+    "element": "water",
+    "character": null,
+    "skill1": {
+      "name": "Armed Flood",
+      "icon": "ws_skill_atk_a_2_3",
+      "lvl": 0,
+      "upgrades": []
+    },
+    "skill2": {
+      "name": "Synchronized Artistry",
+      "icon": "Ws_skill_job_weapon",
+      "lvl": 100,
+      "upgrades": []
+    },
+    "skill3": {
+      "name": null,
+      "icon": null,
+      "lvl": null,
+      "upgrades": []
+    },
+    "skill4": {
+      "name": null,
+      "icon": null,
+      "lvl": null,
+      "upgrades": []
+    },
+    "type": "spear",
+    "awakening": null,
+    "jpname": "玄濤之鉾",
+    "bullets": null
+  },
   "1040300000": {
     "pageName": "Ukonvasara",
     "minUncap": 0,

@@ -9889,6 +9889,29 @@
     "series": "holiday",
     "jpname": null
   },
+  "2040465000": {
+    "pageName": "Snapshot of Divine Union",
+    "name": "Snapshot of Divine Union",
+    "maxUncap": 3,
+    "atk": [
+      220,
+      1392,
+      null,
+      null,
+      null
+    ],
+    "hp": [
+      95,
+      586,
+      null,
+      null,
+      null
+    ],
+    "rarity": "SSR",
+    "element": "light",
+    "series": null,
+    "jpname": "十二神将勢揃之図"
+  },
   "2040466000": {
     "pageName": "Urhirsch",
     "name": "Urhirsch",
