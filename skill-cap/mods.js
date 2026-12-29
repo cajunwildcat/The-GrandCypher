@@ -18,10 +18,6 @@ const MODS = {
     weapon_ca_dmg: "weapon ca dmg",
     passive_ca_dmg: "passive ca dmg",
 
-    bf_atk: "bf atk",
-    bf_ca_dmg: "bf ca dmg",
-    bf_skill_dmg: "bf skill dmg",
-
     skill_dmg: "skill dmg",
     cb_dmg: "cb dmg",
     def_ignore: "def ignore",
@@ -60,6 +56,10 @@ const MODS = {
 
     dmg_cap_pen: "dmg cap pen",
     crit_dmg: "crit dmg",
+
+    bf_atk: "bf atk",
+    bf_ca_dmg: "bf ca dmg",
+    bf_skill_dmg: "bf skill dmg",
 
     buff_critical: "buff critical",
     perpetuity: "perpetuity",

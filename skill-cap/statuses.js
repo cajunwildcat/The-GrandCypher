@@ -392,6 +392,13 @@ const STATUSES = {
             [MODS.ca_dmg_cap]: 10,
         }
     },
+    "Celestial Beacon": {
+        source: "Elmott (SSR)",
+        img: "Status_6071",
+        mods: {
+            [MODS.skill_dmg_amp]: 10
+        }
+    },
     "Wake Me Up": {
         source: "Eustace (Yukata)",
         img: "status_6837",
