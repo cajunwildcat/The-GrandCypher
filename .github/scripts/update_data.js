@@ -73,7 +73,6 @@ export const dataQueries = {
 const weaponSkillsQuery = {
     table: "weapon_skills",
     fields: { weapon_id: "weaponId", ix: null, type: null, upgrade: null, icon: null, name: null, lvl: null },
-    where: "type='base' AND ix>=1 AND ix<=4",
     orderBy: "unique_key",
 };
 const weaponSkillsPageSize = 5000;
@@ -176,7 +175,8 @@ function prepareWeaponSkillVersion(version) {
     if (!version.icon) return { ...version };
     weaponSkillIcons ??= indexSkillIconFiles(readdirSync('./assets/weapons/skills'));
     const icon = version.icon.split(";").map(file => {
-        const stem = file.replace(/\.png$/i, "");
+        // Icon filenames use underscores, as the wiki's file URLs do.
+        const stem = file.replace(/\.png$/i, "").replaceAll(" ", "_");
         const key = `${stem}.webp`.toLowerCase();
         if (!weaponSkillIcons.has(key)) weaponSkillIcons.set(key, stem);
         const canonical = weaponSkillIcons.get(key);
@@ -184,6 +184,12 @@ function prepareWeaponSkillVersion(version) {
         return canonical;
     }).join(";");
     return { ...version, icon };
+}
+
+// Icons are downloaded for every weapon skill row, including the slots and
+// selectable variants that weapon objects leave out.
+export function downloadWeaponSkillIcons(rows) {
+    for (const row of rows) prepareWeaponSkillVersion(decodeHtmlFields(row));
 }
 
 export function weaponSkillFields(weaponId, weaponSkills) {
@@ -438,8 +444,10 @@ export async function fetchWeaponSkills() {
         const page = await fetchData(createCargoUrl({ ...weaponSkillsQuery, limit: weaponSkillsPageSize, offset }));
         if (!Array.isArray(page)) throw new Error("Weapon skills Cargo response is not an array");
         rows.push(...page);
-        if (page.length < weaponSkillsPageSize) return indexWeaponSkills(rows);
+        if (page.length < weaponSkillsPageSize) break;
     }
+    downloadWeaponSkillIcons(rows);
+    return indexWeaponSkills(rows);
 }
 
 async function processData() {

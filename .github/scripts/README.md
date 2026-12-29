@@ -20,6 +20,8 @@ wiki's upgrade index. `lvl` is the weapon level at which that version unlocks,
 not the weapon skill level. An empty slot has null fields and an empty upgrade
 array.
 
-Skills come from the `weapon_skills` Cargo table. Only `base` records are
-included; selectable alternatives are managed by the grid maker. The updater
-also downloads the icons used by base skills and their upgrades.
+Skills come from the `weapon_skills` Cargo table. Weapon objects include only
+`base` records for skill slots 1–4; selectable alternatives are managed by the
+grid maker. The updater downloads the icons of every record in the table,
+whatever its slot (`ix`) or type. Icon names and filenames use underscores in
+place of spaces.

@@ -186,7 +186,7 @@ test('fetches all pages of weapon skills before indexing them', async () => {
             assert.equal(params.get('limit'), '5000');
             assert.equal(params.get('tables'), 'weapon_skills');
             assert.equal(params.get('fields'), 'weapon_id=weaponId,ix,type,upgrade,icon,name,lvl');
-            assert.equal(params.get('where'), "type='base' AND ix>=1 AND ix<=4");
+            assert.equal(params.get('where'), null);
             assert.equal(params.get('order_by'), 'unique_key');
             const count = offset === 0 ? 5000 : 1;
             return { ok: true, json: async () => Array.from({ length: count }, (_, i) => ({
@@ -234,6 +234,14 @@ test('removes extensions from every icon in weapon skill icon sets', () => {
 
     assert.equal(skill1.icon, 'first;second');
     assert.equal(skill1.upgrades[0].icon, 'third;fourth');
+});
+
+test('names weapon skill icons with underscores instead of spaces', () => {
+    const skills = indexWeaponSkills([
+        { weaponId: 3, ix: 1, type: 'base', upgrade: 0, name: 'Base', icon: 'Spaced icon 1.png;other icon_2.png', lvl: 0 },
+    ]);
+
+    assert.equal(weaponSkillFields(3, skills).skill1.icon, 'Spaced_icon_1;other_icon_2');
 });
 
 test('normalizes names and Japanese names for the remaining data types', () => {

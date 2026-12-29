@@ -56086,13 +56086,13 @@
     "character": null,
     "skill1": {
       "name": "Oblivion's Might",
-      "icon": "Ws skill atk 6 3",
+      "icon": "ws_skill_atk_6_3",
       "lvl": 0,
       "upgrades": []
     },
     "skill2": {
       "name": "Dark's Aegis",
-      "icon": "Ws skill hp 6 1",
+      "icon": "ws_skill_hp_6_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -63118,7 +63118,7 @@
     "character": null,
     "skill1": {
       "name": "Insight of Elation",
-      "icon": "ws skill_job_weapon",
+      "icon": "Ws_skill_job_weapon",
       "lvl": 100,
       "upgrades": []
     },
@@ -79054,13 +79054,13 @@
     "character": null,
     "skill1": {
       "name": "Inferno's Might",
-      "icon": "Ws skill atk 1 3",
+      "icon": "ws_skill_atk_1_3",
       "lvl": 0,
       "upgrades": []
     },
     "skill2": {
       "name": "Fire's Aegis",
-      "icon": "Ws skill hp 1 1",
+      "icon": "ws_skill_hp_1_1",
       "lvl": 0,
       "upgrades": []
     },
@@ -85301,7 +85301,7 @@
     },
     "skill2": {
       "name": "Wild Wanderer",
-      "icon": "ws skill_job_weapon",
+      "icon": "Ws_skill_job_weapon",
       "lvl": 120,
       "upgrades": []
     },
