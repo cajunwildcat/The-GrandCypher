@@ -17970,13 +17970,13 @@
     "flbDate": "2026-12-21",
     "atk": [
       9400,
-      null,
+      11160,
       null
     ],
     "crossFateAtk": null,
     "hp": [
       1320,
-      null,
+      1568,
       null
     ],
     "bonusHp": null,
@@ -45948,7 +45948,7 @@
     "bonusHp": null,
     "baseDa": 10,
     "baseTa": 5,
-    "expeditionType": "???",
+    "expeditionType": "Bloodhound",
     "type": "Attack",
     "race": [
       "Human"
@@ -45993,7 +45993,7 @@
     "bonusHp": null,
     "baseDa": null,
     "baseTa": null,
-    "expeditionType": "???",
+    "expeditionType": "Treasure Hunter",
     "type": "Special",
     "race": [
       "Other"
