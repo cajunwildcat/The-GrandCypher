@@ -62986,6 +62986,57 @@
     "jpname": null,
     "bullets": null
   },
+  "1040030200": {
+    "pageName": "Tuning Blade",
+    "minUncap": 0,
+    "maxUncap": 3,
+    "atk": [
+      374,
+      2262,
+      0,
+      0,
+      0
+    ],
+    "hp": [
+      45,
+      265,
+      0,
+      0,
+      0
+    ],
+    "rarity": "SSR",
+    "series": null,
+    "element": "light",
+    "character": "Miamint",
+    "skill1": {
+      "name": "Zion's Glory",
+      "icon": "ws_skill_hero_5_3",
+      "lvl": 0,
+      "upgrades": []
+    },
+    "skill2": {
+      "name": null,
+      "icon": null,
+      "lvl": null,
+      "upgrades": []
+    },
+    "skill3": {
+      "name": null,
+      "icon": null,
+      "lvl": null,
+      "upgrades": []
+    },
+    "skill4": {
+      "name": null,
+      "icon": null,
+      "lvl": null,
+      "upgrades": []
+    },
+    "type": "sabre",
+    "awakening": null,
+    "jpname": "チューニング・ブレード",
+    "bullets": null
+  },
   "1040100000": {
     "pageName": "Azoth",
     "minUncap": 0,
@@ -95088,6 +95139,57 @@
     "jpname": "禁知の魔鉞",
     "bullets": null
   },
+  "1040320700": {
+    "pageName": "Hell Heat Warpile",
+    "minUncap": 0,
+    "maxUncap": 4,
+    "atk": [
+      528,
+      3020,
+      3643,
+      0,
+      0
+    ],
+    "hp": [
+      26,
+      186,
+      226,
+      0,
+      0
+    ],
+    "rarity": "SSR",
+    "series": "grand",
+    "element": "fire",
+    "character": "Belmervolk",
+    "skill1": {
+      "name": "Inferno's Onslaught",
+      "icon": "ws_skill_special_skill_concurrent_attack_1_3",
+      "lvl": 0,
+      "upgrades": []
+    },
+    "skill2": {
+      "name": "Scarlet Valuables",
+      "icon": "Ws_skill_job_weapon",
+      "lvl": 120,
+      "upgrades": []
+    },
+    "skill3": {
+      "name": "Scarlet Ember",
+      "icon": "Ws_skill_job_weapon",
+      "lvl": 150,
+      "upgrades": []
+    },
+    "skill4": {
+      "name": null,
+      "icon": null,
+      "lvl": null,
+      "upgrades": []
+    },
+    "type": "axe",
+    "awakening": null,
+    "jpname": "獄熱の戦杭",
+    "bullets": null
+  },
   "1040400200": {
     "pageName": "Kerykeion",
     "minUncap": 0,
@@ -118979,6 +119081,64 @@
     "type": "gun",
     "awakening": null,
     "jpname": "エスコートアームズ",
+    "bullets": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "1040519300": {
+    "pageName": "Shachinovus",
+    "minUncap": 0,
+    "maxUncap": 4,
+    "atk": [
+      399,
+      2451,
+      2964,
+      0,
+      0
+    ],
+    "hp": [
+      40,
+      227,
+      274,
+      0,
+      0
+    ],
+    "rarity": "SSR",
+    "series": null,
+    "element": "water",
+    "character": "Makara",
+    "skill1": {
+      "name": "Hoarfrost's Might",
+      "icon": "ws_skill_atk_2_3",
+      "lvl": 0,
+      "upgrades": []
+    },
+    "skill2": {
+      "name": "Hoarfrost's Mystery",
+      "icon": "Ws_skill_sp_atk_2_3",
+      "lvl": 0,
+      "upgrades": []
+    },
+    "skill3": {
+      "name": "Aquae Excelsior",
+      "icon": "ws_skill_sp_limit_2",
+      "lvl": 120,
+      "upgrades": []
+    },
+    "skill4": {
+      "name": null,
+      "icon": null,
+      "lvl": null,
+      "upgrades": []
+    },
+    "type": "gun",
+    "awakening": null,
+    "jpname": "天下無双・鯱之印",
     "bullets": [
       null,
       null,

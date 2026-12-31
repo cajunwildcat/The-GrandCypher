@@ -9934,5 +9934,28 @@
     "element": "wind",
     "series": "acies",
     "jpname": "ウーア・ヒルシュ"
+  },
+  "2040467000": {
+    "pageName": "Luminary Knights",
+    "name": "Luminary Knights",
+    "maxUncap": 4,
+    "atk": [
+      367,
+      null,
+      3142,
+      null,
+      null
+    ],
+    "hp": [
+      130,
+      null,
+      1101,
+      null,
+      null
+    ],
+    "rarity": "SSR",
+    "element": "wind",
+    "series": "providence",
+    "jpname": "七曜の騎士"
   }
 }

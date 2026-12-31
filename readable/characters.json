@@ -45680,7 +45680,7 @@
     "bonusHp": null,
     "baseDa": 10,
     "baseTa": 5,
-    "expeditionType": "???",
+    "expeditionType": null,
     "type": "Attack",
     "race": [
       "Human"
@@ -45961,6 +45961,141 @@
     "artbouns": false,
     "artex": false,
     "charid": 3327
+  },
+  "3040692000": {
+    "pageName": "Miamint",
+    "name": "Miamint",
+    "maxUncap": 4,
+    "rarity": "SSR",
+    "element": "Light",
+    "series": null,
+    "styleName": "Default",
+    "styleId": 1,
+    "jpname": "ミアミント",
+    "jpPageName": "ミアミント ",
+    "releaseDate": "2026-12-31",
+    "gender": "f",
+    "obtain": [
+      "premium,normal"
+    ],
+    "flbDate": null,
+    "atk": [
+      9850,
+      null,
+      null
+    ],
+    "crossFateAtk": null,
+    "hp": [
+      1230,
+      null,
+      null
+    ],
+    "bonusHp": null,
+    "baseDa": null,
+    "baseTa": null,
+    "expeditionType": "???",
+    "type": "Attack",
+    "race": [
+      "Geonoid"
+    ],
+    "recruitWeapon": "Tuning Blade",
+    "weapon": [
+      "Sabre",
+      "Harp"
+    ],
+    "artbouns": false,
+    "artex": false,
+    "charid": 3328
+  },
+  "3040693000": {
+    "pageName": "Belmervolk",
+    "name": "Belmervolk",
+    "maxUncap": 4,
+    "rarity": "SSR",
+    "element": "Fire",
+    "series": "grand",
+    "styleName": "Default",
+    "styleId": 1,
+    "jpname": "ベルメルヴォルク",
+    "jpPageName": "ベルメルヴォルク (リミテッド)",
+    "releaseDate": "2026-12-31",
+    "gender": "f",
+    "obtain": [
+      "premium,grand,gala"
+    ],
+    "flbDate": null,
+    "atk": [
+      12260,
+      null,
+      null
+    ],
+    "crossFateAtk": null,
+    "hp": [
+      1068,
+      null,
+      null
+    ],
+    "bonusHp": null,
+    "baseDa": null,
+    "baseTa": null,
+    "expeditionType": "???",
+    "type": "Attack",
+    "race": [
+      "Grokkle"
+    ],
+    "recruitWeapon": "Hell Heat Warpile",
+    "weapon": [
+      "Gun",
+      "Melee"
+    ],
+    "artbouns": false,
+    "artex": false,
+    "charid": 3329
+  },
+  "3040694000": {
+    "pageName": "Makara",
+    "name": "Makara",
+    "maxUncap": 4,
+    "rarity": "SSR",
+    "element": "Water",
+    "series": "newyear",
+    "styleName": "Default",
+    "styleId": 1,
+    "jpname": "マカラ",
+    "jpPageName": "マカラ ",
+    "releaseDate": "2026-12-31",
+    "gender": "f",
+    "obtain": [
+      "premium,newyear"
+    ],
+    "flbDate": null,
+    "atk": [
+      11915,
+      null,
+      null
+    ],
+    "crossFateAtk": null,
+    "hp": [
+      785,
+      null,
+      null
+    ],
+    "bonusHp": null,
+    "baseDa": null,
+    "baseTa": null,
+    "expeditionType": "Naturalist",
+    "type": "Attack",
+    "race": [
+      "Harvin"
+    ],
+    "recruitWeapon": "Shachinovus",
+    "weapon": [
+      "Spear",
+      "Katana"
+    ],
+    "artbouns": false,
+    "artex": false,
+    "charid": 3330
   },
   "3040695000": {
     "pageName": "Nozuchi",
