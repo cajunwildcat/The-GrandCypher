@@ -10,7 +10,7 @@ let addFlat = (source, name, value) => {
 // ATK (Hit to DEF) counts as flat ATK: its bonus is "ATK,DEF penalty" (e.g. "900,10"), and the penalty is not imported.
 Game.view.bonusListModel.attributes.bonus_list.forEach(b => {
     let hitToDef = b.name?.trim() == "ATK (Hit to DEF)";
-    addFlat("emp", hitToDef ? "ATK" : b.name, hitToDef ? b.bonus[b.current_level].split(",")[0] : b.disp_total_param?.[b.current_level] ?? b.bonus[b.current_level]);
+    addFlat("emp", hitToDef ? "ATK" : b.name, hitToDef ? b.bonus[b.current_level].split(",")[0] : b.disp_total_param?.[b.current_level] ?? b.bonus?.[b.current_level]);
 });
 Game.view.npcaugmentData.param_data.forEach(pd => addFlat(ringSource(pd), pd.type.name, pd.param.disp_total_param));
 document.querySelectorAll("#prt-extend-numbers-list .txt-bonus-name").forEach(n => addFlat("radiance", ...n.textContent.split(" +")));
